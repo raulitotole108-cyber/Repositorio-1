@@ -107,3 +107,14 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   olivia, aitana (no repetir).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
+- **Creativos para Facebook, Instagram y TikTok (regla del usuario, 29/11/2026):** la gente compra por impulso. Cada
+  creativo tiene que atacar un DOLOR concreto o despertar una EMOCIÓN que empuje a comprar ya, desde el primer segundo.
+  - Dolores de la clienta de Ines Olmedo: «no tengo nada que ponerme», repetir vestido en las fotos, no sentirse guapa
+    en un evento, la barriga o la figura (faja, drapeados), el frío con vestido de tirantes, gastar mucho en un look de
+    un solo día, no acertar con la talla, que el pedido no llegue a tiempo.
+  - Emociones: sentirse la más guapa de la boda o de la cena, que te pregunten «¿de dónde es?», la ilusión de
+    Navidad y Nochevieja, miedo a quedarse sin la oferta o sin su talla (urgencia real, nunca inventada), pertenecer
+    al grupo de amigas.
+  - Estructura: gancho con el dolor o la emoción → la prenda como solución (con su beneficio real, sacado de la ficha)
+    → prueba o garantía (envío gratis, 30 días) → oferta y urgencia reales → llamada a la acción.
+  - Nunca inventar reseñas, escasez, plazos ni beneficios que no estén en la ficha.
