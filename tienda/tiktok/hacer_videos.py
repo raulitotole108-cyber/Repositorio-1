@@ -196,6 +196,97 @@ VIDEOS = {
     ],
 }
 
+PRENDAS = Path(__file__).resolve().parent / "prendas"
+GRIS = (233, 233, 235)
+
+def escena_prenda(archivo, nombre, tipo, precio, antes, idx, total, dur, foco=0.42):
+    im = Image.open(PRENDAS / archivo).convert("RGB")
+    def render(t):
+        p = t / dur
+        base = encuadre(im, (0.5, foco), 1.0 + 0.07 * p).convert("RGBA")
+        d = ImageDraw.Draw(base)
+        # contador arriba
+        fc = fuente(F_BOLD, 40)
+        txt = f"{idx}/{total}"
+        w = d.textlength(txt, font=fc)
+        d.rounded_rectangle((60, 300, 60 + w + 44, 300 + 66), radius=33, fill=(17, 17, 17, 220))
+        d.text((82, 309), txt, font=fc, fill=BLANCO)
+        # tarjeta inferior
+        a = ease(t / 0.3)
+        y0 = 1180 + int((1 - a) * 60)
+        tarjeta = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        td = ImageDraw.Draw(tarjeta)
+        td.rounded_rectangle((60, y0, W - 60, y0 + 250), radius=28, fill=(255, 255, 255, int(235 * a)))
+        base = Image.alpha_composite(base, tarjeta)
+        d = ImageDraw.Draw(base)
+        if a > 0.3:
+            d.text((100, y0 + 34), nombre.upper(), font=fuente(F_BOLD, 58), fill=NEGRO)
+            d.text((100, y0 + 108), tipo, font=fuente(F_MED, 40), fill=(90, 90, 90))
+            fp = fuente(F_BOLD, 56)
+            d.text((100, y0 + 166), precio, font=fp, fill=ROJO if antes else NEGRO)
+            if antes:
+                x = 100 + d.textlength(precio, font=fp) + 30
+                fa = fuente(F_MED, 42)
+                d.text((x, y0 + 178), antes, font=fa, fill=(140, 140, 140))
+                wa = d.textlength(antes, font=fa)
+                d.line([(x, y0 + 204), (x + wa, y0 + 204)], fill=(140, 140, 140), width=4)
+        return base.convert("RGB")
+    return render, dur
+
+def escena_gancho(archivo, l1, l2, l3, dur, foco=0.42):
+    im = Image.open(PRENDAS / archivo).convert("RGB")
+    def render(t):
+        base = encuadre(im, (0.5, foco), 1.12 - 0.08 * (t / dur)).convert("RGBA")
+        base = velo(base, 90)
+        d = ImageDraw.Draw(base)
+        a = ease(t / 0.2)
+        t1 = 104
+        while d.textlength(l1, font=fuente(F_BOLD, t1)) > W - 160:
+            t1 -= 4
+        caja(d, 470, l1, fuente(F_BOLD, t1), NEGRO, BLANCO)
+        if t > 0.15:
+            texto_centrado(d, 660, l2, fuente(F_BOLD, 70), BLANCO, sombra=True)
+        if t > 0.35 and l3:
+            caja(d, 790, l3, fuente(F_BOLD, 64), ROJO, BLANCO)
+        return base.convert("RGB")
+    return render, dur
+
+def prendas_video(lista, dur=1.5):
+    return [escena_prenda(a, n, tp, pr, an, i + 1, len(lista), dur) for i, (a, n, tp, pr, an) in enumerate(lista)]
+
+VIDEOS.update({
+    "04-vestidos-invitada": [escena_gancho("alejandra.jpg", "5 VESTIDOS LARGOS", "para bodas y cenas", "de Navidad", 1.7)]
+        + prendas_video([
+            ("alejandra.jpg", "Alejandra", "Vestido largo de satén", "89,90 €", None),
+            ("ainara.jpg", "Ainara", "Vestido largo de crepé y chifón", "74,90 €", "149,90 €"),
+            ("adela.jpg", "Adela", "Vestido largo cruzado", "84,90 €", None),
+            ("andrea-largo.jpg", "Andrea", "Vestido largo de lentejuelas", "99,90 €", None),
+            ("beatriz.jpg", "Beatriz", "Vestido largo de encaje", "89,90 €", None)])
+        + [escena_texto(NEGRO, BLANCO, [("¿Cuál eliges?", 92, 620, "bold", 0.0), ("Del 1 al 5", 72, 760, "rojo", 0.2),
+                                        ("2 prendas: -15 % extra", 52, 960, "fino", 0.45), ("inesolmedo.com", 56, 1080, "fino", 0.6),
+                                        ("", 0, 1300, "logo", 0.7)], 2.2)],
+    "05-nochevieja-cortos": [escena_gancho("andrea-corto.jpg", "NOCHEVIEJA", "5 vestidos cortos", "por menos de 75 €", 1.7)]
+        + prendas_video([
+            ("andrea-corto.jpg", "Andrea", "Vestido corto de lentejuelas", "64,90 €", None),
+            ("blanca.jpg", "Blanca", "Vestido corto de flecos", "69,90 €", None),
+            ("candela.jpg", "Candela", "Vestido corto con corsé", "74,90 €", None),
+            ("carlota.jpg", "Carlota", "Vestido corto de satén", "59,90 €", None),
+            ("adriana.jpg", "Adriana", "Vestido corto bordado", "59,90 €", None)])
+        + [escena_texto(NEGRO, BLANCO, [("Envíaselo a la amiga", 70, 600, "bold", 0.0), ("con la que sales", 70, 700, "bold", 0.1),
+                                        ("en Nochevieja", 70, 800, "rojo", 0.25), ("inesolmedo.com", 56, 1010, "fino", 0.5),
+                                        ("", 0, 1250, "logo", 0.6)], 2.2)],
+    "06-abrigos": [escena_gancho("violeta.jpg", "ABRIGOS", "y chaquetas de invierno", "hasta -40 %", 1.7)]
+        + prendas_video([
+            ("violeta.jpg", "Violeta", "Abrigo de pelo sintético", "120,90 €", "202,90 €"),
+            ("regina.jpg", "Regina", "Abrigo largo clásico", "54,90 €", "92,90 €"),
+            ("valentina.jpg", "Valentina", "Abrigo vaquero militar", "64,90 €", "108,90 €"),
+            ("lorena.jpg", "Lorena", "Chaqueta corta de pelo", "64,90 €", "108,90 €"),
+            ("ursula.jpg", "Úrsula", "Abrigo largo de lana", "150,90 €", None)])
+        + [escena_texto(BEIS, NEGRO, [("¿Con cuál sales", 84, 600, "bold", 0.0), ("este invierno?", 84, 710, "bold", 0.1),
+                                      ("Dímelo en comentarios", 54, 880, "fino", 0.35), ("inesolmedo.com", 56, 990, "fino", 0.5),
+                                      ("", 0, 1230, "logo", 0.6)], 2.2)],
+})
+
 if __name__ == "__main__":
     elegidos = sys.argv[1:] or list(VIDEOS)
     for n in elegidos:
