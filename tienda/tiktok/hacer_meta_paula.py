@@ -15,9 +15,9 @@ from hacer_meta_ivana import (W, H, FPS, VW, PX0, PW, CREMA, TINTA, GRANATE, GRI
 ORIGEN = "/root/.claude/uploads/0bc9e9eb-c9df-5054-b091-9c11860b69cf/"
 VIDEOS = {
     "23-paula-chocolate": (ORIGEN + "f550fd77-VIDEO_1_REELS_STORIES_1080x1920.MP4", "chocolate",
-                           "Cómoda como un pijama.", "Guapa como para salir."),
+                           "¿Otra Navidad en chándal?", "Cómoda y arreglada para las comidas en familia."),
     "24-paula-gris": (ORIGEN + "dae0cf3b-VIDEO_2_REELS_STORIES_1080x1920.MP4", "gris claro",
-                      "El conjunto que no te vas a querer quitar.", "Suave, no pica y estiliza."),
+                      "Las fotos de Navidad no perdonan el pijama viejo.", "Mejor así: suave, no pica y estiliza."),
 }
 VX, VC = 55, 650
 
