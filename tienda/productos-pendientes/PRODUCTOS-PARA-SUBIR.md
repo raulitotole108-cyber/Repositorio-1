@@ -39,3 +39,4 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Colección: «Abrigos y chaquetas» (tipo «Chaqueta») o «Tops» si es jersey cerrado. Combina con vaqueros y pantalones Duna/Clara.
 - Falta: tabla de medidas, tejido, plazo de envío, colores reales, fotos.
 - Tabla de tallas recibida (`aliexpress-jersey-pelo-tallas.jpg`), por altura y peso (no por medidas). La última fila repite «175-180»: seguramente es 180-185. Si se cae en el límite, una talla más. Ofrece XS–XL, pero en la ficha solo se veían S, M y L → confirmar.
+- ✅ 06/12: creado en Shopify en BORRADOR como «Ainhoa · Jersey de punto con pelo sintético» (/products/ainhoa), solo negro, tallas S-M-L, 89,90 €, coste 36,39 €, tipo Chaqueta. Falta: fotos del negro, tejido y plazo de envío; luego activarlo.
