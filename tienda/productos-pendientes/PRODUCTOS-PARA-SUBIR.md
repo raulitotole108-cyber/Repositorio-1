@@ -18,3 +18,12 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Tallas: XS (ES 34), S (36), M (38), L (40/42).
 - Valoración 5.0 con solo 5 vendidos: poca prueba de calidad → pedir 1 muestra antes de anunciarlo.
 - Falta: tejido, tabla de medidas, plazo de envío a España, fotos sin marca.
+
+## 06/12/2026 · Pantalón acampanado con estampado de vaca (marrón y crema)
+- Captura: `aliexpress-pantalon-vaca.png` (AliExpress).
+- Qué es: pantalón de tiro alto, ajustado arriba y muy acampanado abajo, estampado de vaca marrón sobre crema. Un solo color.
+- Precio AliExpress: 11,29 € (bajará a 10,89 € en la promo; antes 13,57 €). Cupón -2 € a partir de 18 €.
+- Solo 3 vendidos: sin prueba de calidad → pedir muestra (tejido, si transparenta el crema, largo).
+- Precio de venta propuesto: 34,90 € (coste ~11 €).
+- Colección: «Pantalones largos» (tipo «Pantalón»). Combina con corsés/bodies negros o marrones (Azucena, Elvira, Coralia) y con el blazer o chaqueta de efecto piel.
+- Falta: tallas y tabla de medidas, tejido, plazo de envío, fotos.
