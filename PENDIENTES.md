@@ -1,5 +1,12 @@
 # Pendientes del usuario (recordárselos en cuanto vuelva a escribir)
 
+## Tienda Ines Olmedo
+- [ ] 🎬 **Recordar: la chaqueta Bruna (estampado cervatillo, AliExpress) tiene VÍDEO → hacer anuncio para Meta Ads.** Pedirle el vídeo (descargado de AliExpress).
+- [ ] Productos en BORRADOR esperando fotos/tallas/tejido/envío: Ainhoa (jersey con pelo, negro) y Bruna (chaqueta cervatillo). Ver `tienda/productos-pendientes/PRODUCTOS-PARA-SUBIR.md`.
+- [ ] Apuntados para subir: vestido largo con abertura (Noa, AliExpress) y pantalón acampanado de vaca.
+
+## Canal de GTA
+
 - [ ] Subir el Short **CÓDIGO ESCONDIDO🖼️ en unas postales de gta 6** (`salida_dinero/d15-postales/`, portada en `salida_dinero/portadas/portada-d15-postales.jpg`).
 - [ ] Subir el Short **BOLSA ESCONDIDA💰 con 10.000 dólares en gta 6**, el del muelle/laboratorio de Pelican Valley (`salida_dinero/d13-muelle/`, portada `portada-d13-muelle.jpg`).
 - [ ] Subir el Short **RUTA MILLONARIA💸 50.000 dólares en gta 6** (`salida_dinero/d14-ruta-50k/`, portada `portada-d14-ruta-50k.jpg`).

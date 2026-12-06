@@ -40,3 +40,10 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Falta: tabla de medidas, tejido, plazo de envío, colores reales, fotos.
 - Tabla de tallas recibida (`aliexpress-jersey-pelo-tallas.jpg`), por altura y peso (no por medidas). La última fila repite «175-180»: seguramente es 180-185. Si se cae en el límite, una talla más. Ofrece XS–XL, pero en la ficha solo se veían S, M y L → confirmar.
 - ✅ 06/12: creado en Shopify en BORRADOR como «Ainhoa · Jersey de punto con pelo sintético» (/products/ainhoa), solo negro, tallas S-M-L, 89,90 €, coste 36,39 €, tipo Chaqueta. Falta: fotos del negro, tejido y plazo de envío; luego activarlo.
+
+## 06/12/2026 · Bruna · Chaqueta de pelo sintético estampado cervatillo
+- Captura: `aliexpress-chaqueta-cervatillo.png` (AliExpress, marca «Guobioziy», 15 vendidos, Choice, «solo quedan 9»).
+- Precio AliExpress: 35,19 € (34,19 € en la promo). Envío gratis desde 10 €.
+- ✅ Creado en Shopify en BORRADOR (/products/bruna), 89,90 €, coste 35,19 €, tipo Chaqueta.
+- 🎬 **TIENE VÍDEO en AliExpress → usarlo para un anuncio de Meta Ads** (recordárselo al usuario).
+- Falta: tallas reales (ahora tiene una variante provisional «Única (pendiente de tallas)»), tejido, plazo de envío, fotos y el vídeo.

@@ -104,7 +104,7 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
 - **URL de producto solo con un nombre propio corto.** Cada producto nuevo o importado lleva como identificador de URL
   (handle) únicamente un nombre, p. ej. `inesolmedo.com/products/naiara`, nunca el título largo. Se cambia con
   `productUpdate(handle, redirectNewHandle: true)`. Nombres ya usados: alba, carmela, valeria, martina, elena, candela,
-  olivia, aitana, ivana, ainhoa (no repetir).
+  olivia, aitana, ivana, ainhoa, bruna (no repetir).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
 - **Creativos para Facebook, Instagram y TikTok (regla del usuario, 29/11/2026):** la gente compra por impulso. Cada
