@@ -46,4 +46,5 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Precio AliExpress: 35,19 € (34,19 € en la promo). Envío gratis desde 10 €.
 - ✅ Creado en Shopify en BORRADOR (/products/bruna), 89,90 €, coste 35,19 €, tipo Chaqueta.
 - 🎬 **TIENE VÍDEO en AliExpress → usarlo para un anuncio de Meta Ads** (recordárselo al usuario).
-- Falta: tallas reales (ahora tiene una variante provisional «Única (pendiente de tallas)»), tejido, plazo de envío, fotos y el vídeo.
+- ✅ Tallas S (36), M (38), L (40/42) con medidas en cm en la ficha (`aliexpress-chaqueta-cervatillo-tallas.png`).
+- Falta: tejido, plazo de envío, fotos y el vídeo.

@@ -2,7 +2,7 @@
 
 ## Tienda Ines Olmedo
 - [ ] 🎬 **Recordar: la chaqueta Bruna (estampado cervatillo, AliExpress) tiene VÍDEO → hacer anuncio para Meta Ads.** Pedirle el vídeo (descargado de AliExpress).
-- [ ] Productos en BORRADOR esperando fotos/tallas/tejido/envío: Ainhoa (jersey con pelo, negro) y Bruna (chaqueta cervatillo). Ver `tienda/productos-pendientes/PRODUCTOS-PARA-SUBIR.md`.
+- [ ] Productos en BORRADOR esperando fotos/tejido/envío: Ainhoa (jersey con pelo, negro) y Bruna (chaqueta cervatillo, ya tiene tallas). Ver `tienda/productos-pendientes/PRODUCTOS-PARA-SUBIR.md`.
 - [ ] Apuntados para subir: vestido largo con abertura (Noa, AliExpress) y pantalón acampanado de vaca.
 
 ## Canal de GTA
