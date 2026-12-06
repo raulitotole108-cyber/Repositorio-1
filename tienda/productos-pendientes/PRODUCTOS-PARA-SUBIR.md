@@ -27,3 +27,14 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Precio de venta propuesto: 34,90 € (coste ~11 €).
 - Colección: «Pantalones largos» (tipo «Pantalón»). Combina con corsés/bodies negros o marrones (Azucena, Elvira, Coralia) y con el blazer o chaqueta de efecto piel.
 - Falta: tallas y tabla de medidas, tejido, plazo de envío, fotos.
+
+## 06/12/2026 · Jersey de punto canalé con cremallera, cuello y puños de pelo sintético
+- Captura: `aliexpress-jersey-pelo.png` (AliExpress, tienda «ONLY Outfit Store»).
+- Qué es: jersey/chaqueta corta de punto acanalado, manga larga, cremallera delantera, cuello alto y puños con pelo sintético.
+- Precio AliExpress: 40,39 € (antes 89,49 €). Cupón -4 € a partir de 39 € → ~36,39 €.
+- «4.5 · 5.000+ vendidos» es de la TIENDA entera, no de este jersey.
+- ⚠️ Color: el vídeo lo enseña en crema/beis, pero el único color que se ve en la ficha es «black» (negro con pelo marrón). Confirmar qué colores hay antes de usar el vídeo crema.
+- Tallas: S (ES 36), M (38), L (40/42).
+- Precio de venta propuesto: 89,90 € (con un coste de ~36 € es el mínimo razonable; margen justo para anuncios).
+- Colección: «Abrigos y chaquetas» (tipo «Chaqueta») o «Tops» si es jersey cerrado. Combina con vaqueros y pantalones Duna/Clara.
+- Falta: tabla de medidas, tejido, plazo de envío, colores reales, fotos.
