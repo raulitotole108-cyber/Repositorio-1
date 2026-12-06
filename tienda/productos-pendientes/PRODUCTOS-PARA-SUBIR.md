@@ -38,3 +38,4 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Precio de venta propuesto: 89,90 € (con un coste de ~36 € es el mínimo razonable; margen justo para anuncios).
 - Colección: «Abrigos y chaquetas» (tipo «Chaqueta») o «Tops» si es jersey cerrado. Combina con vaqueros y pantalones Duna/Clara.
 - Falta: tabla de medidas, tejido, plazo de envío, colores reales, fotos.
+- Tabla de tallas recibida (`aliexpress-jersey-pelo-tallas.jpg`), por altura y peso (no por medidas). La última fila repite «175-180»: seguramente es 180-185. Si se cae en el límite, una talla más. Ofrece XS–XL, pero en la ficha solo se veían S, M y L → confirmar.
