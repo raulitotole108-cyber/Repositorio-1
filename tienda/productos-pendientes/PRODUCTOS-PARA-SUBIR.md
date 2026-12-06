@@ -10,3 +10,11 @@ Lista de prendas que el usuario quiere subir. Cuando se suban: handle con un nom
 - Proveedor posible: AliExpress https://a.aliexpress.com/_EvXWsN4 (06/12; no se pudo abrir desde aquí).
 - **Falta:** precio de coste, fotos propias o del proveedor (la del anuncio es de otra marca y no se puede usar en la ficha), tallas, composición del tejido y precio de venta.
 - Nombre propuesto para la URL: `/products/martina` ya está usado → proponer `noa` o `lola` cuando se cree.
+
+### Datos de AliExpress (captura del 06/12, `aliexpress-vestido-corte-cintura.png`)
+- Título: «Vestido largo ajustado… sin mangas, vestido de noche sexy de cintura…». **Es un vestido de una pieza** (cuello halter alto, abertura lateral en la cintura, falda larga ajustada tipo sirena), no body + falda.
+- Precio: 19,29 € (antes 26,39 €; cupón -2 € a partir de 18 €). IVA incluido.
+- Colores: negro, teja/óxido y chocolate.
+- Tallas: XS (ES 34), S (36), M (38), L (40/42).
+- Valoración 5.0 con solo 5 vendidos: poca prueba de calidad → pedir 1 muestra antes de anunciarlo.
+- Falta: tejido, tabla de medidas, plazo de envío a España, fotos sin marca.
