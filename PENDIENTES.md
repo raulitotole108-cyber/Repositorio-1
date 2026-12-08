@@ -1,7 +1,7 @@
 # Pendientes del usuario (recordárselos en cuanto vuelva a escribir)
 
 ## Tienda Ines Olmedo
-- [ ] 📸 **Pedirle las FOTOS de los productos en borrador** (las descarga él de la app de AliExpress: yo no puedo, AliExpress bloquea con captcha). Ainhoa (jersey con pelo, solo en NEGRO) y Bruna (chaqueta cervatillo). Greta (corsé halter, /products/greta) YA TIENE FOTOS: activo, 39,99 €, negro/marrón/burdeos, tallas S-M-L (confirmadas por el usuario) → falta publicarlo en los canales de venta. Con las fotos, subirlas y activar los productos. El envío es el de la tienda (gratis + 30 días).
+- [ ] 📸 **Pedirle las FOTOS de los productos en borrador** (las descarga él de la app de AliExpress: yo no puedo, AliExpress bloquea con captcha). Ainhoa (jersey con pelo, solo en NEGRO) y Bruna (chaqueta cervatillo). Greta (corsé halter, /products/greta) YA TIENE FOTOS: activo, 49,99 € (sin tachado: el usuario pidió 79,99 tachado; no lo puse porque nunca ha costado eso), negro/marrón/burdeos, tallas S-M-L (confirmadas por el usuario) → falta publicarlo en los canales de venta. Con las fotos, subirlas y activar los productos. El envío es el de la tienda (gratis + 30 días).
 - [ ] 🎬 **Recordar: la chaqueta Bruna (estampado cervatillo, AliExpress) tiene VÍDEO → hacer anuncio para Meta Ads.** Pedirle el vídeo (descargado de AliExpress).
 - [ ] Productos en BORRADOR esperando fotos/tejido/envío: Ainhoa (jersey con pelo, negro) , Bruna (chaqueta cervatillo, ya tiene tallas).  Ver `tienda/productos-pendientes/PRODUCTOS-PARA-SUBIR.md`.
 - [ ] Apuntados para subir: vestido largo con abertura (Noa, AliExpress) y pantalón acampanado de vaca.
