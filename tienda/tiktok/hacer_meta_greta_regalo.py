@@ -2,12 +2,14 @@
 Regla de la usuaria: el texto NUNCA tapa el vídeo ni las fotos; va en franjas y columnas crema aparte.
 Precio actualizado (lista de precios de España al -5 %): 47,49 €; con el código NAVIDAD10 (-10 %, hasta el 31/12):
 42,74 €. Sin precio tachado inventado: lo único tachado es el precio de hoy frente al precio con el código.
-Solo se usa el vídeo de Greta (prendas/greta/video-1.mp4). El de «Made for each other» es de Je ne sais pas y no se usa.
+Vídeo 1: prendas/greta/video-1.mp4. Vídeo 2 (el de la sala blanca, grabado por la usuaria): prendas/greta/video-2.mp4,
+se genera con VIDEO=prendas/greta/video-2.mp4 NOMBRE=39-greta-regalo-v2 Y916=560 SOLO_VIDEO=1.
 Salidas:
 - 38-greta-regalo-video-4x5-{voz,musica}.mp4  vídeo a la izquierda, texto en la columna crema.
 - 38-greta-regalo-video-9x16-{voz,musica}.mp4 franja de texto arriba (debajo de la zona del perfil) y vídeo debajo.
 - 38-greta-regalo-3-fotos-{4x5,9x16}.jpg       las 3 fotos del proveedor con el texto en franjas aparte.
 Uso: python3 hacer_meta_greta_regalo.py"""
+import os
 import subprocess
 from PIL import Image, ImageDraw
 from hacer_videos import fuente, ease, F_BOLD, F_MED, SALIDA, LOGO_N
@@ -15,8 +17,10 @@ from hacer_videos_2 import F_BLACK, F_ITALIANA, F_CORM_IT
 from hacer_meta_ivana import W, H, FPS, VW, PX0, PW, CREMA, TINTA, GRANATE, GRIS, LOGO, bloque, pastilla
 from hacer_meta_greta import collage, logo, centrado
 
-ORIGEN = str(SALIDA / "prendas/greta/video-1.mp4")
-NOMBRE = "38-greta-regalo"
+ORIGEN = str(SALIDA / os.environ.get("VIDEO", "prendas/greta/video-1.mp4"))
+NOMBRE = os.environ.get("NOMBRE", "38-greta-regalo")
+Y916 = int(os.environ.get("Y916", "110"))      # desde dónde se recorta el vídeo en el 9:16
+SOLO_VIDEO = os.environ.get("SOLO_VIDEO") == "1"
 ROJO = (200, 16, 46)
 VX, VC = 55, 650
 ESCALA = "scale={w}:{h}:flags=lanczos,unsharp=5:5:0.6:5:5:0.0"
@@ -156,7 +160,7 @@ def hacer_9x16(musica, sufijo):
     entrada_a, mapa_a = audio(musica, 2)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ORIGEN, "-loop", "1", "-framerate", str(FPS), "-i", str(cab), *entrada_a,
                     "-filter_complex",
-                    f"[0:v]fps={FPS},{ESCALA.format(w=1080, h=1920)},crop=1080:1350:0:110,setsar=1[v0];"
+                    f"[0:v]fps={FPS},{ESCALA.format(w=1080, h=1920)},crop=1080:1350:0:{Y916},setsar=1[v0];"
                     f"[1:v][v0]vstack=inputs=2:shortest=1,format=yuv420p[v]",
                     "-map", "[v]", *mapa_a, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out)], check=True)
@@ -200,8 +204,9 @@ def imagen_9x16():
 
 if __name__ == "__main__":
     import musica as m
-    imagen_4x5()
-    imagen_9x16()
+    if not SOLO_VIDEO:
+        imagen_4x5()
+        imagen_9x16()
     dur = duracion(ORIGEN)
     wav = str(SALIDA / f"musica-{NOMBRE}.wav")
     m.guardar(m.crear(dur), wav)
