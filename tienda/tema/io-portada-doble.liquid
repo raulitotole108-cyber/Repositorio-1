@@ -1,6 +1,6 @@
 {%- comment -%}
   Portada navideña (12/12), estilo «foto ambientada + texto encima».
-  Hasta el 25/12 sale Sara (Navidad); desde el 26/12, Ivana (Nochevieja). El cambio lo hace el navegador por fecha.
+  Alterna cada 7 s, con fundido, entre Sara (Navidad) e Ivana (Nochevieja).
   Debajo, círculos de categorías.
 {%- endcomment -%}
 {%- assign io_circ = 'vestidos-largos|Vestidos largos,vestidos-cortos|Vestidos cortos,abrigos-y-chaquetas|Abrigos,monos-y-conjuntos|Conjuntos,tops-y-corses|Tops y corsés,regalos-menos-de-30|Regalos −30 €,estolas-y-complementos|Estolas,novedades|Novedades' | split: ',' -%}
@@ -15,8 +15,8 @@
   </a>
   <a class="io-pn__foto io-pn__foto--nochevieja" href="{{ enlace }}" aria-label="Ver las ofertas de Nochevieja">
     <picture>
-      {%- if section.settings.nv_ord != blank -%}<source media="(min-width: 750px)" data-srcset="{{ section.settings.nv_ord | image_url: width: 1600 }} 1600w, {{ section.settings.nv_ord | image_url: width: 2400 }} 2400w" sizes="100vw">{%- endif -%}
-      {%- if section.settings.nv_mov != blank -%}<img data-src="{{ section.settings.nv_mov | image_url: width: 900 }}" data-srcset="{{ section.settings.nv_mov | image_url: width: 600 }} 600w, {{ section.settings.nv_mov | image_url: width: 900 }} 900w, {{ section.settings.nv_mov | image_url: width: 1200 }} 1200w" sizes="100vw" alt="{{ section.settings.nv_mov.alt | escape }}">{%- endif -%}
+      {%- if section.settings.nv_ord != blank -%}<source media="(min-width: 750px)" srcset="{{ section.settings.nv_ord | image_url: width: 1600 }} 1600w, {{ section.settings.nv_ord | image_url: width: 2400 }} 2400w" sizes="100vw">{%- endif -%}
+      {%- if section.settings.nv_mov != blank -%}<img src="{{ section.settings.nv_mov | image_url: width: 900 }}" srcset="{{ section.settings.nv_mov | image_url: width: 600 }} 600w, {{ section.settings.nv_mov | image_url: width: 900 }} 900w, {{ section.settings.nv_mov | image_url: width: 1200 }} 1200w" sizes="100vw" alt="{{ section.settings.nv_mov.alt | escape }}">{%- endif -%}
     </picture>
   </a>
   <span class="io-pn__velo" aria-hidden="true"></span>
@@ -36,10 +36,14 @@
   .io-pn__foto { position: absolute; inset: 0; display: block; }
   .io-pn__foto picture, .io-pn__foto img { display: block; width: 100%; height: 100%; }
   .io-pn__foto img { object-fit: cover; object-position: 50% 12%; animation: io-pn-zoom 20s ease-in-out infinite alternate; transform-origin: 50% 30%; }
-  .io-pn__foto--nochevieja, .io-pn .io-pn__t-nv { display: none; }
-  .io-pn[data-fase="nochevieja"] .io-pn__foto--navidad, .io-pn[data-fase="nochevieja"] .io-pn__t-nav { display: none; }
-  .io-pn[data-fase="nochevieja"] .io-pn__foto--nochevieja { display: block; }
+  .io-pn__foto { transition: opacity 1.6s ease; }
+  .io-pn__foto--nochevieja { opacity: 0; pointer-events: none; }
+  .io-pn[data-fase="nochevieja"] .io-pn__foto--navidad { opacity: 0; pointer-events: none; }
+  .io-pn[data-fase="nochevieja"] .io-pn__foto--nochevieja { opacity: 1; pointer-events: auto; }
+  .io-pn .io-pn__t-nv, .io-pn[data-fase="nochevieja"] .io-pn__t-nav { display: none; }
   .io-pn[data-fase="nochevieja"] .io-pn__t-nv { display: inline; }
+  .io-pn__pre, .io-pn__firma { transition: opacity .6s ease; }
+  .io-pn.io-pn--fuera .io-pn__pre, .io-pn.io-pn--fuera .io-pn__firma { opacity: 0; }
   @keyframes io-pn-zoom { from { transform: scale(1); } to { transform: scale(1.06); } }
   .io-pn__velo { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(20,10,5,0) 38%, rgba(20,10,5,.55) 70%, rgba(20,10,5,.82) 100%); }
   .io-pn__texto { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 1.6rem 2rem; pointer-events: none; color: #fff; }
@@ -85,14 +89,15 @@
 <script>
 (function () {
   var s = document.querySelector('.io-pn'); if (!s) return;
-  var NOCHEVIEJA = Date.UTC(2026, 11, 25, 23, 0, 0);
   var FIN = Date.UTC(2026, 11, 31, 22, 59, 59);
-  var ahora = Date.now();
-  if (/[?&]io_fase=nochevieja/.test(location.search)) ahora = NOCHEVIEJA + 1;
-  if (ahora >= NOCHEVIEJA && s.querySelector('.io-pn__foto--nochevieja img')) {
-    s.querySelectorAll('.io-pn__foto--nochevieja [data-srcset]').forEach(function (e) { e.srcset = e.dataset.srcset; });
-    s.querySelectorAll('.io-pn__foto--nochevieja [data-src]').forEach(function (e) { e.src = e.dataset.src; });
-    s.dataset.fase = 'nochevieja';
+  if (s.querySelector('.io-pn__foto--nochevieja img') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setInterval(function () {
+      s.classList.add('io-pn--fuera');
+      setTimeout(function () {
+        s.dataset.fase = s.dataset.fase === 'navidad' ? 'nochevieja' : 'navidad';
+        s.classList.remove('io-pn--fuera');
+      }, 600);
+    }, 7000);
   }
   var p = s.querySelector('.io-pn__promo'); if (!p || Date.now() >= FIN) return;
   var r = p.querySelector('.io-pn__reloj'); p.hidden = false;
@@ -111,8 +116,8 @@
   "settings": [
     { "type": "image_picker", "id": "nav_mov", "label": "Navidad · foto móvil (4:5)" },
     { "type": "image_picker", "id": "nav_ord", "label": "Navidad · foto ordenador (16:9)" },
-    { "type": "image_picker", "id": "nv_mov", "label": "Nochevieja · foto móvil (4:5), desde el 26/12" },
-    { "type": "image_picker", "id": "nv_ord", "label": "Nochevieja · foto ordenador (16:9), desde el 26/12" },
+    { "type": "image_picker", "id": "nv_mov", "label": "Nochevieja · foto móvil (4:5)" },
+    { "type": "image_picker", "id": "nv_ord", "label": "Nochevieja · foto ordenador (16:9)" },
     { "type": "url", "id": "enlace", "label": "Enlace" }
   ],
   "presets": [{ "name": "Portada Navidad" }]
