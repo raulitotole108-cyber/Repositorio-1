@@ -22,14 +22,15 @@ def cierre(W, H, nombre):
     cx(d, y, 'inesolmedo.com', ImageFont.truetype(SANS, 44), (255, 255, 255, 255), W); im.save(nombre)
 VIDEOS = [('raw1.mp4', 'noa-tipazo', 'Cómodo…', 'y te hace este tipazo'),
           ('raw2.mp4', 'noa-comida-navidad', 'Comida de Navidad: 1', 'Vaqueros: 0')]
-for W, H, suf, crop in [(1080, 1920, '9x16', None), (1080, 1350, '4x5', 'crop=iw:iw*1350/1080:0:(ih-iw*1350/1080)*0.35')]:
-    cierre(W, H, f'cierre-{suf}.png')
-    for raw, nombre, l1, l2 in VIDEOS:
-        gancho(l1, l2, W, H, int(H * (0.62 if suf == '9x16' else 0.66)), f'gancho-{nombre}-{suf}.png')
-        vf = (f"[0:v]{crop + ',' if crop else ''}scale={W}:{H},fps=30,tpad=stop_mode=clone:stop_duration=2[v];"
-              f"[v][1:v]overlay=0:0:enable='lt(t,2.2)'[a];[a][2:v]overlay=0:0:enable='gte(t,8)'[o]")
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', f'gancho-{nombre}-{suf}.png', '-i', f'cierre-{suf}.png',
-                        '-filter_complex', vf + ';[0:a]apad=pad_dur=2[au]', '-map', '[o]', '-map', '[au]', '-t', '10',
-                        '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart',
-                        f'{nombre}-{suf}.mp4'], check=True)
-        print(nombre, suf)
+if __name__ == "__main__":
+    for W, H, suf, crop in [(1080, 1920, '9x16', None), (1080, 1350, '4x5', 'crop=iw:iw*1350/1080:0:(ih-iw*1350/1080)*0.35')]:
+        cierre(W, H, f'cierre-{suf}.png')
+        for raw, nombre, l1, l2 in VIDEOS:
+            gancho(l1, l2, W, H, int(H * (0.62 if suf == '9x16' else 0.66)), f'gancho-{nombre}-{suf}.png')
+            vf = (f"[0:v]{crop + ',' if crop else ''}scale={W}:{H},fps=30,tpad=stop_mode=clone:stop_duration=2[v];"
+                  f"[v][1:v]overlay=0:0:enable='lt(t,2.2)'[a];[a][2:v]overlay=0:0:enable='gte(t,8)'[o]")
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', f'gancho-{nombre}-{suf}.png', '-i', f'cierre-{suf}.png',
+                            '-filter_complex', vf + ';[0:a]apad=pad_dur=2[au]', '-map', '[o]', '-map', '[au]', '-t', '10',
+                            '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart',
+                            f'{nombre}-{suf}.mp4'], check=True)
+            print(nombre, suf)
