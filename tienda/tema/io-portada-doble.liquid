@@ -1,6 +1,6 @@
 {%- comment -%}
   Portada navideña (12/12), estilo «foto ambientada + texto encima».
-  Alterna cada 7 s, con fundido, entre Sara (Navidad) e Ivana (Nochevieja).
+  Alterna cada 3,5 s, con fundido, entre Sara (Navidad) e Ivana (Nochevieja).
   Debajo, círculos de categorías.
 {%- endcomment -%}
 {%- assign io_circ = 'vestidos-largos|Vestidos largos,vestidos-cortos|Vestidos cortos,abrigos-y-chaquetas|Abrigos,monos-y-conjuntos|Conjuntos,tops-y-corses|Tops y corsés,regalos-menos-de-30|Regalos −30 €,estolas-y-complementos|Estolas,novedades|Novedades' | split: ',' -%}
@@ -36,7 +36,7 @@
   .io-pn__foto { position: absolute; inset: 0; display: block; }
   .io-pn__foto picture, .io-pn__foto img { display: block; width: 100%; height: 100%; }
   .io-pn__foto img { object-fit: cover; object-position: 50% 12%; animation: io-pn-zoom 20s ease-in-out infinite alternate; transform-origin: 50% 30%; }
-  .io-pn__foto { transition: opacity 1.6s ease; }
+  .io-pn__foto { transition: opacity 1.1s ease; }
   .io-pn__foto--nochevieja { opacity: 0; pointer-events: none; }
   .io-pn[data-fase="nochevieja"] .io-pn__foto--navidad { opacity: 0; pointer-events: none; }
   .io-pn[data-fase="nochevieja"] .io-pn__foto--nochevieja { opacity: 1; pointer-events: auto; }
@@ -97,7 +97,7 @@
         s.dataset.fase = s.dataset.fase === 'navidad' ? 'nochevieja' : 'navidad';
         s.classList.remove('io-pn--fuera');
       }, 600);
-    }, 7000);
+    }, 3500);
   }
   var p = s.querySelector('.io-pn__promo'); if (!p || Date.now() >= FIN) return;
   var r = p.querySelector('.io-pn__reloj'); p.hidden = false;
