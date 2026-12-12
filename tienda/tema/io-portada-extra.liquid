@@ -1,0 +1,97 @@
+{%- comment -%} Portada (12/12): zoom lento en la foto, línea de oferta real con cuenta atrás, botón de Regalos y fila de círculos con colecciones reales. {%- endcomment -%}
+{%- if template.name == 'index' -%}
+{%- assign io_circ = 'vestidos-largos|Vestidos largos,vestidos-cortos|Vestidos cortos,abrigos-y-chaquetas|Abrigos,monos-y-conjuntos|Conjuntos,tops-y-corses|Tops y corsés,regalos-menos-de-30|Regalos −30 €,estolas-y-complementos|Estolas,novedades|Novedades' | split: ',' -%}
+<template id="io-circulos-tpl">
+  <nav class="io-circulos" aria-label="Comprar por categoría">
+    <div class="io-circulos__fila">
+      {%- for par in io_circ -%}
+        {%- assign p = par | split: '|' -%}
+        {%- assign c = collections[p[0]] -%}
+        {%- if c != blank -%}
+          {%- assign img = c.image | default: c.products.first.featured_image -%}
+          <a class="io-circulo" href="{{ c.url }}">
+            <span class="io-circulo__img">{% if img %}<img src="{{ img | image_url: width: 220 }}" alt="" width="110" height="110" loading="lazy">{% endif %}</span>
+            <span class="io-circulo__txt">{{ p[1] }}</span>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </nav>
+</template>
+<style>
+  /* Zoom lento */
+  slideshow-component .slideshow__slide .banner__media img { animation: io-zoom 18s ease-in-out infinite alternate; transform-origin: 30% 30%; }
+  @keyframes io-zoom { from { transform: scale(1); } to { transform: scale(1.09); } }
+  /* Línea de oferta */
+  .io-promo { display: inline-flex; align-items: center; gap: .7rem; flex-wrap: wrap; margin-top: 1.2rem; padding: .55rem 1.2rem; border: 1px solid rgba(231,201,130,.75); border-radius: 999px; background: rgba(20,12,6,.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); color: #F3DDA4; font-size: 1.15rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; }
+  .io-promo b { color: #fff; font-weight: 600; letter-spacing: .1em; }
+  .io-promo .io-promo__sep { opacity: .6; }
+  .io-promo .io-promo__reloj { font-variant-numeric: tabular-nums; color: #fff; }
+  /* Segundo botón */
+  slideshow-component .banner__buttons { gap: 1rem; flex-wrap: nowrap; }
+  slideshow-component .banner__buttons .io-btn-reg { background: transparent !important; color: #fff !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.9) !important; }
+  slideshow-component .banner__buttons .io-btn-reg:hover { background: #E7C982 !important; color: #1C1A17 !important; box-shadow: inset 0 0 0 1px #E7C982 !important; }
+  /* Círculos */
+  .io-circulos { background: #fff; padding: 1.8rem 0 .6rem; border-bottom: 1px solid #eee7dc; }
+  .io-circulos__fila { display: flex; gap: 1.8rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 1.6rem .8rem; scrollbar-width: none; justify-content: flex-start; max-width: 120rem; margin: 0 auto; }
+  .io-circulos__fila::-webkit-scrollbar { display: none; }
+  .io-circulo { flex: 0 0 auto; width: 7.6rem; display: flex; flex-direction: column; align-items: center; gap: .7rem; text-decoration: none; color: #1C1A17; scroll-snap-align: start; }
+  .io-circulo__img { width: 7.2rem; height: 7.2rem; border-radius: 50%; padding: 2px; background: linear-gradient(135deg, #A9772E, #F6E2A8 45%, #C99A47 70%, #7A1E2C); display: block; transition: transform .25s; }
+  .io-circulo__img img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; border-radius: 50%; border: 2px solid #fff; display: block; background: #f3efe8; }
+  .io-circulo:hover .io-circulo__img { transform: translateY(-2px) scale(1.04); }
+  .io-circulo__txt { font-size: 1.15rem; letter-spacing: .04em; text-align: center; line-height: 1.25; }
+  @media screen and (min-width: 750px) {
+    .io-circulos { padding: 2.6rem 0 1.4rem; }
+    .io-circulos__fila { justify-content: center; gap: 3.2rem; }
+    .io-circulo { width: 10rem; }
+    .io-circulo__img { width: 9.4rem; height: 9.4rem; }
+    .io-circulo__txt { font-size: 1.3rem; }
+  }
+  @media screen and (max-width: 749px) {
+    slideshow-component .slideshow.banner, slideshow-component .slideshow__slide { min-height: 33rem !important; height: 33rem !important; }
+    .io-promo { font-size: .95rem; letter-spacing: .1em; padding: .45rem 1rem; gap: .5rem; margin-top: .9rem; }
+    slideshow-component .banner__buttons .button { padding: 0 1.8rem !important; font-size: 1.15rem !important; }
+  }
+  @media (prefers-reduced-motion: reduce) { slideshow-component .slideshow__slide .banner__media img { animation: none; } }
+</style>
+<script>
+(function () {
+  var FIN = Date.UTC(2026, 11, 31, 22, 59, 59);
+  function dos(n) { return (n < 10 ? '0' : '') + n; }
+  function montar() {
+    var s = document.querySelector('slideshow-component');
+    if (!s || s.dataset.ioExtra) return;
+    s.dataset.ioExtra = '1';
+    var box = s.querySelector('.banner__box');
+    var txt = box && box.querySelector('.banner__text');
+    var botones = box && box.querySelector('.banner__buttons');
+    if (box && Date.now() < FIN) {
+      var p = document.createElement('div');
+      p.className = 'io-promo';
+      p.innerHTML = '<span>Código <b>NAVIDAD10</b> · −10 % extra</span><span class="io-promo__sep">·</span><span>Termina en <span class="io-promo__reloj"></span></span>';
+      (txt || box.firstChild).insertAdjacentElement('afterend', p);
+      var r = p.querySelector('.io-promo__reloj');
+      var tic = function () {
+        var t = Math.max(0, Math.floor((FIN - Date.now()) / 1000));
+        var d = Math.floor(t / 86400), h = Math.floor(t % 86400 / 3600), m = Math.floor(t % 3600 / 60), sg = t % 60;
+        r.textContent = d + 'd ' + dos(h) + ':' + dos(m) + ':' + dos(sg);
+        if (t === 0) p.remove();
+      };
+      tic(); setInterval(tic, 1000);
+    }
+    if (botones && !botones.querySelector('.io-btn-reg')) {
+      var b1 = botones.querySelector('a');
+      var b2 = document.createElement('a');
+      b2.className = (b1 ? b1.className : 'button') + ' io-btn-reg';
+      b2.href = '/collections/ideas-de-regalo';
+      b2.textContent = 'Regalos 🎁';
+      botones.appendChild(b2);
+    }
+    var tpl = document.getElementById('io-circulos-tpl');
+    var sec = s.closest('.shopify-section');
+    if (tpl && sec && !document.querySelector('.io-circulos')) sec.insertAdjacentElement('afterend', tpl.content.firstElementChild.cloneNode(true));
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar); else montar();
+})();
+</script>
+{%- endif -%}
