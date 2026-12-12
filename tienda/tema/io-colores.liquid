@@ -1,0 +1,62 @@
+{%- comment -%}
+  Círculos de color (12/12): pinta cada círculo según el NOMBRE del color, aunque no esté escrito exacto
+  («Rojo cereza», «Marrón Oscuro», «Azul klein»…). Antes, cualquier nombre que no estuviera en la lista salía beige.
+{%- endcomment -%}
+<script>
+(function () {
+  var REGLAS = [
+    ['raya diplomatica', '#6E1322'], ['duquesa cereza', '#9B1B30'], ['duquesa negro', '#141210'],
+    ['rojo cereza', '#9B1B30'], ['cereza', '#9B1B30'],
+    ['ciruela marron', '#5A3A3A'], ['marron ciruela', '#5A3A3A'], ['ciruela', '#5A3A3A'],
+    ['marron oscuro', '#3E2A20'], ['marron moca', '#7A5C48'], ['moca', '#7A5C48'], ['chocolate', '#4A3228'],
+    ['caramelo', '#A8693A'], ['camel', '#B98A55'], ['barro', '#9A6A4E'], ['hazel', '#8E6B45'], ['taupe', '#A89684'], ['topo', '#A89684'], ['marron', '#5C4033'],
+    ['azul marino', '#22304F'], ['azul oscuro', '#1F2A44'], ['azul klein', '#1F3FBF'], ['azul empolvado', '#8FA8C4'],
+    ['azul glaciar', '#C4D6DD'], ['glaciar', '#C4D6DD'], ['azul celeste', '#AFC8DE'], ['azul bebe', '#AFC8DE'], ['azul claro', '#AFC8DE'], ['celeste', '#AFC8DE'],
+    ['azul vaquero', '#5B7A99'], ['turquesa', '#3FA6A1'], ['azul', '#2F5BA8'],
+    ['verde oliva oscuro', '#4E4F2A'], ['oliva claro', '#8C8C55'], ['verde oliva', '#6B6B3A'], ['oliva', '#6B6B3A'],
+    ['verde esmeralda', '#1F6F54'], ['esmeralda', '#1F6F54'], ['verde salvia', '#A9B99F'], ['salvia', '#A9B99F'],
+    ['verde menta', '#BFE0CE'], ['menta', '#BFE0CE'], ['verde militar', '#5A5E3A'], ['verde musgo', '#5C6B3A'],
+    ['verde oscuro', '#24432F'], ['verde claro', '#9CC9A0'], ['caqui', '#897C5E'], ['verde', '#3F6B4A'],
+    ['gris marengo', '#4A4A4E'], ['gris oscuro', '#4A4A4E'], ['gris plomo', '#55585C'], ['antracita', '#3A3A3A'],
+    ['gris acero', '#707B85'], ['gris jaspeado', '#A9A9A9'], ['gris claro', '#C6C6C6'], ['gris', '#8C8C8C'],
+    ['rosa empolvado', '#E8C4C4'], ['rosa palo', '#EBC9CD'], ['rosa claro', '#F2C9D3'], ['rosa viejo', '#C48B93'],
+    ['frambuesa', '#B4324F'], ['fucsia', '#C32B74'], ['salmon', '#F0A08A'], ['coral', '#E36E5C'], ['melocoton', '#F0B393'], ['rosa', '#E79FB4'],
+    ['naranja quemado', '#C2571F'], ['naranja', '#D2652B'], ['teja', '#B5603C'], ['terracota', '#B5603C'],
+    ['amarillo limon', '#F2E27A'], ['limon', '#F2E27A'], ['amarillo claro', '#F5E6A3'], ['mostaza', '#CDA02B'], ['amarillo', '#E8C84A'],
+    ['burdeos', '#6E1322'], ['granate', '#7A1F2B'], ['vino', '#65222B'], ['rojo', '#B3261E'],
+    ['morado', '#6B4A8C'], ['lila', '#B9A3CE'], ['lavanda', '#C6BCE0'], ['malva', '#A98096'],
+    ['dorado', 'linear-gradient(135deg,#C9A227,#F2DFA0 45%,#B8891F)'], ['oro', 'linear-gradient(135deg,#C9A227,#F2DFA0 45%,#B8891F)'],
+    ['plateado', 'linear-gradient(135deg,#D9D9D9,#F5F5F5 45%,#B8B8B8)'], ['plata', 'linear-gradient(135deg,#D9D9D9,#F5F5F5 45%,#B8B8B8)'],
+    ['champan', '#E6D5B8'], ['bronce', '#9C6B3F'], ['cobre', '#B06A3F'],
+    ['blanco crema', '#F3E9D9'], ['crema', '#F3E9D9'], ['marfil', '#F2EADA'], ['perla', '#EDE7DD'], ['natural', '#E9DFCC'],
+    ['arena', '#DCCDB4'], ['beige', '#D8C3A5'], ['beis', '#D8C3A5'], ['nude', '#E3C9B6'], ['blanco', '#FFFFFF'],
+    ['negro', '#141210'], ['leopardo', 'radial-gradient(circle at 30% 30%,#3A2A1C 12%,transparent 13%),radial-gradient(circle at 70% 65%,#3A2A1C 12%,transparent 13%),#C8955A'],
+    ['unico', '#D9D2C8']
+  ];
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim(); }
+  function uno(t) { for (var i = 0; i < REGLAS.length; i++) { if ((' ' + t + ' ').indexOf(' ' + REGLAS[i][0] + ' ') !== -1 || t.indexOf(REGLAS[i][0]) === 0) return REGLAS[i][1]; } return null; }
+  function color(v) {
+    var t = norm(v);
+    var partes = t.split(/\s*(?:\/| y )\s*/);
+    if (partes.length === 2) {
+      var a = uno(partes[0]), b = uno(partes[1]);
+      function solido(c) { return c && c.indexOf('gradient') !== -1 ? (c.indexOf('#C9A227') !== -1 ? '#D4AF37' : '#C0C0C0') : c; }
+      a = solido(a); b = solido(b);
+      if (a && b) return 'linear-gradient(135deg,' + a + ' 50%,' + b + ' 50%)';
+    }
+    return uno(t);
+  }
+  function pintar(raiz) {
+    (raiz || document).querySelectorAll('.io-color input[type=radio]').forEach(function (inp) {
+      var lab = inp.nextElementSibling; if (!lab || lab.tagName !== 'LABEL') return;
+      var c = color(inp.value); if (c) lab.style.setProperty('--io-swatch', c);
+    });
+  }
+  function iniciar() {
+    pintar();
+    new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) { if (ms[i].addedNodes.length) { pintar(); break; } } })
+      .observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})();
+</script>
