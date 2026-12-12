@@ -1,23 +1,33 @@
-{%- comment -%} Portada de dos fotos (12/12), inspirada en el formato «collage» con titular central. Debajo, círculos de categorías. {%- endcomment -%}
-{%- assign img_izq = section.settings.imagen_izq -%}
-{%- assign img_der = section.settings.imagen_der -%}
-{%- if img_der == blank -%}{%- assign img_der = collections['vestidos-largos'].image -%}{%- endif -%}
+{%- comment -%}
+  Portada navideña (12/12), estilo «foto ambientada + texto encima».
+  Hasta el 25/12 sale Sara (Navidad); desde el 26/12, Ivana (Nochevieja). El cambio lo hace el navegador por fecha.
+  Debajo, círculos de categorías.
+{%- endcomment -%}
 {%- assign io_circ = 'vestidos-largos|Vestidos largos,vestidos-cortos|Vestidos cortos,abrigos-y-chaquetas|Abrigos,monos-y-conjuntos|Conjuntos,tops-y-corses|Tops y corsés,regalos-menos-de-30|Regalos −30 €,estolas-y-complementos|Estolas,novedades|Novedades' | split: ',' -%}
+{%- assign enlace = section.settings.enlace | default: '/collections/ofertas-navidad' -%}
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
-<section class="io-pd">
-  <a class="io-pd__fotos" href="{{ section.settings.enlace | default: '/collections/ofertas-navidad' }}" aria-label="Ver las ofertas de Navidad">
-    <span class="io-pd__foto io-pd__foto--izq">{% if img_izq != blank %}{{ img_izq | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 750px) 50vw, 50vw', widths: '400, 600, 800, 1000, 1400', alt: '' }}{% endif %}</span>
-    <span class="io-pd__foto io-pd__foto--der">{% if img_der != blank %}{{ img_der | image_url: width: 1200 | image_tag: loading: 'eager', sizes: '(min-width: 750px) 50vw, 50vw', widths: '400, 600, 800, 1200', alt: '' }}{% endif %}</span>
-    <span class="io-pd__velo" aria-hidden="true"></span>
+<section class="io-pn" data-fase="navidad">
+  <a class="io-pn__foto io-pn__foto--navidad" href="{{ enlace }}" aria-label="Ver las ofertas de Navidad">
+    <picture>
+      {%- if section.settings.nav_ord != blank -%}<source media="(min-width: 750px)" srcset="{{ section.settings.nav_ord | image_url: width: 1600 }} 1600w, {{ section.settings.nav_ord | image_url: width: 2400 }} 2400w" sizes="100vw">{%- endif -%}
+      {%- if section.settings.nav_mov != blank -%}<img src="{{ section.settings.nav_mov | image_url: width: 900 }}" srcset="{{ section.settings.nav_mov | image_url: width: 600 }} 600w, {{ section.settings.nav_mov | image_url: width: 900 }} 900w, {{ section.settings.nav_mov | image_url: width: 1200 }} 1200w" sizes="100vw" alt="{{ section.settings.nav_mov.alt | escape }}" fetchpriority="high" loading="eager">{%- endif -%}
+    </picture>
   </a>
-  <div class="io-pd__texto">
-    <p class="io-pd__pre">Rebajas de</p>
-    <p class="io-pd__firma">Navidad</p>
-    <p class="io-pd__etiqueta">Hasta −50 %</p>
-    <p class="io-pd__promo" hidden><b>NAVIDAD10</b> −10 % extra · termina en <span class="io-pd__reloj"></span></p>
-    <div class="io-pd__botones">
-      <a class="io-pd__btn" href="{{ section.settings.enlace | default: '/collections/ofertas-navidad' }}">Ver ofertas</a>
-      <a class="io-pd__btn io-pd__btn--2" href="/collections/ideas-de-regalo">Regalos 🎁</a>
+  <a class="io-pn__foto io-pn__foto--nochevieja" href="{{ enlace }}" aria-label="Ver las ofertas de Nochevieja">
+    <picture>
+      {%- if section.settings.nv_ord != blank -%}<source media="(min-width: 750px)" data-srcset="{{ section.settings.nv_ord | image_url: width: 1600 }} 1600w, {{ section.settings.nv_ord | image_url: width: 2400 }} 2400w" sizes="100vw">{%- endif -%}
+      {%- if section.settings.nv_mov != blank -%}<img data-src="{{ section.settings.nv_mov | image_url: width: 900 }}" data-srcset="{{ section.settings.nv_mov | image_url: width: 600 }} 600w, {{ section.settings.nv_mov | image_url: width: 900 }} 900w, {{ section.settings.nv_mov | image_url: width: 1200 }} 1200w" sizes="100vw" alt="{{ section.settings.nv_mov.alt | escape }}">{%- endif -%}
+    </picture>
+  </a>
+  <span class="io-pn__velo" aria-hidden="true"></span>
+  <div class="io-pn__texto">
+    <p class="io-pn__pre"><span class="io-pn__t-nav">Rebajas de</span><span class="io-pn__t-nv">Brilla en</span></p>
+    <p class="io-pn__firma"><span class="io-pn__t-nav">Navidad</span><span class="io-pn__t-nv">Nochevieja</span></p>
+    <p class="io-pn__etiqueta">Hasta −50 %</p>
+    <p class="io-pn__promo" hidden><b>NAVIDAD10</b> −10 % extra · termina en <span class="io-pn__reloj"></span></p>
+    <div class="io-pn__botones">
+      <a class="io-pn__btn" href="{{ enlace }}">Ver ofertas</a>
+      <a class="io-pn__btn io-pn__btn--2" href="/collections/ideas-de-regalo">Regalos 🎁</a>
     </div>
   </div>
 </section>
@@ -38,27 +48,29 @@
   </div>
 </nav>
 <style>
-  .io-pd { position: relative; height: 34rem; overflow: hidden; background: #1C1A17; }
-  .io-pd__fotos { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; background: #F3DDA4; }
-  .io-pd__foto { position: relative; overflow: hidden; display: block; }
-  .io-pd__foto img { width: 100%; height: 100%; object-fit: cover; display: block; animation: io-pd-zoom 18s ease-in-out infinite alternate; }
-  .io-pd__foto--izq img { object-position: 12% 30%; transform-origin: 20% 30%; }
-  .io-pd__foto--der img { object-position: 50% 15%; transform-origin: 50% 20%; animation-delay: -9s; }
-  @keyframes io-pd-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
-  .io-pd__velo { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 62% 55% at 50% 50%, rgba(15,8,4,.55) 0%, rgba(15,8,4,.25) 55%, rgba(15,8,4,0) 80%), linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.5) 100%); }
-  .io-pd__texto { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1.6rem; pointer-events: none; color: #fff; }
-  .io-pd__texto a { pointer-events: auto; }
-  .io-pd__texto p { margin: 0; }
-  .io-pd__pre { font-size: 1.3rem; font-weight: 600; letter-spacing: .5em; text-transform: uppercase; margin-right: -.5em !important; text-shadow: 0 2px 10px rgba(0,0,0,.45); }
-  .io-pd__firma { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; font-size: 6.4rem; line-height: .9; margin: .1em 0 .2em !important; padding: 0 .1em .08em; background: linear-gradient(100deg, #A9772E 0%, #F6E2A8 30%, #C99A47 50%, #FFF0C4 68%, #A9772E 100%); background-size: 240% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 3px 14px rgba(0,0,0,.55)); animation: io-pd-oro 8s ease-in-out infinite; }
-  @keyframes io-pd-oro { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-  .io-pd__etiqueta { display: inline-block; background: #7A1E2C; color: #fff; font-size: 1.5rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; padding: .55rem 1.4rem .5rem 1.62rem; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
-  .io-pd__promo { margin-top: 1rem !important; font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; color: #F3DDA4; text-shadow: 0 1px 6px rgba(0,0,0,.6); font-variant-numeric: tabular-nums; }
-  .io-pd__promo b { color: #fff; }
-  .io-pd__botones { position: absolute; left: 0; right: 0; bottom: 1.6rem; display: flex; justify-content: center; gap: 1rem; }
-  .io-pd__btn { display: inline-flex; align-items: center; min-height: 4rem; padding: 0 2rem; border-radius: 999px; background: #fff; color: #1C1A17; font-size: 1.2rem; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: background .25s, color .25s; }
-  .io-pd__btn--2 { background: rgba(0,0,0,.2); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.9); }
-  .io-pd__btn:hover { background: #E7C982; color: #1C1A17; }
+  .io-pn { position: relative; height: 50rem; overflow: hidden; background: #2a1a12; }
+  .io-pn__foto { position: absolute; inset: 0; display: block; }
+  .io-pn__foto picture, .io-pn__foto img { display: block; width: 100%; height: 100%; }
+  .io-pn__foto img { object-fit: cover; object-position: 50% 12%; animation: io-pn-zoom 20s ease-in-out infinite alternate; transform-origin: 50% 30%; }
+  .io-pn__foto--nochevieja, .io-pn .io-pn__t-nv { display: none; }
+  .io-pn[data-fase="nochevieja"] .io-pn__foto--navidad, .io-pn[data-fase="nochevieja"] .io-pn__t-nav { display: none; }
+  .io-pn[data-fase="nochevieja"] .io-pn__foto--nochevieja { display: block; }
+  .io-pn[data-fase="nochevieja"] .io-pn__t-nv { display: inline; }
+  @keyframes io-pn-zoom { from { transform: scale(1); } to { transform: scale(1.06); } }
+  .io-pn__velo { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(20,10,5,0) 38%, rgba(20,10,5,.55) 70%, rgba(20,10,5,.82) 100%); }
+  .io-pn__texto { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 1.6rem 2rem; pointer-events: none; color: #fff; }
+  .io-pn__texto a { pointer-events: auto; }
+  .io-pn__texto p { margin: 0; }
+  .io-pn__pre { font-size: 1.25rem; font-weight: 600; letter-spacing: .5em; text-transform: uppercase; margin-right: -.5em !important; text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+  .io-pn__firma { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; font-size: 5.8rem; line-height: .95; margin: .05em 0 .25em !important; padding: 0 .1em .08em; background: linear-gradient(100deg, #B8843A 0%, #F6E2A8 30%, #D2A653 50%, #FFF0C4 68%, #B8843A 100%); background-size: 240% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 3px 12px rgba(0,0,0,.6)); animation: io-pn-oro 8s ease-in-out infinite; }
+  @keyframes io-pn-oro { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  .io-pn__etiqueta { display: inline-block; background: #7A1E2C; color: #fff; font-size: 1.4rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; padding: .5rem 1.3rem .45rem 1.52rem; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+  .io-pn__promo { margin-top: .9rem !important; font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; color: #F3DDA4; text-shadow: 0 1px 6px rgba(0,0,0,.7); font-variant-numeric: tabular-nums; }
+  .io-pn__promo b { color: #fff; }
+  .io-pn__botones { display: flex; justify-content: center; gap: 1rem; margin-top: 1.4rem; }
+  .io-pn__btn { display: inline-flex; align-items: center; min-height: 4rem; padding: 0 2rem; border-radius: 999px; background: #fff; color: #1C1A17; font-size: 1.2rem; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: background .25s, color .25s; }
+  .io-pn__btn--2 { background: rgba(0,0,0,.25); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.9); }
+  .io-pn__btn:hover { background: #E7C982; color: #1C1A17; }
   .io-circulos { background: #fff; padding: 1.8rem 0 .6rem; border-bottom: 1px solid #eee7dc; }
   .io-circulos__fila { display: flex; gap: 1.8rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 1.6rem .8rem; scrollbar-width: none; max-width: 120rem; margin: 0 auto; }
   .io-circulos__fila::-webkit-scrollbar { display: none; }
@@ -68,26 +80,38 @@
   .io-circulo:hover .io-circulo__img { transform: translateY(-2px) scale(1.04); }
   .io-circulo__txt { font-size: 1.15rem; letter-spacing: .04em; text-align: center; line-height: 1.25; }
   @media screen and (min-width: 750px) {
-    .io-pd { height: 54rem; }
-    .io-pd__pre { font-size: 1.8rem; }
-    .io-pd__firma { font-size: 11rem; }
-    .io-pd__etiqueta { font-size: 1.8rem; }
-    .io-pd__promo { font-size: 1.3rem; }
-    .io-pd__botones { bottom: 3.2rem; }
-    .io-pd__btn { min-height: 4.6rem; padding: 0 3rem; font-size: 1.3rem; }
+    .io-pn { height: 62rem; }
+    .io-pn__foto img { object-position: 50% 25%; }
+    .io-pn__velo { background: linear-gradient(90deg, rgba(20,10,5,.62) 0%, rgba(20,10,5,.35) 35%, rgba(20,10,5,0) 58%); }
+    .io-pn__texto { top: 0; right: auto; width: 54%; justify-content: center; padding: 0 2rem 0 max(5rem, calc((100vw - 120rem) / 2 + 5rem)); }
+    .io-pn__pre { font-size: 1.8rem; }
+    .io-pn__firma { font-size: 11rem; }
+    .io-pn__etiqueta { font-size: 1.8rem; }
+    .io-pn__promo { font-size: 1.3rem; }
+    .io-pn__botones { margin-top: 2.4rem; }
+    .io-pn__btn { min-height: 4.6rem; padding: 0 3rem; font-size: 1.3rem; }
     .io-circulos { padding: 2.6rem 0 1.4rem; }
     .io-circulos__fila { justify-content: center; gap: 3.2rem; }
     .io-circulo { width: 10rem; }
     .io-circulo__img { width: 9.4rem; height: 9.4rem; }
     .io-circulo__txt { font-size: 1.3rem; }
   }
-  @media (prefers-reduced-motion: reduce) { .io-pd__foto img, .io-pd__firma { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .io-pn__foto img, .io-pn__firma { animation: none; } }
 </style>
 <script>
 (function () {
+  var s = document.querySelector('.io-pn'); if (!s) return;
+  var NOCHEVIEJA = Date.UTC(2026, 11, 25, 23, 0, 0);
   var FIN = Date.UTC(2026, 11, 31, 22, 59, 59);
-  var p = document.querySelector('.io-pd__promo'); if (!p || Date.now() >= FIN) return;
-  var r = p.querySelector('.io-pd__reloj'); p.hidden = false;
+  var ahora = Date.now();
+  if (/[?&]io_fase=nochevieja/.test(location.search)) ahora = NOCHEVIEJA + 1;
+  if (ahora >= NOCHEVIEJA && s.querySelector('.io-pn__foto--nochevieja img')) {
+    s.querySelectorAll('.io-pn__foto--nochevieja [data-srcset]').forEach(function (e) { e.srcset = e.dataset.srcset; });
+    s.querySelectorAll('.io-pn__foto--nochevieja [data-src]').forEach(function (e) { e.src = e.dataset.src; });
+    s.dataset.fase = 'nochevieja';
+  }
+  var p = s.querySelector('.io-pn__promo'); if (!p || Date.now() >= FIN) return;
+  var r = p.querySelector('.io-pn__reloj'); p.hidden = false;
   function dos(n) { return (n < 10 ? '0' : '') + n; }
   function tic() {
     var t = Math.max(0, Math.floor((FIN - Date.now()) / 1000));
@@ -99,12 +123,14 @@
 </script>
 {% schema %}
 {
-  "name": "Portada dos fotos",
+  "name": "Portada Navidad",
   "settings": [
-    { "type": "image_picker", "id": "imagen_izq", "label": "Foto izquierda" },
-    { "type": "image_picker", "id": "imagen_der", "label": "Foto derecha" },
+    { "type": "image_picker", "id": "nav_mov", "label": "Navidad · foto móvil (4:5)" },
+    { "type": "image_picker", "id": "nav_ord", "label": "Navidad · foto ordenador (16:9)" },
+    { "type": "image_picker", "id": "nv_mov", "label": "Nochevieja · foto móvil (4:5), desde el 26/12" },
+    { "type": "image_picker", "id": "nv_ord", "label": "Nochevieja · foto ordenador (16:9), desde el 26/12" },
     { "type": "url", "id": "enlace", "label": "Enlace" }
   ],
-  "presets": [{ "name": "Portada dos fotos" }]
+  "presets": [{ "name": "Portada Navidad" }]
 }
 {% endschema %}
