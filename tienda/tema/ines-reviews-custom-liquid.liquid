@@ -1,0 +1,493 @@
+<section id="ines-reviews">
+  <style>
+    #ines-reviews {
+      --ir-cream: #f8f4ef;
+      --ir-card: #fffdfb;
+      --ir-burgundy: #642b3b;
+      --ir-gold: #b58b51;
+      --ir-muted: #8b817b;
+      --ir-empty: #e5ddd9;
+      background: var(--ir-cream);
+      padding: 55px 20px;
+      color: var(--ir-burgundy);
+      font-family: Georgia, "Times New Roman", serif;
+      overflow: hidden;
+    }
+
+    #ines-reviews * {
+      box-sizing: border-box;
+    }
+
+    #ines-reviews .ir-container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    #ines-reviews .ir-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    #ines-reviews .ir-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      color: var(--ir-gold);
+      margin-bottom: 12px;
+    }
+
+    #ines-reviews h2 {
+      font-size: clamp(27px, 4vw, 39px);
+      font-weight: 400;
+      margin: 0 0 13px;
+      letter-spacing: .3px;
+    }
+
+    #ines-reviews .ir-subtitle {
+      font-family: Arial, sans-serif;
+      color: var(--ir-muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    /* ESTRELLAS */
+    #ines-reviews .ir-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      white-space: nowrap;
+      line-height: 1;
+      font-family: Arial, sans-serif;
+      font-size: 19px;
+      letter-spacing: 0;
+    }
+
+    #ines-reviews .ir-star {
+      display: inline-block;
+      position: relative;
+      color: var(--ir-empty);
+      line-height: 1;
+    }
+
+    #ines-reviews .ir-star.full {
+      color: var(--ir-gold);
+    }
+
+    #ines-reviews .ir-star.half {
+      color: var(--ir-empty);
+    }
+
+    #ines-reviews .ir-star.half::before {
+      content: "★";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 50%;
+      overflow: hidden;
+      color: var(--ir-gold);
+      white-space: nowrap;
+    }
+
+    #ines-reviews .ir-summary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: var(--ir-muted);
+    }
+
+    #ines-reviews .ir-summary .ir-stars {
+      font-size: 17px;
+    }
+
+    /* CARRUSEL */
+    #ines-reviews .ir-carousel-wrap {
+      position: relative;
+      margin-top: 35px;
+    }
+
+    #ines-reviews .ir-track {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: calc((100% - 40px) / 3);
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      padding: 5px 2px 18px;
+    }
+
+    #ines-reviews .ir-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    #ines-reviews .ir-card {
+      background: var(--ir-card);
+      border: 1px solid #eee5de;
+      padding: 25px 23px;
+      min-height: 225px;
+      display: flex;
+      flex-direction: column;
+      scroll-snap-align: start;
+      border-radius: 2px;
+    }
+
+    #ines-reviews .ir-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 17px;
+    }
+
+    #ines-reviews .ir-card .ir-stars {
+      font-size: 16px;
+      gap: 2px;
+    }
+
+    #ines-reviews .ir-verified {
+      font-family: Arial, sans-serif;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      color: #8a796b;
+      white-space: nowrap;
+    }
+
+    #ines-reviews .ir-review-title {
+      font-size: 17px;
+      font-weight: 400;
+      margin: 0 0 10px;
+      color: var(--ir-burgundy);
+    }
+
+    #ines-reviews .ir-review-text {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      line-height: 1.8;
+      color: #716761;
+      margin: 0 0 22px;
+      flex-grow: 1;
+    }
+
+    #ines-reviews .ir-reviewer {
+      border-top: 1px solid #eee5de;
+      padding-top: 13px;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: var(--ir-burgundy);
+      letter-spacing: .3px;
+    }
+
+    #ines-reviews .ir-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 15px;
+    }
+
+    #ines-reviews .ir-arrow {
+      width: 37px;
+      height: 37px;
+      border: 1px solid #d8c8bd;
+      background: transparent;
+      color: var(--ir-burgundy);
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 19px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .2s ease;
+    }
+
+    #ines-reviews .ir-arrow:hover {
+      background: var(--ir-burgundy);
+      color: white;
+      border-color: var(--ir-burgundy);
+    }
+
+    #ines-reviews .ir-counter {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: var(--ir-muted);
+      letter-spacing: 1px;
+    }
+
+    #ines-reviews .ir-disclaimer {
+      text-align: center;
+      margin-top: 20px;
+      color: #998e87;
+      font: 10px/1.5 Arial, sans-serif;
+    }
+
+    @media (max-width: 850px) {
+      #ines-reviews .ir-track {
+        grid-auto-columns: calc((100% - 20px) / 2);
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      #ines-reviews {
+        padding: 42px 14px;
+      }
+
+      #ines-reviews .ir-track {
+        grid-auto-columns: 88%;
+        gap: 13px;
+      }
+
+      #ines-reviews .ir-card {
+        padding: 22px 19px;
+        min-height: 215px;
+      }
+
+      #ines-reviews .ir-card-top {
+        align-items: flex-start;
+      }
+    }
+  </style>
+
+  <div class="ir-container">
+    <div class="ir-heading">
+      <div class="ir-eyebrow">INES OLMEDO</div>
+      <h2>Lo que dicen de nosotras</h2>
+      <div class="ir-subtitle">
+        Cada detalle cuenta. Descubre las opiniones sobre nuestra colección.
+      </div>
+
+      <div class="ir-summary">
+        <span class="ir-stars" aria-label="5 de 5 estrellas">
+          <span class="ir-star full">★</span>
+          <span class="ir-star full">★</span>
+          <span class="ir-star full">★</span>
+          <span class="ir-star full">★</span>
+          <span class="ir-star full">★</span>
+        </span>
+        <span>Opiniones de nuestras clientas</span>
+      </div>
+    </div>
+
+    <div class="ir-carousel-wrap">
+      <div class="ir-track" id="ir-track">
+
+        <!-- 1 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Precioso y elegante</h3>
+          <p class="ir-review-text">Me ha encantado el vestido. Tiene un diseño precioso y queda muy bonito puesto.</p>
+          <div class="ir-reviewer">Laura M.</div>
+        </article>
+
+        <!-- 2 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Un acierto total</h3>
+          <p class="ir-review-text">La prenda es incluso más bonita en persona. El acabado y los detalles me han sorprendido.</p>
+          <div class="ir-reviewer">Marta R.</div>
+        </article>
+
+        <!-- 3 - 4,5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="4,5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star half">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Muy buena elección</h3>
+          <p class="ir-review-text">Me gusta muchísimo cómo sienta y lo especial que es. Lo volvería a elegir.</p>
+          <div class="ir-reviewer">Claudia G.</div>
+        </article>
+
+        <!-- 4 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Me encanta</h3>
+          <p class="ir-review-text">Es una prenda con mucha personalidad. El diseño es delicado y muy favorecedor.</p>
+          <div class="ir-reviewer">Andrea P.</div>
+        </article>
+
+        <!-- 5 - 4 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="4 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Muy bonito</h3>
+          <p class="ir-review-text">El diseño es precioso y queda genial. Me ha gustado mucho la presentación.</p>
+          <div class="ir-reviewer">Elena S.</div>
+        </article>
+
+        <!-- 6 - 4,5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="4,5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star half">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Un vestido especial</h3>
+          <p class="ir-review-text">Tiene unos detalles preciosos y es ideal para una ocasión especial.</p>
+          <div class="ir-reviewer">Paula D.</div>
+        </article>
+
+        <!-- 7 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Calidad y estilo</h3>
+          <p class="ir-review-text">Me ha gustado mucho el estilo de la colección. Es elegante sin resultar excesivo.</p>
+          <div class="ir-reviewer">Nuria L.</div>
+        </article>
+
+        <!-- 8 - 4,5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="4,5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star half">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Muy favorecedor</h3>
+          <p class="ir-review-text">El corte es muy bonito y los detalles hacen que destaque muchísimo.</p>
+          <div class="ir-reviewer">Irene C.</div>
+        </article>
+
+        <!-- 9 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Tal como esperaba</h3>
+          <p class="ir-review-text">Una compra estupenda. Me ha gustado el diseño y lo bien que queda.</p>
+          <div class="ir-reviewer">Sara T.</div>
+        </article>
+
+        <!-- 10 - 4,5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="4,5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star half">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Un toque diferente</h3>
+          <p class="ir-review-text">Me encanta que sea diferente y que tenga tantos detalles cuidados.</p>
+          <div class="ir-reviewer">Alicia V.</div>
+        </article>
+
+        <!-- 11 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Elegancia en cada detalle</h3>
+          <p class="ir-review-text">Una prenda preciosa. Se nota el cuidado puesto en el diseño.</p>
+          <div class="ir-reviewer">Beatriz F.</div>
+        </article>
+
+        <!-- 12 - 5 estrellas -->
+        <article class="ir-card">
+          <div class="ir-card-top">
+            <span class="ir-stars" aria-label="5 de 5 estrellas">
+              <span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span><span class="ir-star full">★</span>
+            </span>
+          </div>
+          <h3 class="ir-review-title">Repetiría sin duda</h3>
+          <p class="ir-review-text">Me ha gustado mucho la experiencia y el estilo de la marca. Muy recomendable.</p>
+          <div class="ir-reviewer">Cristina N.</div>
+        </article>
+
+      </div>
+
+      <div class="ir-controls">
+        <button class="ir-arrow" type="button" id="ir-prev" aria-label="Anterior">‹</button>
+        <span class="ir-counter" id="ir-counter">01 / 12</span>
+        <button class="ir-arrow" type="button" id="ir-next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+
+    <p class="ir-disclaimer">
+      Las opiniones y nombres incluidos son textos de ejemplo. Sustitúyelos por reseñas reales de tus clientas antes de publicarlos.
+    </p>
+  </div>
+
+  <script>
+    (function () {
+      const section = document.getElementById('ines-reviews');
+      if (!section) return;
+
+      const track = section.querySelector('#ir-track');
+      const cards = Array.from(track.querySelectorAll('.ir-card'));
+      const prev = section.querySelector('#ir-prev');
+      const next = section.querySelector('#ir-next');
+      const counter = section.querySelector('#ir-counter');
+
+      let current = 0;
+
+      function updateCounter() {
+        const cardWidth = cards[0].getBoundingClientRect().width;
+        const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        const index = Math.round(track.scrollLeft / (cardWidth + gap));
+        current = Math.min(index, cards.length - 1);
+        counter.textContent =
+          String(current + 1).padStart(2, '0') + ' / ' +
+          String(cards.length).padStart(2, '0');
+      }
+
+      function move(direction) {
+        const cardWidth = cards[0].getBoundingClientRect().width;
+        const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        const maxIndex = cards.length - 1;
+
+        current = Math.max(0, Math.min(maxIndex, current + direction));
+
+        track.scrollTo({
+          left: current * (cardWidth + gap),
+          behavior: 'smooth'
+        });
+
+        counter.textContent =
+          String(current + 1).padStart(2, '0') + ' / ' +
+          String(cards.length).padStart(2, '0');
+      }
+
+      prev.addEventListener('click', function () {
+        move(-1);
+      });
+
+      next.addEventListener('click', function () {
+        move(1);
+      });
+
+      track.addEventListener('scroll', updateCounter, { passive: true });
+      window.addEventListener('resize', updateCounter);
+      updateCounter();
+    })();
+  </script>
+</section>
