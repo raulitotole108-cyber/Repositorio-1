@@ -1,85 +1,121 @@
 {%- comment -%}
-  Vídeos de prendas (12/12): fila de vídeos verticales sin sonido, en bucle, publicados por la cuenta de la tienda.
-  Cada bloque: URL del vídeo (Shopify Files) + producto. Debajo, miniatura, nombre, precio y botón «Comprar».
+  Vídeos de prendas (12/12, v2): fila de vídeos verticales sin sonido y en bucle, estilo reels de marca.
+  Arriba: círculo con la foto de la prenda + su nombre y barra de progreso. Abajo, dentro del vídeo: precio y botón.
 {%- endcomment -%}
-<section class="io-vid" aria-label="{{ section.settings.titulo | escape }}">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<section class="io-vid" aria-label="Looks de Navidad en movimiento">
   <div class="io-vid__cab">
-    {%- if section.settings.antetitulo != blank -%}<p class="io-vid__ante">{{ section.settings.antetitulo }}</p>{%- endif -%}
-    <h2 class="io-vid__tit">{{ section.settings.titulo }}</h2>
+    <p class="io-vid__ante">{{ section.settings.antetitulo }}</p>
+    <h2 class="io-vid__tit">{{ section.settings.titulo }} <em>{{ section.settings.titulo_oro }}</em></h2>
+    <p class="io-vid__sub">{{ section.settings.subtitulo }}</p>
   </div>
-  <div class="io-vid__fila">
-    {%- for block in section.blocks -%}
-      {%- assign p = block.settings.producto -%}
-      {%- if block.settings.video_url != blank and p != blank -%}
-      <article class="io-vid__card" {{ block.shopify_attributes }}>
-        <a class="io-vid__media" href="{{ p.url }}" aria-label="Ver {{ p.title | escape }}">
-          <video muted loop playsinline preload="none" {% if block.settings.poster != blank %}poster="{{ block.settings.poster }}"{% endif %} data-src="{{ block.settings.video_url }}"></video>
-          <span class="io-vid__cuenta">
-            {%- if settings.logo != blank -%}<img src="{{ settings.logo | image_url: width: 80 }}" alt="" width="24" height="24" loading="lazy">{%- endif -%}
-            <span>inesolmedo</span>
-          </span>
-        </a>
-        <a class="io-vid__prod" href="{{ p.url }}">
-          <img src="{{ p.featured_image | image_url: width: 120 }}" alt="" width="44" height="58" loading="lazy">
-          <span class="io-vid__info">
-            <span class="io-vid__nom">{{ p.title | split: ' · ' | first }}</span>
-            <span class="io-vid__precio">{{ p.price | money }}{% if p.compare_at_price > p.price %} <s>{{ p.compare_at_price | money }}</s>{% endif %}</span>
-          </span>
-          <span class="io-vid__btn">Comprar</span>
-        </a>
-      </article>
-      {%- endif -%}
-    {%- endfor -%}
+  <div class="io-vid__marco">
+    <button class="io-vid__flecha io-vid__flecha--izq" type="button" aria-label="Anterior">‹</button>
+    <div class="io-vid__fila">
+      {%- for block in section.blocks -%}
+        {%- assign p = block.settings.producto -%}
+        {%- if block.settings.video_url != blank and p != blank -%}
+        {%- assign nombre = p.title | split: ' · ' | first -%}
+        <article class="io-vid__card" {{ block.shopify_attributes }}>
+          <a class="io-vid__media" href="{{ p.url }}" aria-label="Ver {{ p.title | escape }}">
+            <video muted loop playsinline preload="none" {% if block.settings.poster != blank %}poster="{{ block.settings.poster }}"{% endif %} data-src="{{ block.settings.video_url }}"></video>
+            <span class="io-vid__barra"><i></i></span>
+            <span class="io-vid__cuenta">
+              <span class="io-vid__aro"><img src="{{ p.featured_image | image_url: width: 100 }}" alt="" width="34" height="34" loading="lazy"></span>
+              <span class="io-vid__cn"><b>{{ nombre }}</b><small>Ines Olmedo</small></span>
+            </span>
+            {%- if p.compare_at_price > p.price -%}
+              <span class="io-vid__dto">−{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>
+            {%- endif -%}
+            <span class="io-vid__pie">
+              <span class="io-vid__precio">{{ p.price | money }}{% if p.compare_at_price > p.price %} <s>{{ p.compare_at_price | money }}</s>{% endif %}</span>
+              <span class="io-vid__btn">Ver vestido</span>
+            </span>
+          </a>
+        </article>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <button class="io-vid__flecha io-vid__flecha--der" type="button" aria-label="Siguiente">›</button>
   </div>
 </section>
 <style>
-  .io-vid { padding: 3.6rem 0 2.8rem; background: #fff; }
-  .io-vid__cab { text-align: center; padding: 0 1.6rem 1.8rem; }
-  .io-vid__ante { margin: 0 0 .6rem; font-size: 1.1rem; letter-spacing: .32em; text-transform: uppercase; color: #B58B51; }
-  .io-vid__tit { margin: 0; font-size: 2.8rem; line-height: 1.15; }
-  .io-vid__fila { display: flex; gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 1.6rem 1rem; scrollbar-width: none; max-width: 140rem; margin: 0 auto; }
+  .io-vid { padding: 4rem 0 3.4rem; background: radial-gradient(ellipse 90% 60% at 50% 0%, #4a1622 0%, #2a0f15 55%, #1a0a0e 100%); color: #fff; overflow: hidden; }
+  .io-vid__cab { text-align: center; padding: 0 1.6rem 2.2rem; }
+  .io-vid__ante { margin: 0 0 .8rem; font-size: 1.05rem; letter-spacing: .4em; text-transform: uppercase; color: #E7C982; }
+  .io-vid__tit { margin: 0; font-size: 2.9rem; line-height: 1.1; color: #fff; font-weight: 600; }
+  .io-vid__tit em { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; font-size: 1.45em; line-height: 1; background: linear-gradient(100deg, #B8843A 0%, #F6E2A8 35%, #D2A653 55%, #FFF0C4 75%, #B8843A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .08em; }
+  .io-vid__sub { margin: .8rem 0 0; font-size: 1.3rem; color: rgba(255,255,255,.75); }
+  .io-vid__marco { position: relative; }
+  .io-vid__fila { display: flex; gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .4rem 1.6rem 1.2rem; scrollbar-width: none; max-width: 144rem; margin: 0 auto; scroll-behavior: smooth; scroll-padding-inline: 1.6rem; }
   .io-vid__fila::-webkit-scrollbar { display: none; }
-  .io-vid__card { flex: 0 0 62%; scroll-snap-align: start; display: flex; flex-direction: column; gap: .8rem; }
-  .io-vid__media { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 1.2rem; overflow: hidden; background: #efe9e1; }
+  .io-vid__card { flex: 0 0 66%; scroll-snap-align: center; }
+  .io-vid__media { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 1.6rem; overflow: hidden; background: #2a1a12; box-shadow: 0 14px 34px rgba(0,0,0,.45), 0 0 0 1px rgba(231,201,130,.35); text-decoration: none; color: #fff; transition: transform .35s ease, box-shadow .35s ease; }
+  .io-vid__media:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(231,201,130,.8); }
   .io-vid__media video { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .io-vid__cuenta { position: absolute; top: 1rem; left: 1rem; display: flex; align-items: center; gap: .6rem; padding: .3rem .9rem .3rem .3rem; border-radius: 999px; background: rgba(0,0,0,.35); color: #fff; font-size: 1.15rem; font-weight: 600; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
-  .io-vid__cuenta img { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #fff; object-fit: contain; padding: 2px; }
-  .io-vid__prod { display: flex; align-items: center; gap: .8rem; padding: .6rem; border: 1px solid #eee7dc; border-radius: 1rem; text-decoration: none; color: #1C1A17; }
-  .io-vid__prod img { width: 4.4rem; height: 5.8rem; object-fit: cover; border-radius: .6rem; flex: 0 0 auto; }
-  .io-vid__info { display: flex; flex-direction: column; gap: .2rem; min-width: 0; flex: 1; }
-  .io-vid__nom { font-size: 1.3rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .io-vid__precio { font-size: 1.25rem; color: #7A1E2C; font-weight: 600; }
-  .io-vid__precio s { color: #9a928b; font-weight: 400; margin-left: .3rem; }
-  .io-vid__btn { flex: 0 0 auto; padding: .7rem 1.1rem; border-radius: 999px; background: #1C1A17; color: #fff; font-size: 1.1rem; letter-spacing: .08em; text-transform: uppercase; }
+  .io-vid__media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,.7) 100%); }
+  .io-vid__barra { position: absolute; top: .9rem; left: 1rem; right: 1rem; height: 3px; border-radius: 3px; background: rgba(255,255,255,.3); z-index: 2; overflow: hidden; }
+  .io-vid__barra i { position: absolute; inset: 0; width: 0; background: #fff; border-radius: 3px; }
+  .io-vid__cuenta { position: absolute; top: 2rem; left: 1rem; z-index: 2; display: flex; align-items: center; gap: .7rem; }
+  .io-vid__aro { width: 3.8rem; height: 3.8rem; border-radius: 50%; padding: 2px; background: linear-gradient(135deg, #F6E2A8, #C99A47 50%, #7A1E2C); flex: 0 0 auto; }
+  .io-vid__aro img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 15%; border: 2px solid #1a0a0e; display: block; }
+  .io-vid__cn { display: flex; flex-direction: column; line-height: 1.15; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+  .io-vid__cn b { font-size: 1.35rem; }
+  .io-vid__cn small { font-size: 1.05rem; opacity: .85; }
+  .io-vid__dto { position: absolute; top: 2.3rem; right: 1rem; z-index: 2; background: #7A1E2C; color: #fff; font-size: 1.15rem; font-weight: 700; padding: .35rem .7rem; border-radius: .6rem; letter-spacing: .04em; }
+  .io-vid__pie { position: absolute; left: 1rem; right: 1rem; bottom: 1.1rem; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+  .io-vid__precio { font-size: 1.5rem; font-weight: 700; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+  .io-vid__precio s { display: block; font-size: 1.1rem; font-weight: 400; opacity: .75; }
+  .io-vid__btn { padding: .85rem 1.3rem; border-radius: 999px; background: #fff; color: #1C1A17; font-size: 1.1rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; transition: background .25s; }
+  .io-vid__media:hover .io-vid__btn { background: #E7C982; }
+  .io-vid__flecha { display: none; }
   @media screen and (min-width: 750px) {
-    .io-vid { padding: 5rem 0 4rem; }
-    .io-vid__tit { font-size: 3.6rem; }
-    .io-vid__fila { gap: 1.6rem; padding: 0 5rem 1rem; }
-    .io-vid__card { flex: 0 0 calc((100% - 4 * 1.6rem) / 5); }
+    .io-vid { padding: 6rem 0 5rem; }
+    .io-vid__tit { font-size: 3.8rem; }
+    .io-vid__sub { font-size: 1.5rem; }
+    .io-vid__fila { gap: 1.8rem; padding: .6rem 6rem 1.6rem; scroll-padding-inline: 6rem; }
+    .io-vid__card { flex: 0 0 calc((100% - 4 * 1.8rem) / 5); scroll-snap-align: start; }
+    .io-vid__flecha { display: flex; align-items: center; justify-content: center; position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 4.6rem; height: 4.6rem; border-radius: 50%; border: 1px solid rgba(231,201,130,.7); background: rgba(26,10,14,.75); color: #F6E2A8; font-size: 2.8rem; line-height: 1; cursor: pointer; }
+    .io-vid__flecha:hover { background: #E7C982; color: #1C1A17; }
+    .io-vid__flecha--izq { left: 1.2rem; } .io-vid__flecha--der { right: 1.2rem; }
   }
+  @media (prefers-reduced-motion: reduce) { .io-vid__media { transition: none; } }
 </style>
 <script>
 (function () {
-  var vids = document.querySelectorAll('.io-vid video[data-src]');
-  if (!vids.length) return;
-  function cargar(v) { if (!v.src) { v.src = v.dataset.src; } }
+  var sec = document.querySelector('.io-vid'); if (!sec) return;
+  var fila = sec.querySelector('.io-vid__fila');
+  sec.querySelectorAll('.io-vid__flecha').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var card = fila.querySelector('.io-vid__card'); var paso = card ? card.offsetWidth + 18 : 300;
+      fila.scrollBy({ left: b.classList.contains('io-vid__flecha--der') ? paso * 2 : -paso * 2 });
+    });
+  });
+  var vids = sec.querySelectorAll('video[data-src]');
+  vids.forEach(function (v) {
+    v.muted = true;
+    var barra = v.parentNode.querySelector('.io-vid__barra i');
+    v.addEventListener('timeupdate', function () { if (v.duration) barra.style.width = (v.currentTime / v.duration * 100) + '%'; });
+  });
+  function cargar(v) { if (!v.src) v.src = v.dataset.src; }
   if (!('IntersectionObserver' in window)) { vids.forEach(function (v) { cargar(v); v.play(); }); return; }
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) {
       var v = e.target;
-      if (e.isIntersecting) { cargar(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-      else { v.pause(); }
+      if (e.isIntersecting) { cargar(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
     });
   }, { threshold: 0.4 });
-  vids.forEach(function (v) { v.muted = true; io.observe(v); });
+  vids.forEach(function (v) { io.observe(v); });
 })();
 </script>
 {% schema %}
 {
   "name": "Vídeos de prendas",
   "settings": [
-    { "type": "text", "id": "antetitulo", "label": "Antetítulo", "default": "Ines Olmedo" },
-    { "type": "text", "id": "titulo", "label": "Título", "default": "Así queda puesto" }
+    { "type": "text", "id": "antetitulo", "label": "Antetítulo", "default": "Colección de Navidad" },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Looks de Navidad" },
+    { "type": "text", "id": "titulo_oro", "label": "Título en dorado", "default": "en movimiento" },
+    { "type": "text", "id": "subtitulo", "label": "Subtítulo", "default": "Mira cómo cae y cómo brilla cada vestido" }
   ],
   "blocks": [
     {
