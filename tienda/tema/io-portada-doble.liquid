@@ -31,22 +31,6 @@
     </div>
   </div>
 </section>
-<nav class="io-circulos" aria-label="Comprar por categoría">
-  <div class="io-circulos__fila">
-    {%- for par in io_circ -%}
-      {%- assign p = par | split: '|' -%}
-      {%- assign c = collections[p[0]] -%}
-      {%- if c != blank -%}
-        {%- assign img = c.image | default: c.products.first.featured_image -%}
-        {%- if p[0] contains 'regalos' -%}{%- for pr in c.products limit: 20 -%}{%- unless pr.title contains 'stola' -%}{%- assign img = pr.featured_image -%}{%- break -%}{%- endunless -%}{%- endfor -%}{%- endif -%}
-        <a class="io-circulo" href="{{ c.url }}">
-          <span class="io-circulo__img">{% if img %}<img src="{{ img | image_url: width: 220 }}" alt="" width="110" height="110" loading="lazy">{% endif %}</span>
-          <span class="io-circulo__txt">{{ p[1] }}</span>
-        </a>
-      {%- endif -%}
-    {%- endfor -%}
-  </div>
-</nav>
 <style>
   .io-pn { position: relative; height: 50rem; overflow: hidden; background: #2a1a12; }
   .io-pn__foto { position: absolute; inset: 0; display: block; }
