@@ -1,0 +1,97 @@
+<section class="io-hist">
+  <div class="io-hist__intro">
+    <p class="io-hist__ante">Atelier · Madrid</p>
+    <h2 class="io-hist__titulo">Moda que <em>habla de ti</em></h2>
+    <span class="io-hist__linea" aria-hidden="true"></span>
+    <p class="io-hist__lead">Elegimos cada prenda y cada complemento pensando en mujeres que visten con calma y con intención. Piezas elegantes, cómodas y fáciles de combinar, para que te sientas tú cada día.</p>
+  </div>
+
+  <div class="io-hist__bloque">
+    <figure class="io-hist__foto">
+      {%- assign io_img = images['ines-olmedo-historia-2.jpg'] -%}
+      {%- if io_img -%}
+        {{ io_img | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '480, 720, 960, 1200, 1400', sizes: '(min-width: 990px) 46vw, 100vw', alt: 'Nuestro atelier en Madrid' }}
+      {%- endif -%}
+      <figcaption>Nuestro atelier · Madrid</figcaption>
+    </figure>
+
+    <div class="io-hist__texto">
+      <p class="io-hist__ante">Nuestra historia</p>
+      <h2 class="io-hist__titulo io-hist__titulo--izq">Nacida en Madrid, <em>pensada para ti</em></h2>
+      <p>Ines Olmedo nace de una idea sencilla: que vestir bien no tenga que ser complicado. Desde nuestro atelier en Madrid seleccionamos prendas y complementos de líneas limpias, tejidos agradables y colores que nunca pasan de moda.</p>
+      <p>Creemos en un armario con menos piezas pero mejor elegidas, en el detalle que marca la diferencia y en la confianza de sentirte tú misma. Cada colección está pensada para acompañarte del trabajo a la cena, con la misma elegancia.</p>
+
+      <ul class="io-hist__valores">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 5.2 5.6.6-4.2 3.8 1.2 5.6L12 15.4 7 18.2l1.2-5.6L4 8.8l5.6-.6z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          <b>Selección cuidada</b><span>Cada pieza, elegida una a una</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="7" cy="17" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="17" cy="17" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          <b>Envío gratis</b><span>A toda España</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <b>30 días</b><span>Para cambios y devoluciones</span>
+        </li>
+      </ul>
+
+      <p class="io-hist__firma">Con cariño, <span>el equipo de Ines Olmedo</span></p>
+
+      <div class="io-hist__acciones">
+        <a class="io-hist__boton" href="/collections/all">Descubre la colección</a>
+        <a class="io-hist__contacto" href="mailto:atencionalcliente@inesolmedo.com">atencionalcliente@inesolmedo.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .io-hist { --vino: #7A1E2C; --oro: #B58B51; --tinta: #2B1E18; --crema: #F6F1EA; background: #fff; padding: 64px 20px 72px; color: var(--tinta); }
+  .io-hist * { box-sizing: border-box; }
+  .io-hist__ante { margin: 0 0 12px; font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--oro); font-weight: 600; }
+  .io-hist__titulo { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(34px, 6vw, 56px); line-height: 1.04; letter-spacing: -.01em; color: var(--tinta); }
+  .io-hist__titulo em { font-style: italic; color: var(--vino); }
+
+  .io-hist__intro { max-width: 720px; margin: 0 auto 64px; text-align: center; }
+  .io-hist__linea { display: block; width: 56px; height: 1px; background: var(--oro); margin: 22px auto; }
+  .io-hist__lead { margin: 0; font-size: 17px; line-height: 1.75; color: rgba(43,30,24,.78); }
+
+  .io-hist__bloque { max-width: 1180px; margin: 0 auto; display: grid; gap: 36px; align-items: center; }
+  .io-hist__foto { position: relative; margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--crema); box-shadow: 0 24px 50px rgba(43,30,24,.14); }
+  .io-hist__foto img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+  .io-hist__foto figcaption { position: absolute; left: 16px; bottom: 16px; padding: 8px 14px; border-radius: 999px; background: rgba(246,241,234,.92); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta); }
+
+  .io-hist__texto p { font-size: 15px; line-height: 1.8; color: rgba(43,30,24,.78); margin: 0 0 14px; }
+  .io-hist__texto .io-hist__ante { margin-bottom: 12px; font-size: 11px; line-height: 1.4; color: var(--oro); }
+  .io-hist__titulo--izq { margin-bottom: 22px; font-size: clamp(32px, 5vw, 50px); }
+
+  .io-hist__valores { list-style: none; padding: 22px 0; margin: 22px 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; border-top: 1px solid rgba(181,139,81,.35); border-bottom: 1px solid rgba(181,139,81,.35); }
+  .io-hist__valores li { display: flex; flex-direction: column; gap: 4px; }
+  .io-hist__valores svg { width: 24px; height: 24px; color: var(--vino); margin-bottom: 6px; }
+  .io-hist__valores b { font-size: 13px; font-weight: 600; color: var(--tinta); }
+  .io-hist__valores span { font-size: 12px; line-height: 1.45; color: rgba(43,30,24,.62); }
+
+  .io-hist__firma { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 20px !important; color: var(--tinta) !important; margin: 0 0 22px !important; }
+  .io-hist__firma span { color: var(--vino); }
+
+  .io-hist__acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
+  .io-hist__boton { display: inline-flex; align-items: center; justify-content: center; padding: 15px 32px; border-radius: 999px; background: var(--vino); color: #fff !important; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; transition: background .2s ease; }
+  .io-hist__boton:hover { background: #5E1621; }
+  .io-hist__contacto { font-size: 13px; color: var(--tinta); text-underline-offset: 4px; }
+
+  @media screen and (max-width: 749px) {
+    .io-hist { padding: 48px 18px 56px; }
+    .io-hist__intro { margin-bottom: 44px; }
+    .io-hist__lead { font-size: 15px; }
+    .io-hist__valores { grid-template-columns: 1fr; gap: 14px; }
+    .io-hist__valores li { flex-direction: row; align-items: center; gap: 12px; }
+    .io-hist__valores svg { margin: 0; flex: 0 0 auto; }
+    .io-hist__valores b { min-width: 120px; }
+    .io-hist__boton { width: 100%; }
+  }
+  @media screen and (min-width: 990px) {
+    .io-hist__bloque { grid-template-columns: 1fr 1fr; gap: 72px; }
+    .io-hist__foto { aspect-ratio: 4 / 5; }
+  }
+</style>
