@@ -9,7 +9,7 @@ red = (178, 35, 46)
 f_price = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Regular.otf', 78)
 f_small = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Regular.otf', 30)
 right = 1680
-t = '80,66 €'
+t = '84,99 €'
 w = d.textlength(t, font=f_price)
 d.text((right - w, 2203), t, font=f_price, fill=red)
 t2 = 'Envío gratis a toda España'
