@@ -1,0 +1,136 @@
+{%- comment -%} Sección «Nuestro Instagram» (14/12): tarjeta tipo perfil de Instagram con 4 fotos y una frase abajo.
+Todo se cambia desde el editor (fotos, enlaces, usuario y textos). {%- endcomment -%}
+{%- liquid
+  assign ig_url = section.settings.enlace
+  if ig_url == blank
+    assign ig_url = 'https://www.instagram.com/' | append: section.settings.usuario
+  endif
+-%}
+<section class="io-ig" id="io-ig-{{ section.id }}">
+  <div class="io-ig__tarjeta">
+    <a class="io-ig__cab" href="{{ ig_url }}" target="_blank" rel="noopener">
+      <span class="io-ig__avatar">
+        {%- if section.settings.avatar != blank -%}
+          {{ section.settings.avatar | image_url: width: 120 | image_tag: alt: section.settings.nombre, loading: 'lazy' }}
+        {%- else -%}
+          <span class="io-ig__mono">IO</span>
+        {%- endif -%}
+      </span>
+      <span class="io-ig__quien">
+        <span class="io-ig__nombre">{{ section.settings.nombre }}
+          {%- if section.settings.verificado -%}
+            <svg class="io-ig__check" viewBox="0 0 24 24" aria-label="Cuenta verificada"><path fill="#3897F0" d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.3 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path fill="#fff" d="M10.4 15.6l-3.2-3.2 1.4-1.4 1.8 1.8 4.9-4.9 1.4 1.4z"/></svg>
+          {%- endif -%}
+        </span>
+        <span class="io-ig__usuario">@{{ section.settings.usuario }}</span>
+      </span>
+      <span class="io-ig__lema">
+        <b>{{ section.settings.lema_1 }}</b>
+        <span>{{ section.settings.lema_2 }}</span>
+      </span>
+    </a>
+
+    <div class="io-ig__rejilla">
+      {%- for block in section.blocks limit: 4 -%}
+        {%- liquid
+          assign destino = block.settings.enlace
+          if destino == blank
+            assign destino = ig_url
+          endif
+        -%}
+        <a class="io-ig__foto" href="{{ destino }}" {{ block.shopify_attributes }}{% if destino contains 'instagram.com' %} target="_blank" rel="noopener"{% endif %}>
+          {%- if block.settings.imagen != blank -%}
+            {{ block.settings.imagen | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 300px, 45vw', widths: '300, 450, 600, 700' }}
+          {%- else -%}
+            {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+          {%- endif -%}
+          {%- if block.settings.reel -%}
+            <svg class="io-ig__icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
+          {%- else -%}
+            <svg class="io-ig__icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M4 7v12a2 2 0 0 0 2 2h12" fill="none" stroke="#fff" stroke-width="2"/></svg>
+          {%- endif -%}
+        </a>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.frase != blank -%}
+      <p class="io-ig__frase">{{ section.settings.frase }}</p>
+    {%- endif -%}
+    {%- if section.settings.boton != blank -%}
+      <a class="io-ig__boton" href="{{ ig_url }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+        {{ section.settings.boton }}
+      </a>
+    {%- endif -%}
+  </div>
+</section>
+
+<style>
+  #io-ig-{{ section.id }} { padding: {{ section.settings.padding_top }}px 1.6rem {{ section.settings.padding_bottom }}px; background: #fff; }
+  .io-ig__tarjeta { max-width: 640px; margin: 0 auto; background: #141414; border-radius: 22px; padding: 2rem 1.8rem 2.6rem; color: #fff; box-shadow: 0 18px 40px rgba(20,18,16,.18); }
+  .io-ig__cab { display: flex; align-items: center; gap: 1.2rem; text-decoration: none; color: #fff; margin-bottom: 1.6rem; }
+  .io-ig__avatar { flex: 0 0 auto; width: 5.2rem; height: 5.2rem; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 0 0 2px #141414, 0 0 0 3.5px #B58B51; }
+  .io-ig__avatar img { width: 100%; height: 100%; object-fit: contain; }
+  .io-ig__mono { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 2rem; color: #7A1E2C; letter-spacing: -.04em; }
+  .io-ig__quien { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+  .io-ig__nombre { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.6rem; line-height: 1.2; }
+  .io-ig__check { width: 1.6rem; height: 1.6rem; flex: 0 0 auto; }
+  .io-ig__usuario { font-size: 1.25rem; color: rgba(255,255,255,.65); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .io-ig__lema { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; text-align: right; font-size: 1.1rem; line-height: 1.35; }
+  .io-ig__lema b { font-weight: 700; }
+  .io-ig__lema span { color: rgba(255,255,255,.8); }
+  .io-ig__rejilla { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .io-ig__foto { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: #2a2a2a; }
+  .io-ig__foto img, .io-ig__foto svg.placeholder-svg { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; transition: transform .5s ease; }
+  .io-ig__foto:hover img { transform: scale(1.04); }
+  .io-ig__icono { position: absolute; top: .8rem; right: .8rem; width: 2rem; height: 2rem; filter: drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
+  .io-ig__frase { margin: 2.2rem 0 0; text-align: center; text-transform: uppercase; font-weight: 700; font-size: clamp(2rem, 5.2vw, 2.8rem); line-height: 1.15; letter-spacing: .02em; color: #fff; }
+  .io-ig__boton { display: flex; align-items: center; justify-content: center; gap: .7rem; width: fit-content; margin: 1.6rem auto 0; padding: 1.1rem 2.4rem; border-radius: 999px; background: #fff; color: #141414; text-decoration: none; font-weight: 700; font-size: 1.3rem; letter-spacing: .08em; text-transform: uppercase; }
+  .io-ig__boton svg { width: 1.8rem; height: 1.8rem; }
+  .io-ig__boton:hover { background: #F6EFE7; }
+  @media screen and (max-width: 374px) {
+    .io-ig__tarjeta { padding: 1.6rem 1.2rem 2.2rem; }
+    .io-ig__lema { font-size: 1rem; }
+    .io-ig__nombre { font-size: 1.45rem; }
+  }
+  @media screen and (min-width: 750px) {
+    .io-ig__tarjeta { padding: 2.6rem 2.6rem 3rem; }
+    .io-ig__rejilla { gap: 1.2rem; }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Nuestro Instagram",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "image_picker", "id": "avatar", "label": "Foto de perfil (vacía = monograma IO)" },
+    { "type": "text", "id": "nombre", "label": "Nombre", "default": "Ines Olmedo" },
+    { "type": "text", "id": "usuario", "label": "Usuario de Instagram (sin @)", "default": "inesolmedo" },
+    { "type": "url", "id": "enlace", "label": "Enlace al perfil (vacío = instagram.com/usuario)" },
+    { "type": "checkbox", "id": "verificado", "label": "Insignia de verificado (solo si la cuenta lo está)", "default": false },
+    { "type": "text", "id": "lema_1", "label": "Lema arriba a la derecha (línea 1)", "default": "Brilla en cada fiesta" },
+    { "type": "text", "id": "lema_2", "label": "Lema arriba a la derecha (línea 2)", "default": "Siéntete tú" },
+    { "type": "text", "id": "frase", "label": "Frase grande de abajo", "default": "Síguenos y descubre cómo quedan puestos" },
+    { "type": "text", "id": "boton", "label": "Texto del botón", "default": "Ver nuestro Instagram" },
+    { "type": "range", "id": "padding_top", "label": "Margen superior", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 32 },
+    { "type": "range", "id": "padding_bottom", "label": "Margen inferior", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 32 }
+  ],
+  "blocks": [
+    {
+      "type": "foto",
+      "name": "Foto",
+      "settings": [
+        { "type": "image_picker", "id": "imagen", "label": "Imagen" },
+        { "type": "url", "id": "enlace", "label": "Enlace (vacío = perfil de Instagram)" },
+        { "type": "checkbox", "id": "reel", "label": "Es un reel (icono de vídeo)", "default": true }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    { "name": "Nuestro Instagram", "blocks": [ { "type": "foto" }, { "type": "foto" }, { "type": "foto" }, { "type": "foto" } ] }
+  ]
+}
+{% endschema %}
