@@ -19,7 +19,7 @@ def hacer(nombre, out_w, out_h, y0):
     im = src.crop((x0, y0, x0+cw, y0+ch)).resize((out_w, out_h), Image.LANCZOS)
     # degradado oscuro abajo para el texto
     g = Image.new('L', (1, out_h), 0)
-    band = int(out_h*0.30)
+    band = int(out_h*0.38)
     for y in range(out_h):
         t = (y-(out_h-band))/band
         g.putpixel((0,y), int(215*max(0,min(1,t))**1.4))
@@ -40,6 +40,15 @@ def hacer(nombre, out_w, out_h, y0):
     d.text((x+w1+ws, base), t2, font=fp, fill=GOLD, anchor='ls')
     t3 = 'ENVÍO GRATIS  ·  30 DÍAS DE CAMBIO'
     d.text((out_w/2, base+int(58*s)), t3, font=fs, fill=CREAM, anchor='ms')
+    # píldora del código de descuento, encima del nombre
+    fb = font('/usr/share/fonts/opentype/inter/Inter-Bold.otf', int(30*s))
+    tp = '10 % EXTRA CON EL CÓDIGO NAVIDAD10'
+    tw = d.textlength(tp, font=fb)
+    ph, pw = int(56*s), tw + int(56*s)
+    py = base - int(96*s) - ph
+    px = (out_w - pw)/2
+    d.rounded_rectangle((px, py, px+pw, py+ph), radius=ph//2, fill=GOLD)
+    d.text((out_w/2, py+ph/2), tp, font=fb, fill=(40,24,14), anchor='mm')
     im.save(nombre, quality=93)
     print(nombre, im.size)
 
