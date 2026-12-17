@@ -152,3 +152,8 @@ final «Mireia · 29,99 € · 3 colores · S a 3XL · Envío gratis · 30 días
 ## Collage v2 (Nano Banana 3): «1 blusa, 3 colores, todas tus cenas de diciembre»
 Idea: cada color, una cena distinta (empresa / Nochebuena / Nochevieja) y con un look distinto: vende colores + versatilidad.
 Prompt completo en el chat del 17/12.
+
+## VÍDEOS PARA REDES (visualizaciones, 17/12)
+1. «Tu amiga la de la chaqueta» (etiquetar) · 2. «Tipos de amigas en la cena» (3 colores = 3 amigas) ·
+3. «Mi madre en Nochebuena» (humor familiar) · 4. «ASMR del encaje» (bucle hipnótico) · 5. «Chasquido» (transición de pijama a look).
+Prompts completos en el chat del 17/12.
