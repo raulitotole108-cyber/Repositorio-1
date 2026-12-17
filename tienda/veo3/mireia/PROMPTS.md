@@ -148,3 +148,7 @@ Real skin texture, realistic fabric movement, crisp product detail, warm golden 
 ```
 Rótulos: 0 s «ADIÓS A LA CHAQUETA 👋» · encaje «Encaje que cubre sin agobiar» · puños «Puños elásticos» ·
 final «Mireia · 29,99 € · 3 colores · S a 3XL · Envío gratis · 30 días · NAVIDAD10 · COMPRAR».
+
+## Collage v2 (Nano Banana 3): «1 blusa, 3 colores, todas tus cenas de diciembre»
+Idea: cada color, una cena distinta (empresa / Nochebuena / Nochevieja) y con un look distinto: vende colores + versatilidad.
+Prompt completo en el chat del 17/12.
