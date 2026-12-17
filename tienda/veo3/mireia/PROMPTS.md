@@ -2,10 +2,46 @@
 
 Referencias para subir a Flow: 1-negro-frente.jpg, 2-detalle-escote.jpg y 3-detalle-encaje.jpg.
 
-Dolor (v2, el bueno): los BRAZOS. Muchas mujeres se pasan las cenas y las fotos de Navidad con la chaqueta puesta
+Dolor (el bueno): los BRAZOS. Muchas mujeres se pasan las cenas y las fotos de Navidad con la chaqueta puesta
 para que no se les vean los brazos. Mireia los cubre con encaje transparente: tapas lo que no te gusta y te ves más
 arreglada que nadie. Además la caída suelta no se pega a la tripa.
-
 (La versión 1, «no tengo nada que ponerme», quedó descartada por demasiado general.)
 
-Ver el chat del 17/12 para los prompts definitivos.
+## Imagen (4:5): la foto de grupo
+
+```
+Use the reference images as the EXACT garment: a black long-sleeve blouse with an opaque black body, a deep V-neck edged with a wide floral lace trim, fully sheer black floral lace sleeves and fitted elastic cuffs. Do not change the design, colour, lace pattern or neckline.
+
+Vertical 4:5 image split horizontally into two stacked photos with a thin white line between them, like two real phone photos of the same group of four female friends at Christmas dinners, one year apart. Same main woman in both: Spanish, 35 years old, curvy, long dark-brown wavy hair, warm smile, mid-blue jeans.
+
+TOP PHOTO ("last year"): candlelit restaurant table with Christmas lights, her three friends in strappy party tops smiling at the camera. The main woman is at the far edge of the frame, half hidden, wearing a thick shapeless beige cardigan buttoned up over her outfit, arms crossed tightly over her body, forced uncomfortable smile, slightly hunched. Slightly flash-lit, a bit harsh, a real awkward group photo.
+
+BOTTOM PHOTO ("this year"): the same four friends, same kind of restaurant, warm golden light. Now the main woman is in the CENTER of the group, wearing the black lace blouse with jeans, both arms raised and wrapped around her friends' shoulders, the sheer floral lace sleeves clearly visible and catching the light, the lace V-neckline sharp, head tilted back laughing, radiant and confident. The other friends look at her.
+
+Ultra-realistic iPhone photos, real skin texture, natural body proportions, authentic and relatable, not a fashion shoot. Leave clean empty space at the very top for a headline. No text, no letters, no logos, no watermarks.
+```
+
+Texto que pongo yo: «¿Otra cena con la chaqueta puesta?» · etiquetas «El año pasado» / «Este año» ·
+«Mangas de encaje: cubren los brazos y te hacen brillar» · «Mireia · 29,99 €» · «10 % extra con NAVIDAD10»
+(hasta el 31/12) · «Envío gratis · 30 días de cambio».
+
+## Vídeo 1 (8 s, 9:16): «Quítate la chaqueta»
+
+```
+Ultra-realistic vertical 9:16 UGC video shot on an iPhone, 8 seconds, three fast hard cuts, natural restaurant sound, no music, no subtitles, no on-screen text.
+
+Main woman (identical in all shots): Spanish, 35, curvy, long dark-brown wavy hair, natural makeup, mid-blue jeans.
+Garment (from the reference images, keep EXACT): black blouse, opaque body, deep V-neck with wide floral lace trim, fully sheer black floral lace long sleeves, elastic cuffs.
+
+SHOT 1 (0-3 s): Handheld phone POV from a friend about to take a group photo at a Christmas dinner table. The main woman wears a thick beige cardigan. A friend reaches over and playfully tugs at the cardigan sleeve saying in Castilian Spanish: "¡Quítate la chaqueta, que es la foto!" The woman grips the cardigan closed over her arms, laughs nervously and says: "Ni loca... por los brazos." Her smile fades for a second.
+
+SHOT 2 (3-5 s): Hard cut. Her bedroom mirror, warm lamp light. She is wearing the black lace blouse with jeans. She slowly lifts one arm and turns it in front of the mirror, the sheer floral lace sleeve covering her arm, and a small surprised smile appears. Quiet, intimate moment.
+
+SHOT 3 (5-8 s): Hard cut. Another Christmas dinner, same friends, warm golden light, phone held up for a group selfie. The main woman is now in the center, arms around her friends, lace sleeves fully visible. The same friend teases: "¿Y la chaqueta?" She laughs out loud: "¿Qué chaqueta?" Everyone laughs, the photo flash goes off.
+
+Natural Spain accent, real conversational tone, no exaggerated acting, real skin, realistic fabric movement, sharp lace detail. No text, no logos, no watermarks.
+```
+
+Montaje: rótulo al segundo 0 «LLEVO AÑOS ESCONDIENDO MIS BRAZOS» (distinto de lo que dicen), al final
+«Mireia · 29,99 €», «Envío gratis · 30 días de cambio», «10 % extra con NAVIDAD10», COMPRAR.
+El final («¿Qué chaqueta?») enlaza con el principio («Quítate la chaqueta»): se ve en bucle.
