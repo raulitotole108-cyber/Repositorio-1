@@ -25,7 +25,8 @@ Texto que pongo yo: «¿Otra cena con la chaqueta puesta?» · etiquetas «El a�
 «Mangas de encaje: cubren los brazos y te hacen brillar» · «Mireia · 29,99 €» · «10 % extra con NAVIDAD10»
 (hasta el 31/12) · «Envío gratis · 30 días de cambio».
 
-## Vídeo 1 (8 s, 9:16): «Quítate la chaqueta»
+## Vídeo 1 (8 s, 9:16): «Quítate la chaqueta». DEFINITIVO: dolor de la foto de diciembre + taparse los brazos
+(Versión final enviada en el chat el 17/12; esta es la base.)
 
 ```
 Ultra-realistic vertical 9:16 UGC video shot on an iPhone, 8 seconds, three fast hard cuts, natural restaurant sound, no music, no subtitles, no on-screen text.
@@ -45,3 +46,20 @@ Natural Spain accent, real conversational tone, no exaggerated acting, real skin
 Montaje: rótulo al segundo 0 «LLEVO AÑOS ESCONDIENDO MIS BRAZOS» (distinto de lo que dicen), al final
 «Mireia · 29,99 €», «Envío gratis · 30 días de cambio», «10 % extra con NAVIDAD10», COMPRAR.
 El final («¿Qué chaqueta?») enlaza con el principio («Quítate la chaqueta»): se ve en bucle.
+
+## Vídeo 1, versión FINAL (17/12)
+
+```
+Ultra-realistic vertical 9:16 video that looks filmed on a real iPhone by friends, 8 seconds, three hard cuts, real restaurant ambience, no music, no subtitles, no on-screen text.
+
+MAIN WOMAN (identical in every shot): Spanish, 38 years old, curvy, long dark-brown wavy hair, natural makeup, mid-blue jeans.
+GARMENT (copy EXACTLY from the reference images): black blouse with an opaque black body, deep V-neck edged with a wide floral lace trim, fully sheer black floral lace long sleeves, elastic cuffs.
+
+SHOT 1 (0-3 s), the pain: a phone camera flash fires in the first frame. A group selfie of four female friends at a Christmas dinner table, fairy lights and candles behind. The main woman is squeezed at the edge of the frame wearing a thick shapeless beige cardigan, arms crossed tightly over her body. Her friend pulls at the cardigan sleeve and says in Castilian Spanish, laughing: "¡Quítate la chaqueta, que es la foto!" She grips the cardigan closed and answers, half-joking, half-hurt: "Ni loca... por los brazos." For one second her smile fades.
+
+SHOT 2 (3-5 s), the change: hard cut to her bedroom mirror, warm lamp light, intimate and quiet. She is wearing the black lace blouse tucked into her jeans. She slowly raises one arm and turns it in front of the mirror; the sheer floral lace sleeve covers her arm and catches the light. She looks at herself, surprised, and a small real smile appears.
+
+SHOT 3 (5-8 s), the win: hard cut to another Christmas dinner, the same three friends, warm golden light, phone raised for a group selfie. Now she is in the CENTER, both arms around her friends' shoulders, the lace sleeves fully visible, the lace V-neckline sharp. The same friend looks at her and teases: "¿Y la chaqueta?" She bursts out laughing: "¿Qué chaqueta?" The flash fires again and everyone laughs.
+
+Natural Spain accent, fast real conversation, no exaggerated acting, real skin texture, natural curvy body, realistic fabric movement, sharp lace detail. No text, no logos, no watermarks.
+```
