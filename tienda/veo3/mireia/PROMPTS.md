@@ -68,3 +68,42 @@ Natural Spain accent, fast real conversation, no exaggerated acting, real skin t
 
 Referencias (en este orden): 1-negro-frente.jpg, 5-azul-marino.jpg, 4-burdeos.jpg, 2-detalle-escote.jpg, 3-detalle-encaje.jpg
 El prompt completo está en el chat del 17/12 (versión enviada al usuario).
+
+## Vídeo A (8 s, 9:16): «Borradla» — dolor: la foto de diciembre
+
+```
+Ultra-realistic vertical 9:16 video that looks filmed on a real iPhone, 8 seconds, three hard cuts, natural sound, no music, no subtitles, no on-screen text.
+
+MAIN WOMAN (identical in every shot): Spanish, 38 years old, curvy, long dark-brown wavy hair, natural makeup, mid-blue jeans.
+GARMENT (copy EXACTLY from the reference images): black blouse with an opaque black body, deep V-neck edged with a wide floral lace trim, fully sheer black floral lace long sleeves, elastic cuffs, relaxed loose drape.
+
+SHOT 1 (0-3 s), the pain: extreme close-up of her face lit by her phone screen at night, at home on the sofa. She is looking at last year's Christmas dinner group photo that her friends just sent to the group chat. She pinches to zoom on herself, winces as if it physically hurts, covers her mouth and says in Castilian Spanish, fast and real: "Ay no... borradla, por favor." The phone screen is not readable, only its light on her face.
+
+SHOT 2 (3-5 s), the change: hard cut to her bedroom mirror, warm lamp light. She is wearing the black lace blouse tucked into her jeans. She turns slowly side to side, the loose drape falls softly over her waist, the sheer lace sleeves and lace V-neck catch the light. She straightens her back and smiles at herself, surprised.
+
+SHOT 3 (5-8 s), the win: hard cut to a warm candlelit Christmas dinner, string lights, three female friends. A friend shows her the phone with the group photo they just took. The main woman, in the black lace blouse, grabs the phone, looks, and says excitedly: "¡Pásamela! ¡Esta la subo!" The friends laugh and cheer.
+
+Natural Spain accent, real conversational tone, no exaggerated acting, real skin texture, natural curvy body, realistic fabric movement, sharp lace detail. No text, no logos, no watermarks.
+```
+Montaje: rótulo inicial «LA FOTO DE LA CENA QUE NO QUIERES VER»; final con precio, NAVIDAD10 y COMPRAR.
+Bucle: «¡Esta la subo!» → «Borradla».
+
+## Vídeo B (8 s, 9:16): «¿Qué chaqueta?» — dolor: taparse los brazos
+Es la «versión FINAL (17/12)» de más arriba.
+
+## Imagen de 3 perspectivas (Nano Banana 3, 4:5)
+
+```
+Use the reference images as the EXACT garment: the "Mireia" blouse in black, opaque black body, deep V-neck edged with a wide floral lace trim, fully sheer black floral lace long sleeves, fitted elastic cuffs, relaxed loose drape. Copy the lace pattern exactly. Do not invent any detail that is not in the references.
+
+Vertical 4:5 fashion advertising image showing the SAME woman three times, side by side, in one continuous elegant setting: a warm, softly lit Spanish restaurant at night during Christmas, blurred string lights and candles in the background, deep warm tones, cream and gold accents.
+
+Woman: Spanish, 35 years old, natural curvy body, long dark-brown wavy hair, red lipstick, small gold necklace and gold hoop earrings, mid-blue high-waisted jeans, black heeled ankle boots. Real skin texture, natural proportions, confident and warm.
+
+1) LEFT, front view, full body: standing facing the camera, one hand in her jeans pocket, relaxed smile, showing the full lace V-neckline and how the blouse falls loosely over the waist.
+2) CENTRE, three-quarter view, the hero pose, slightly larger and closer to the camera: she lifts one arm to tuck her hair behind her ear, the sheer floral lace sleeve fully visible against the light, the lace pattern sharp and glowing, looking straight into the camera with a confident smile.
+3) RIGHT, close-up from the chest up: she is laughing, looking to the side, with a glass of cava in her hand, the lace V-neck trim and the elastic lace cuff in sharp detail.
+
+Premium editorial fashion photography, 85 mm look, shallow depth of field, warm golden colour grade, ultra-realistic. Leave clean empty space at the top (12%) and at the bottom (15%) for text. No text, no letters, no logos, no watermarks.
+```
+Texto que pongo yo encima: «Mireia · 29,99 €», «ENVÍO GRATIS · 30 DÍAS DE CAMBIO», «10 % EXTRA CON EL CÓDIGO NAVIDAD10».
