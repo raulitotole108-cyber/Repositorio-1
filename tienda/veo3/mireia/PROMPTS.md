@@ -107,3 +107,44 @@ Woman: Spanish, 35 years old, natural curvy body, long dark-brown wavy hair, red
 Premium editorial fashion photography, 85 mm look, shallow depth of field, warm golden colour grade, ultra-realistic. Leave clean empty space at the top (12%) and at the bottom (15%) for text. No text, no letters, no logos, no watermarks.
 ```
 Texto que pongo yo encima: «Mireia · 29,99 €», «ENVÍO GRATIS · 30 DÍAS DE CAMBIO», «10 % EXTRA CON EL CÓDIGO NAVIDAD10».
+
+## ANUNCIOS DE VENTA (17/12): sustituyen a los vídeos A y B
+Regla: 1,5 s de dolor y el resto, la prenda (encaje, caída, puños, cómo queda en un cuerpo real).
+
+### Anuncio 1: «Las fotos de la cena»
+```
+Vertical 9:16 premium fashion product advert, 8 seconds, ultra-realistic, filmed like a high-end Spanish fashion brand ad on a real camera, smooth slow camera moves, 5 fast cuts, soft warm ambience, no music, no subtitles, no on-screen text.
+
+PRODUCT (copy EXACTLY from the reference images, never redesign): black blouse, opaque black body, deep V-neck edged with a wide floral lace trim, fully sheer black floral lace long sleeves, fitted elastic cuffs, relaxed loose drape. The lace pattern must match the references exactly.
+MODEL: Spanish woman, 38, natural curvy body, long dark-brown wavy hair, red lipstick, small gold necklace, mid-blue high-waisted jeans.
+SETTING: elegant warm apartment at night before a Christmas dinner, golden lamps, blurred string lights.
+
+CUT 1 (0-1.5 s): a phone camera flash fires; she is caught mid-pose for a photo, full body front view, wearing the blouse, smiling. Female voice-over, warm and confident, Castilian Spanish: "Si odias cómo sales en las fotos de la cena..."
+CUT 2 (1.5-3 s): slow macro push-in on the lace V-neckline, the floral lace texture razor sharp, light grazing the lace.
+CUT 3 (3-4.5 s): she runs her fingertips slowly along the sheer lace sleeve from shoulder to cuff, macro on the lace over her arm and the elastic cuff.
+CUT 4 (4.5-6.5 s): medium shot, she turns slowly from side to front, the loose fabric drapes softly over her waist without clinging, blouse tucked into jeans, showing the flattering fit on a real curvy body.
+CUT 5 (6.5-8 s): she looks into the camera and smiles, a second phone flash fires. Voice-over: "...esta blusa es tu nueva foto favorita."
+
+Real skin texture, realistic fabric movement, crisp product detail, warm golden colour grade, premium but real. No text, no logos, no watermarks.
+```
+Rótulos (los pongo yo): 0 s «¿ODIAS TUS FOTOS DE LA CENA?» · encaje «Encaje floral en escote y mangas» ·
+caída «Caída suelta: no marca» · final «Mireia · 29,99 € · Envío gratis · 30 días de cambio · NAVIDAD10 · COMPRAR».
+
+### Anuncio 2: «Los brazos»
+```
+Vertical 9:16 premium fashion product advert, 8 seconds, ultra-realistic, filmed like a high-end Spanish fashion brand ad on a real camera, smooth slow camera moves, 5 fast cuts, warm soft light, no music, no subtitles, no on-screen text.
+
+PRODUCT (copy EXACTLY from the reference images, never redesign): black blouse, opaque black body, deep V-neck edged with a wide floral lace trim, fully sheer black floral lace long sleeves, fitted elastic cuffs, relaxed loose drape. The lace pattern must match the references exactly.
+MODEL: Spanish woman, 40, natural curvy body with real, soft arms, long dark-brown wavy hair, natural makeup, small gold necklace, mid-blue high-waisted jeans.
+SETTING: bright, warm, elegant bedroom with a large mirror, soft window light mixed with warm lamps.
+
+CUT 1 (0-1.5 s): close-up: she takes off a thick beige cardigan and throws it out of frame, revealing the sheer black lace sleeves. Female voice-over, warm and confident, Castilian Spanish: "¿Siempre con la chaqueta por los brazos?"
+CUT 2 (1.5-3 s): macro shot of the sheer floral lace sleeve over her upper arm, the lace softly covering the skin, the pattern razor sharp.
+CUT 3 (3-4.5 s): she raises both arms slowly to fix her hair in front of the mirror, the lace sleeves fall elegantly, the elastic cuffs hold at the wrists.
+CUT 4 (4.5-6.5 s): full body, three-quarter view, slow camera orbit, blouse tucked into jeans, lace V-neck and loose drape over the waist, a real curvy body looking elegant and comfortable. Voice-over: "Mangas de encaje que cubren y estilizan..."
+CUT 5 (6.5-8 s): close-up, she smiles confidently into the camera and opens her arms. Voice-over: "...y por menos de treinta euros."
+
+Real skin texture, realistic fabric movement, crisp product detail, warm golden colour grade, premium but real. No text, no logos, no watermarks.
+```
+Rótulos: 0 s «ADIÓS A LA CHAQUETA 👋» · encaje «Encaje que cubre sin agobiar» · puños «Puños elásticos» ·
+final «Mireia · 29,99 € · 3 colores · S a 3XL · Envío gratis · 30 días · NAVIDAD10 · COMPRAR».
