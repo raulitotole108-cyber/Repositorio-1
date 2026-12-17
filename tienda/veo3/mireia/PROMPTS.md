@@ -63,3 +63,8 @@ SHOT 3 (5-8 s), the win: hard cut to another Christmas dinner, the same three fr
 
 Natural Spain accent, fast real conversation, no exaggerated acting, real skin texture, natural curvy body, realistic fabric movement, sharp lace detail. No text, no logos, no watermarks.
 ```
+
+## Collage de colores para Nano Banana 3 (4:5)
+
+Referencias (en este orden): 1-negro-frente.jpg, 5-azul-marino.jpg, 4-burdeos.jpg, 2-detalle-escote.jpg, 3-detalle-encaje.jpg
+El prompt completo está en el chat del 17/12 (versión enviada al usuario).
