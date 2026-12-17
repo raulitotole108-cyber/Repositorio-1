@@ -157,3 +157,5 @@ Prompt completo en el chat del 17/12.
 1. «Tu amiga la de la chaqueta» (etiquetar) · 2. «Tipos de amigas en la cena» (3 colores = 3 amigas) ·
 3. «Mi madre en Nochebuena» (humor familiar) · 4. «ASMR del encaje» (bucle hipnótico) · 5. «Chasquido» (transición de pijama a look).
 Prompts completos en el chat del 17/12.
+Más ideas para redes (17/12): 6. Unboxing ASMR · 7. «¿Cuánto crees que cuesta?» · 8. «¿Te queda mucho?» (pareja) ·
+9. «Mi hermana me la roba» · 10. «La cuñada: ¿de dónde es?». Prompts en el chat del 17/12.
