@@ -17,3 +17,11 @@
 
 Títulos y descripciones: en `canal/guiones_dinero.py` y en `salida_dinero/<vídeo>/descripcion.txt`.
 Al subir: No listado primero, portada del último fotograma, vídeo relacionado = el largo del mapa, publicar entre la 1 y las 3.
+
+## Regalo con el pedido (desde el 20/12/2026)
+- Producto «Regalo · Pendientes esfera plateada» (`/products/estela`, 0 €, oculto) que se añade solo a la cesta con cualquier prenda.
+  Bloque en la ficha: `snippets/io-regalo.liquid`; script: `snippets/io-regalo-js.liquid`.
+- **Límite real: 100 pedidos.** Contar los pedidos que lleven el producto estela. Al llegar a 100: `regalo_activo = false` en los
+  dos snippets y el producto estela a borrador.
+- Pedirle al proveedor que enlace «Regalo · Pendientes esfera plateada» con los pendientes esfera plateada (Itziar) en su ERP.
+- El descuento BXGY «Regalo: pendientes gratis» está DESACTIVADO (quitaba el -15 % a una prenda); no reactivarlo.
