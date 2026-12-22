@@ -105,6 +105,7 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   (handle) únicamente un nombre, p. ej. `inesolmedo.com/products/naiara`, nunca el título largo. Se cambia con
   `productUpdate(handle, redirectNewHandle: true)`. Nombres ya usados: alba, carmela, valeria, martina, elena, candela,
   olivia, aitana, ivana, ainhoa, bruna, greta, sara, amelia, ani, marian, cintia, noa, mireia, perla, estela, nieves, marinera, belen, amaya, mariane (no repetir).
+  Los nombres del calzado están en `tienda/calzado/orden_final.json` (tampoco se repiten).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
 - **Apps del tema (regla del usuario, 09/12/2026):** nunca desactivar las apps. Al crear, copiar o publicar un tema,
