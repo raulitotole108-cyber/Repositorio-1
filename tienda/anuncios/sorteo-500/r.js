@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs');const F=30;(async()=>{const m=process.argv[2];const b=await chromium.launch();const dur=JSON.parse(fs.readFileSync('t.json')).dur;
+const ab=async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/v.html');await p.evaluate(()=>{for(const s of document.querySelectorAll('.s'))s.style.display='block';return Promise.all([document.fonts.ready,document.fonts.load('700 50px C'),document.fonts.load('italic 500 50px C'),...[...document.images].map(i=>i.decode())])});return p};
+if(m=='p'){const p=await ab();console.log('titulo',await p.title());let i=0;for(const t of process.argv.slice(3)){await p.evaluate(t=>seek(t),+t);await p.screenshot({path:`pr${i++}.png`})}}
+else{fs.mkdirSync('q',{recursive:true});const [k,N]=process.argv.slice(3).map(Number),n=Math.round(dur*F),p=await ab();for(let i=k;i<n;i+=N){await p.evaluate(t=>seek(t),i/F);await p.screenshot({path:`q/${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:93})}}
+await b.close()})()
