@@ -1,0 +1,23 @@
+{%- comment -%}
+  Dibujo de una tarjeta regalo. precio: en céntimos · enlace: opcional · nombre: true pinta «Tarjeta regalo» · forma: '' | 'sola' | 'mini'
+{%- endcomment -%}
+{%- liquid
+  assign io_euros = precio | divided_by: 100
+  assign io_tono = 500
+  if io_euros <= 50
+    assign io_tono = 50
+  elsif io_euros <= 100
+    assign io_tono = 100
+  elsif io_euros <= 200
+    assign io_tono = 200
+  elsif io_euros <= 300
+    assign io_tono = 300
+  endif
+-%}
+{%- if forma == 'mini' -%}
+<span class="io-tj io-tj--mini io-tj--{{ io_tono }}" role="img" aria-label="Tarjeta regalo de {{ io_euros }} €"><span class="io-tj__valor">{{ io_euros }} €</span></span>
+{%- elsif enlace != blank -%}
+<a class="io-tj io-tj--{{ io_tono }}" href="{{ enlace }}" aria-label="Tarjeta regalo de {{ io_euros }} €"><span class="io-tj__fila"><span class="io-tj__marca">INES OLMEDO</span><span class="io-tj__valor">{{ io_euros }} €</span></span>{%- if nombre -%}<span class="io-tj__nom">Tarjeta regalo</span>{%- endif -%}</a>
+{%- else -%}
+<div class="io-tj io-tj--sola io-tj--{{ io_tono }}" data-io-tj><span class="io-tj__fila"><span class="io-tj__marca">INES OLMEDO</span><span class="io-tj__valor" data-io-tj-valor>{{ io_euros }} €</span></span>{%- if nombre -%}<span class="io-tj__nom">Tarjeta regalo</span>{%- endif -%}</div>
+{%- endif -%}

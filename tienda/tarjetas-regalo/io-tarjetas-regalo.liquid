@@ -1,0 +1,48 @@
+{%- comment -%} Sección de portada: las tarjetas regalo apiladas. Cada importe lleva a su tarjeta ya elegida. {%- endcomment -%}
+{%- liquid
+  assign tarjeta = section.settings.tarjeta
+  if tarjeta == blank
+    assign tarjeta = all_products['ines']
+  endif
+  assign ruta = tarjeta.url | default: '/products/ines'
+-%}
+{%- if tarjeta != blank and tarjeta.available -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+{{ 'io-tarjetas.css' | asset_url | stylesheet_tag }}
+<section class="io-tr" aria-labelledby="io-tr-{{ section.id }}">
+  <div class="io-tr__caja">
+    <div class="io-tr__txt">
+      <h2 class="io-tr__h" id="io-tr-{{ section.id }}">{{ section.settings.titulo }}</h2>
+      <p class="io-tr__p">{{ section.settings.texto }}</p>
+      <ul class="io-tr__lista">
+        <li><b>Sin envío:</b> la recibe por correo electrónico</li>
+        <li><b>Para toda la tienda:</b> vestidos, pijamas, calzado y accesorios</li>
+        <li><b>Sin prisa:</b> puede gastarla en varias compras</li>
+      </ul>
+    </div>
+    <ul class="io-tr__pila">
+      {%- for v in tarjeta.variants -%}
+        {%- assign con_nombre = forloop.last -%}
+        {%- assign destino = ruta | append: '?variant=' | append: v.id -%}
+        <li>{%- render 'io-tarjeta', precio: v.price, enlace: destino, nombre: con_nombre -%}</li>
+      {%- endfor -%}
+    </ul>
+    <div class="io-tr__cta"><a class="io-tr__btn" href="{{ ruta }}">{{ section.settings.boton }}</a></div>
+  </div>
+</section>
+{%- elsif request.design_mode -%}
+<p style="padding:40px;text-align:center">La sección de tarjetas regalo aparece cuando la tarjeta está a la venta.</p>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Tarjetas regalo",
+  "settings": [
+    { "type": "product", "id": "tarjeta", "label": "Producto de tarjeta regalo (si no, usa «ines»)" },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "¿No sabes su talla? Regálale una tarjeta" },
+    { "type": "textarea", "id": "texto", "label": "Texto", "default": "Tú eliges el importe y ella elige lo que más le guste. Le llega por correo electrónico, con un mensaje tuyo." },
+    { "type": "text", "id": "boton", "label": "Botón", "default": "Elegir mi tarjeta" }
+  ],
+  "presets": [{ "name": "Tarjetas regalo" }]
+}
+{% endschema %}
