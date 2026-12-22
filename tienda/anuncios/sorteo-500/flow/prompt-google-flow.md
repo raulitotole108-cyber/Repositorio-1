@@ -12,22 +12,23 @@ DATOS DEL SORTEO (no cambies ni inventes nada):
 ## 2. Formato y estilo
 - Vertical 9:16, 1080x1920, unos 30 segundos: 4 clips de 8 segundos recortados y unidos.
 - Realista, como grabado con un buen móvil. Luz cálida de Navidad, elegante. Colores: negro, dorado, crema y burdeos.
-- La misma protagonista en todos los clips: mujer de unos 30 años, morena, melena ondulada castaña, bata de satén crema. Guarda su imagen como ingrediente o fotograma de referencia y reutilízala siempre.
+- La misma protagonista en todos los clips: mujer de unos 30 años, morena, melena ondulada castaña, bata de satén crema. Tiene que ser siempre la misma cara.
 - Voz de mujer en español de España, natural y con energía, sin acento latino.
-- Pide siempre a Veo: sin subtítulos, sin textos, sin logotipos y sin marcas de agua. Los textos se ponen después, en el montaje.
+- Pide siempre a Veo: sin subtítulos, sin textos en pantalla (salvo las letras de la tarjeta), sin logotipos y sin marcas de agua. Los textos se ponen después, en el montaje.
 - No uses famosas ni canciones con derechos.
 
-## 3. Imágenes que te adjunto
-- tarjeta-500-referencia.png: la tarjeta regalo. Tiene que verse igual: negra, letras doradas, «INES OLMEDO», «500 €» y «Tarjeta regalo». Si Veo deforma las letras, repite el clip o tapa la tarjeta con esta imagen en el montaje.
-- vestido-burdeos.jpg, vestido-dorado.jpg, vestido-ante.jpg, botas.jpg y pijama.jpg: productos reales de la tienda. Úsalos como referencia y no cambies la forma ni el color.
+## 3. Fotos y tarjeta
+- Fotos: elige tú las que veas más convenientes entre las que tienes de mi tienda. Necesitas un vestido de fiesta, unas botas o zapatos y un pijama. Escoge las más llamativas, usa solo productos reales de la tienda y no cambies su forma ni su color.
+- Tarjeta regalo: negra brillante, horizontal, con esquinas redondeadas y borde dorado fino. Letras doradas elegantes: «INES OLMEDO» arriba a la izquierda, «500 €» grande arriba a la derecha y «Tarjeta regalo» en cursiva abajo a la izquierda. Si las letras salen mal, repite el clip.
 
 ## 4. Los 4 clips (instrucciones para Veo)
 
 CLIP 1. Gancho y premio
-Vertical 9:16, realistic smartphone footage. A Spanish woman around 30, wavy brown hair, cream satin robe, stands in front of an overflowing open wardrobe in a warm bedroom with soft Christmas lights. In the very first frame she is already holding a glossy black gift card with gold lettering close to the camera (use the reference image). She lowers it slightly and smiles at the camera. Slow push-in. She says in Spanish from Spain: "¿No tienes nada que ponerte? Esta tarjeta tiene quinientos euros, y la regalo." No subtitles, no on-screen text, no watermark.
+Vertical 9:16, realistic smartphone footage. A Spanish woman around 30, wavy brown hair, cream satin robe, stands in front of an overflowing open wardrobe in a warm bedroom with soft Christmas lights. In the very first frame she is already holding a glossy black gift card with a thin gold border close to the camera; elegant gold lettering reads "INES OLMEDO", "500 €" and "Tarjeta regalo". She lowers it slightly and smiles at the camera. Slow push-in. She says in Spanish from Spain: "¿No tienes nada que ponerte? Esta tarjeta tiene quinientos euros, y la regalo." No subtitles, no on-screen text other than the card lettering, no watermark.
 
 CLIP 2. En qué se gasta
-Vertical 9:16, realistic, quick fashion montage in the same bedroom. The same woman appears in front of a full-length mirror wearing the burgundy satin gown from the reference, then the brown suede boots from the reference, then the red Christmas pyjamas from the reference, joyful and confident. Warm light, dynamic handheld camera. Female voice-over in Spanish from Spain: "Para gastarla en lo que quieras: vestidos, botas, pijamas. ¿Y cómo te la llevas?" No subtitles, no on-screen text, no watermark.
+(Completa los corchetes con la descripción en inglés de los productos que elijas y usa sus fotos como referencia.)
+Vertical 9:16, realistic, quick fashion montage in the same bedroom. The same woman appears in front of a full-length mirror wearing [DRESS], then [BOOTS OR SHOES], then [PYJAMAS], joyful and confident. Warm light, dynamic handheld camera. Female voice-over in Spanish from Spain: "Para gastarla en lo que quieras: vestidos, botas, pijamas. ¿Y cómo te la llevas?" No subtitles, no on-screen text, no watermark.
 
 CLIP 3. Quién participa
 Vertical 9:16, realistic. The same woman sits on the edge of the bed holding her phone, the screen not visible to the camera. She looks at the camera like talking to a friend, a small wrapped parcel beside her. Says in Spanish from Spain: "Si ya eres clienta, puedes participar. Y si no, haz un pedido del veintitrés al treinta de diciembre." No subtitles, no on-screen text, no watermark.
@@ -48,7 +49,7 @@ La frase se corta ahí a propósito: enlaza con «¿No tienes nada que ponerte?�
 - Deja libres los 220 píxeles de arriba y los 400 de abajo, porque los tapa Instagram.
 
 ## 6. Cómo trabajar
-1. Crea primero la imagen de la protagonista con la tarjeta y enséñamela.
+1. Enséñame primero las fotos que has elegido y el diseño de la protagonista con la tarjeta en la mano.
 2. Antes de generar los clips, dime cuántos créditos de Flow van a gastar y espera mi visto bueno.
 3. Genera los clips de uno en uno. Revisa que la cara no cambie, que las manos estén bien, que la tarjeta ponga 500 € y que el acento sea de España.
 4. Únelos sin pausas, con música suave por debajo de la voz.
