@@ -15,3 +15,4 @@
 - `snippets/io-look.liquid`: «Look completo», 6 parecidos (colección más concreta; primero mismo tipo y más etiquetas en común). Un producto que solo esté en colecciones generales no lo muestra.
 - `sections/io-ficha-visual.liquid`: tocar un color de abajo lo elige y sube a «Añadir al carrito».
 - «Elegido para ti»: productos elegidos a mano en cada pestaña (ajuste `elegidos`).
+- **PUBLICADO el 23/12 (segunda tanda, commit del tema efea5f78).**
