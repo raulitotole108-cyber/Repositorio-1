@@ -8,3 +8,10 @@
 - La portada tiene 25 secciones, el máximo de Shopify: para añadir otra hay que borrar una apagada.
 - Las líneas de oferta (2/3/4 prendas) se apagan solas el 31/12 a las 24:00.
 - Revisados 400 productos: 58 fichas (faldas, pantalones, abrigos) con descripción pobre. Pendiente de permiso para reescribirlas.
+
+## Segunda tanda (23/12, commit del tema 3921f18e)
+- Paleta del logo: negro #1C1A17, oro #9A7741, oro oscuro #7A5A2C, oro claro #E2C48E, crema #F6F1EA (bloque «Paleta del logo» al final de `assets/ines-olmedo.css`).
+- `snippets/io-foto-de-color.liquid`: foto de cada color aunque solo una talla la tenga asignada. Se asignó una foto por color a 42 productos. Jamila «Rosa» no tiene foto.
+- `snippets/io-look.liquid`: «Look completo», 6 parecidos (colección más concreta; primero mismo tipo y más etiquetas en común). Un producto que solo esté en colecciones generales no lo muestra.
+- `sections/io-ficha-visual.liquid`: tocar un color de abajo lo elige y sube a «Añadir al carrito».
+- «Elegido para ti»: productos elegidos a mano en cada pestaña (ajuste `elegidos`).
