@@ -16,3 +16,4 @@
 - `sections/io-ficha-visual.liquid`: tocar un color de abajo lo elige y sube a «Añadir al carrito».
 - «Elegido para ti»: productos elegidos a mano en cada pestaña (ajuste `elegidos`).
 - **PUBLICADO el 23/12 (segunda tanda, commit del tema efea5f78).**
+- **PUBLICADO el 23/12 por la noche (commits cdcd9644 y 17c333ca):** reloj en la cesta vacía (`io-cesta-reloj-js`), precios y «Casi agotado» en rojo #b3202a, «Pago 100 % seguro», selector de cantidad visible, etiqueta de descuento y barra fija por debajo del menú del móvil, ofertas en una sola tarjeta (`.io-ofx` en `io-ficha-texto`). La cesta vacía decía «Lo más vendido» pero enseñaba Novedades: ahora dice «Novedades».
