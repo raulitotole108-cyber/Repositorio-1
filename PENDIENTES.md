@@ -1,7 +1,7 @@
 # Pendientes del usuario (recordárselos en cuanto vuelva a escribir)
 
 ## Tienda Ines Olmedo
-- [ ] 🧶 **Olaia (23/12):** jersey de Boii Life subido y activo a 49,99 €. Falta que el proveedor confirme si lo sirve, coste y tallas, y que el usuario confirme el precio.
+- [ ] 🧶 **Olaia y Zaira (23/12):** jerséis de Boii Life subidos y activos a 49,99 €. Zaira no tiene medidas (la tienda de origen no las da). Falta que el proveedor confirme si los sirve, coste y tallas, y que el usuario confirme el precio.
 - [ ] 🎄 **1 de enero:** cambiar los textos de Navidad y Nochevieja (hay aviso programado).
 - [ ] 📈 **Boii Life:** ranking diario a las 11:34 (`tienda/seguimiento-tiendas/ranking.py`). El seguimiento de hosinvest y otras tiendas está en el Mac del usuario, no aquí.
 - [ ] 👠 **Calzado (22/12): SUBIDO ENTERO.** 254 zapatos nuevos + 5 antiguos = 259 en la colección «Calzado», publicados en los 4 canales y ordenados (botas, tacones, zapatos, sandalias). **NO importar `tienda/calzado/calzado-ines-olmedo.csv`**: ya no hace falta y podría duplicar o pisar productos. Falta: (1) que el proveedor confirme si los sirve, a qué coste y en qué tallas, ANTES de anunciarlos; (2) en el pago (checkout) las tallas que no son la primera de cada color enseñan la foto principal del zapato, no la del color (en la ficha y en la cesta está resuelto en el tema); (3) los catálogos de Meta, Google y TikTok también usan esa foto principal. (4) «Jamila», color Rosa: la tienda de origen no tiene foto de ese color.
