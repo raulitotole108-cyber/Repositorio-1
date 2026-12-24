@@ -14,7 +14,7 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Nara Elia | naraelia.com | 22/12/2026 | Calzado | no |
 | Boii Life | boiilife.com | 23/12/2026 | Olaia, Zaira y diseño de referencia | aquí, a diario |
 | Violet Wallace | violetwallace.com | 24/12/2026 | Sigrid | no |
-| Ami & Emily | por confirmar (¿amy-emily.com?) | 24/12/2026 | — | no |
+| Amy & Emily | amy-emily.com | 24/12/2026 | En análisis: vestido Rosemarie (puesto 18 de 612) | no |
 | Maison Maine | por confirmar (¿maisonmayne.co?) | 24/12/2026 | — | no |
 | Lace Made | por confirmar (¿lacemade.com?) | 24/12/2026 | — | no |
 | Camila Rosetti | por confirmar (¿camilarosetti.com?) | 24/12/2026 | — | no |
