@@ -1,4 +1,4 @@
-CÓDIGO COMPLETO DEL CARRITO · INES OLMEDO · 24/12/2026
+CÓDIGO COMPLETO DEL CARRITO · INES OLMEDO · 24/12/2026 (versión anterior al cambio de forma en el móvil; la buena es la del tema)
 
 ÍNDICE
 1. sections/cart-drawer.liquid
