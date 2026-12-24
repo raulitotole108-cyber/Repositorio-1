@@ -17,3 +17,4 @@
 - «Elegido para ti»: productos elegidos a mano en cada pestaña (ajuste `elegidos`).
 - **PUBLICADO el 23/12 (segunda tanda, commit del tema efea5f78).**
 - **PUBLICADO el 23/12 por la noche (commits cdcd9644 y 17c333ca):** reloj en la cesta vacía (`io-cesta-reloj-js`), precios y «Casi agotado» en rojo #b3202a, «Pago 100 % seguro», selector de cantidad visible, etiqueta de descuento y barra fija por debajo del menú del móvil, ofertas en una sola tarjeta (`.io-ofx` en `io-ficha-texto`). La cesta vacía decía «Lo más vendido» pero enseñaba Novedades: ahora dice «Novedades».
+- **Descripciones (24/12):** reescritas y publicadas las 207 más cortas, comprobadas 207/207 en la tienda. Textos y copia de las antiguas en `tienda/descripciones-24-12/` (`nuevas.json`, `copia-antes.json`). Quedan unas 260 de calzado con texto de plantilla. Títulos que no cuadran con la foto: Renata, Romina, Daniela, Elsa, Erika, Estefanía.
