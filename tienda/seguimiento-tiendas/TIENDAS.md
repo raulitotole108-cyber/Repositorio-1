@@ -1,0 +1,16 @@
+# Tiendas que ha pasado el usuario
+
+Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
+
+| Tienda | Web | Primera vez | Qué salió de ella | Seguimiento |
+|---|---|---|---|---|
+| Hosinvest | hosinvest.com | antes del 20/12/2026 | Nieves, Marinera, Mariane y otros | Mac del usuario |
+| Livia Miranda | liviamiranda.es | antes del 20/12/2026 | Idea del regalo en el carrito | no |
+| Modesees | modesees.com | antes del 22/12/2026 | — | Mac del usuario |
+| Mooyius | mooyius.com | antes del 22/12/2026 | — | Mac del usuario |
+| Sowhathow | sowhathow.com | antes del 22/12/2026 | — | Mac del usuario |
+| Aria Belle | ariabellestore.com | antes del 22/12/2026 | Judith | Mac del usuario; Judith también aquí, a diario |
+| Blessede | blessede.com | antes del 22/12/2026 | Samira (leopardo) | Mac del usuario |
+| Nara Elia | naraelia.com | 22/12/2026 | Calzado | no |
+| Boii Life | boiilife.com | 23/12/2026 | Olaia, Zaira y diseño de referencia | aquí, a diario |
+| Violet Wallace | violetwallace.com | 24/12/2026 | Sigrid | no |

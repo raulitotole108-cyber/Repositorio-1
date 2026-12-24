@@ -108,6 +108,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   Los nombres del calzado están en `tienda/calzado/orden_final.json` (tampoco se repiten).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
+- **Tiendas de referencia (regla del usuario, 24/12/2026):** apuntar SIEMPRE en `tienda/seguimiento-tiendas/TIENDAS.md` cada
+  tienda que mencione o de la que pase un enlace o captura, sin que lo pida: nombre, web, fecha y qué salió de ella.
 - **Apps del tema (regla del usuario, 09/12/2026):** nunca desactivar las apps. Al crear, copiar o publicar un tema,
   comprobar antes en `config/settings_data.json` (bloque `current.blocks`) que siguen activas: Klaviyo, AfterSell (UTM y
   Rokt), Parcel Panel, Booster Page Speed y Shopify Inbox. No escribir nunca `config/settings_data.json` desde el
