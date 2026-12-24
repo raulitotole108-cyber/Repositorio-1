@@ -21,4 +21,4 @@ Desde el entorno en la nube la Biblioteca se abre, pero sale siempre vacía (24/
 ## Tiendas que ha pasado el usuario
 - Seguimiento diario en su Mac: hosinvest.com, modesees.com, mooyius.com, blessede.com, sowhathow.com, ariabellestore.com.
 - Seguimiento diario aquí: boiilife.com.
-- Otras: naraelia.com (origen del calzado), liviamiranda.es (idea del regalo en el carrito).
+- Otras: violetwallace.com (origen de Sigrid), naraelia.com (origen del calzado), liviamiranda.es (idea del regalo en el carrito).
