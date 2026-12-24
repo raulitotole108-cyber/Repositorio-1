@@ -1,0 +1,271 @@
+{%- comment -%}
+=====================================================================
+  INES OLMEDO · EMAIL DE CONFIRMACIÓN DE PEDIDO
+  ZONA PARA RELLENAR O CAMBIAR (solo lo que va entre comillas o entre
+  «capture» y «endcapture»). Lo demás, mejor no tocarlo.
+=====================================================================
+{%- endcomment -%}
+{%- assign logo_url = "https://inesolmedo.com/cdn/shop/files/ines-olmedo-logo-cabecera.png?v=1795619142&width=600" -%}
+{%- assign tienda_url = "https://inesolmedo.com" -%}
+{%- assign instagram_url = "https://www.instagram.com/inesolmedoclothes/" -%}
+{%- assign instagram_nombre = "@inesolmedoclothes" -%}
+{%- assign titulo = "Gracias por tu pedido" -%}
+{%- assign frase_1 = "Nos hace mucha ilusión que hayas elegido INES OLMEDO." -%}
+{%- assign frase_2 = "Ya tenemos tu pedido y vamos a prepararlo con todo el cariño." -%}
+{%- assign color_oscuro = "#1C1A17" -%}
+{%- assign color_verde = "#2F6B3A" -%}
+{%- assign color_rojo = "#B3202A" -%}
+
+{%- comment -%}
+  RECOMENDADOS, por orden. Salen los 4 primeros que la clienta no haya comprado.
+  Cada línea: id del producto|nombre|enlace|foto|precio en céntimos|precio de antes en céntimos (0 si no hay)~~
+  OJO: si cambias un precio en la tienda, cámbialo también aquí.
+{%- endcomment -%}
+{%- capture recomendados -%}
+16072287945081|Mireia · Blusa de encaje con escote en V|https://inesolmedo.com/products/mireia|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/spp_shopify20261202141624_ab1034d7931862ce0bc852f3da31015d_ea58b599-c797-49f0-b187-c29ec70242f4_709f1d93-44bc-46a8-99ec-5f6360c913bc_e8dbf09a-2bfd-4ebc-a699-02f1d3ff08b6.jpg?v=1797526561&width=520&height=650&crop=center|3499|5499~~
+16012917473657|Ivana · Vestido largo de pedrería dorado|https://inesolmedo.com/products/ivana|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/ottilie-maxi-dress-gold-dress-babyboo-fashion-1209443852_e8407f05-ea9c-4930-b278-8e665e4a0b50.jpg?v=1795878951&width=520&height=650&crop=center|6299|7999~~
+16012916031865|Macarena · Vestido largo efecto ante marrón|https://inesolmedo.com/products/marceline-vestido-largo-marron-cinturon|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/ace6c3ee-d6bb-4296-94da-a3e391c59835_3ea59a5d-6211-430e-9c83-67134c2afd01.jpg?v=1795878913&width=520&height=650&crop=center|7599|15090~~
+16082601574777|Eider · Mono pijama de peluche con corazones y orejitas de osito|https://inesolmedo.com/products/eider-mono-pijama-de-peluche-con-corazones-y-orejitas-de-osito|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/teddy-heart-pink-plush-onesie-model-7-5-three-quarter-back.jpg?v=1797792225&width=520&height=650&crop=center|4499|7999~~
+16089955369337|Zaira · Jersey de hombros descubiertos con lentejuelas|https://inesolmedo.com/products/zaira|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/zaira-1.jpg?v=1798059161&width=520&height=650&crop=center|4999|7499~~
+16089934496121|Olaia · Jersey suave con escote de encaje|https://inesolmedo.com/products/olaia|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/olaia-1.jpg?v=1798058863&width=520&height=650&crop=center|4999|7999~~
+16092212789625|Judith · Vestido corto con cuerpo de encaje|https://inesolmedo.com/products/judith|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/7E99599A-B75D-4DFA-AF9A-AB319F52639E.jpg?v=1798113198&width=520&height=650&crop=center|4999|0~~
+16088405934457|Samira · Conjunto de leopardo de top y pantalón acampanado|https://inesolmedo.com/products/samira|https://cdn.shopify.com/s/files/1/1055/4943/1161/files/4_a8cf9ea3-62e6-446b-94fe-95cb51deb990.jpg?v=1798029148&width=520&height=650&crop=center|3499|7999~~
+{%- endcapture -%}
+{%- comment -%} ============ FIN DE LA ZONA PARA RELLENAR ============ {%- endcomment -%}
+
+{%- assign nombre = "" -%}
+{%- if customer.first_name.size > 0 -%}{%- assign nombre = customer.first_name -%}{%- endif -%}
+
+{%- assign comprados = "|" -%}
+{%- assign bruto = 0 -%}
+{%- for line in subtotal_line_items -%}
+  {%- capture comprados -%}{{ comprados }}{{ line.product_id }}|{{ line.product.id }}|{{ line.product.title }}|{%- endcapture -%}
+  {%- assign bruto = bruto | plus: line.original_line_price -%}
+{%- endfor -%}
+{%- assign ahorro = bruto | minus: subtotal_price -%}
+
+{%- assign lista = recomendados | split: "~~" -%}
+{%- assign total_rec = 0 -%}
+{%- for fila in lista -%}
+  {%- assign d = fila | strip | split: "|" -%}
+  {%- if d.size > 4 and total_rec < 4 -%}
+    {%- capture c_id -%}|{{ d[0] }}|{%- endcapture -%}
+    {%- capture c_ti -%}|{{ d[1] }}|{%- endcapture -%}
+    {%- unless comprados contains c_id or comprados contains c_ti -%}{%- assign total_rec = total_rec | plus: 1 -%}{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+<!DOCTYPE html>
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>{{ titulo }}</title>
+<!--[if mso]><style>table,td,p,a{font-family:Arial,sans-serif!important}</style><![endif]-->
+<style>
+  body{margin:0;padding:0;width:100%!important;-webkit-text-size-adjust:100%}
+  table{border-collapse:separate;border-spacing:0}
+  img{border:0;display:block;outline:none;text-decoration:none}
+  @media only screen and (max-width:480px){
+    .lado{padding-left:22px!important;padding-right:22px!important}
+    .col{display:block!important;width:100%!important;box-sizing:border-box!important;padding-right:0!important;padding-bottom:22px!important}
+    .titulo{font-size:28px!important;line-height:34px!important}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#F3F1EE;">
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">Hemos recibido tu pedido {{ order_name }}. Aquí tienes todos los detalles.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F3F1EE;">
+<tr><td align="center">
+<!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;background-color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;color:{{ color_oscuro }};text-align:left;">
+
+<!-- 1. Logo -->
+<tr><td class="lado" align="center" style="padding:32px 40px 26px;background-color:#FFFFFF;border-bottom:1px solid #E9E4DD;">
+  <a href="{{ tienda_url }}" style="text-decoration:none;color:{{ color_oscuro }};"><img src="{{ logo_url }}" width="240" alt="INES OLMEDO" style="width:240px;max-width:100%;height:auto;margin:0 auto;font-size:22px;letter-spacing:4px;"></a>
+</td></tr>
+
+<!-- 2 y 3. Título y saludo -->
+<tr><td class="lado" align="left" style="padding:38px 40px 0;">
+  <h1 class="titulo" style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:34px;line-height:40px;">{{ titulo }}</h1>
+  <p style="margin:0 0 10px;font-size:16px;line-height:25px;">{% if nombre.size > 0 %}Hola, {{ nombre | escape }}:{% else %}Hola:{% endif %}</p>
+  <p style="margin:0;font-size:16px;line-height:25px;">{{ frase_1 }} {{ frase_2 }}</p>
+</td></tr>
+
+<!-- 4. Botón -->
+{% if order_status_url.size > 0 %}
+<tr><td class="lado" align="left" style="padding:26px 40px 0;">
+  <!--[if mso]><v:roundrect href="{{ order_status_url }}" style="height:50px;v-text-anchor:middle;width:230px;" arcsize="50%" stroke="f" fillcolor="{{ color_oscuro }}"><w:anchorlock xmlns:w="urn:schemas-microsoft-com:office:word"/><center style="color:#FFFFFF;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;">Ver mi pedido</center></v:roundrect><![endif]-->
+  <!--[if !mso]><!--><a href="{{ order_status_url }}" style="display:inline-block;background-color:{{ color_oscuro }};color:#FFFFFF;font-size:16px;line-height:50px;font-weight:bold;text-decoration:none;padding:0 44px;border-radius:25px;">Ver mi pedido</a><!--<![endif]-->
+</td></tr>
+{% endif %}
+
+<!-- 5. Número y fecha -->
+<tr><td class="lado" align="left" style="padding:32px 40px 0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6F1EA;border-radius:8px;"><tr>
+    <td width="50%" align="left" style="padding:16px 18px;font-size:13px;line-height:20px;color:#6B6258;">Pedido<br><strong style="font-size:16px;color:{{ color_oscuro }};">{{ order_name }}</strong></td>
+    <td width="50%" align="left" style="padding:16px 18px;font-size:13px;line-height:20px;color:#6B6258;">Fecha<br><strong style="font-size:16px;color:{{ color_oscuro }};">{{ created_at | date: "%d/%m/%Y" }}</strong></td>
+  </tr></table>
+</td></tr>
+
+<!-- 6. Productos -->
+<tr><td class="lado" align="left" style="padding:36px 40px 0;">
+  <h2 style="margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:24px;line-height:30px;">Lo que has elegido</h2>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+  {% for line in subtotal_line_items %}
+  <tr>
+    <td width="84" valign="top" style="width:84px;padding:16px 16px 16px 0;border-bottom:1px solid #E9E4DD;">
+      {% if line.image %}<img src="{{ line | img_url: '168x210', crop: 'center' }}" width="84" height="105" alt="{{ line.product.title | default: line.title | escape }}" style="width:84px;height:105px;object-fit:cover;border-radius:6px;background-color:#F6F1EA;">{% endif %}
+    </td>
+    <td align="left" valign="top" style="padding:16px 0;border-bottom:1px solid #E9E4DD;">
+      <p style="margin:0 0 4px;font-size:15px;line-height:21px;font-weight:bold;">{{ line.product.title | default: line.title }}</p>
+      {% if line.variant.title.size > 0 and line.variant.title != "Default Title" %}<p style="margin:0 0 4px;font-size:14px;line-height:20px;color:#6B6258;">{{ line.variant.title }}</p>{% endif %}
+      <p style="margin:0 0 6px;font-size:14px;line-height:20px;color:#6B6258;">Cantidad: {{ line.quantity }}</p>
+      <p style="margin:0;font-size:15px;line-height:21px;">
+        {%- if line.final_line_price == 0 -%}
+          {%- if line.original_line_price > 0 -%}<span style="text-decoration:line-through;color:#6B6258;">{{ line.original_line_price | money }}</span> {% endif -%}
+          <strong style="color:{{ color_verde }};">Gratis</strong>
+        {%- elsif line.original_line_price > line.final_line_price -%}
+          <span style="text-decoration:line-through;color:#6B6258;">{{ line.original_line_price | money }}</span> <strong style="color:{{ color_verde }};">{{ line.final_line_price | money }}</strong>
+        {%- else -%}
+          <strong>{{ line.final_line_price | money }}</strong>
+        {%- endif -%}
+      </p>
+      {% for a in line.discount_allocations %}{% if a.discount_application.target_selection != "all" and a.discount_application.title.size > 0 %}<p style="margin:4px 0 0;font-size:13px;line-height:19px;color:{{ color_verde }};">{{ a.discount_application.title }}</p>{% endif %}{% endfor %}
+    </td>
+  </tr>
+  {% endfor %}
+  </table>
+</td></tr>
+
+<!-- 7. Totales -->
+<tr><td class="lado" align="left" style="padding:20px 40px 0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:22px;">
+    <tr><td align="left" style="padding:5px 0;">Subtotal</td><td align="right" style="padding:5px 0;white-space:nowrap;">{{ bruto | money }}</td></tr>
+    {% if ahorro > 0 %}
+    <tr><td align="left" style="padding:5px 12px 5px 0;color:{{ color_verde }};">Descuento
+      {%- for a in discount_applications -%}{%- if a.title.size > 0 -%}<br><span style="font-size:13px;">{{ a.title }}</span>{%- endif -%}{%- endfor -%}
+    </td><td align="right" valign="top" style="padding:5px 0;white-space:nowrap;color:{{ color_verde }};">−{{ ahorro | money }}</td></tr>
+    {% endif %}
+    {% if requires_shipping %}
+    <tr><td align="left" style="padding:5px 0 14px;">Envío</td><td align="right" style="padding:5px 0 14px;white-space:nowrap;">{% if shipping_price == 0 %}<span style="color:{{ color_verde }};">Gratis</span>{% else %}{{ shipping_price | money }}{% endif %}</td></tr>
+    {% endif %}
+    {%- assign sin_impuestos = subtotal_price | plus: shipping_price -%}
+    {% if tax_price > 0 and total_price > sin_impuestos %}
+    <tr><td align="left" style="padding:5px 0;">Impuestos</td><td align="right" style="padding:5px 0;white-space:nowrap;">{{ tax_price | money }}</td></tr>
+    {% endif %}
+    <tr><td align="left" style="padding:14px 0 0;border-top:1px solid {{ color_oscuro }};font-size:19px;line-height:26px;"><strong>Total</strong></td><td align="right" style="padding:14px 0 0;border-top:1px solid {{ color_oscuro }};font-size:19px;line-height:26px;white-space:nowrap;"><strong>{{ total_price | money }}</strong></td></tr>
+    {% if tax_price > 0 and total_price <= sin_impuestos %}
+    <tr><td colspan="2" align="left" style="padding:2px 0 0;font-size:13px;line-height:19px;color:#6B6258;">Impuestos incluidos: {{ tax_price | money }}</td></tr>
+    {% endif %}
+    {% if ahorro > 0 %}
+    <tr><td colspan="2" align="left" style="padding:10px 0 0;font-size:15px;line-height:22px;color:{{ color_verde }};"><strong>Has ahorrado {{ ahorro | money }}</strong></td></tr>
+    {% endif %}
+  </table>
+</td></tr>
+
+<!-- 8. Pago -->
+{%- capture pagos -%}
+{%- for t in transactions -%}
+  {%- if t.kind == "sale" or t.kind == "authorization" or t.kind == "capture" -%}
+  {%- if t.status == "success" or t.status == "pending" -%}
+    {%- if t.payment_details.credit_card_last_four_digits.size > 0 -%}
+      {{ t.payment_details.credit_card_company | default: "Tarjeta" }} terminada en {{ t.payment_details.credit_card_last_four_digits }}<br>
+    {%- elsif t.gateway_display_name.size > 0 -%}
+      {% if t.gateway == "cash" %}Efectivo{% else %}{{ t.gateway_display_name }}{% endif %}<br>
+    {%- elsif t.gateway.size > 0 -%}
+      {% if t.gateway == "cash" %}Efectivo{% else %}{{ t.gateway | replace: "_", " " | capitalize }}{% endif %}<br>
+    {%- endif -%}
+  {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{% if pagos.size > 0 %}
+<tr><td class="lado" align="left" style="padding:32px 40px 0;">
+  <h3 style="margin:0 0 6px;font-size:15px;line-height:22px;">Método de pago</h3>
+  <p style="margin:0;font-size:15px;line-height:23px;color:#4A443C;">{{ pagos }}</p>
+</td></tr>
+{% endif %}
+
+<!-- 9. Direcciones -->
+{% if shipping_address or billing_address or pickup_in_store? %}
+<tr><td class="lado" align="left" style="padding:28px 40px 0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+    {% if pickup_in_store? %}
+    <td class="col" width="50%" align="left" valign="top" style="padding:0 16px 0 0;font-size:15px;line-height:23px;color:#4A443C;"><strong style="color:{{ color_oscuro }};">Recogida</strong><br>Este pedido es para recoger, no se envía a domicilio.</td>
+    {% elsif shipping_address and requires_shipping %}
+    <td class="col" width="50%" align="left" valign="top" style="padding:0 16px 0 0;font-size:15px;line-height:23px;color:#4A443C;"><strong style="color:{{ color_oscuro }};">Dirección de envío</strong><br>{{ shipping_address.name }}<br>{{ shipping_address.address1 }}{% if shipping_address.address2.size > 0 %}<br>{{ shipping_address.address2 }}{% endif %}<br>{{ shipping_address.zip }} {{ shipping_address.city }}{% if shipping_address.province.size > 0 %}<br>{{ shipping_address.province }}{% endif %}<br>{{ shipping_address.country }}</td>
+    {% endif %}
+    {% if billing_address %}
+    <td class="col" width="50%" align="left" valign="top" style="padding:0;font-size:15px;line-height:23px;color:#4A443C;"><strong style="color:{{ color_oscuro }};">Dirección de facturación</strong><br>{{ billing_address.name }}<br>{{ billing_address.address1 }}{% if billing_address.address2.size > 0 %}<br>{{ billing_address.address2 }}{% endif %}<br>{{ billing_address.zip }} {{ billing_address.city }}{% if billing_address.province.size > 0 %}<br>{{ billing_address.province }}{% endif %}<br>{{ billing_address.country }}</td>
+    {% endif %}
+  </tr></table>
+</td></tr>
+{% endif %}
+
+<!-- 10. Instagram -->
+{% if instagram_url.size > 0 %}
+<tr><td class="lado" align="left" style="padding:36px 40px 0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6F1EA;border-radius:8px;"><tr><td align="left" style="padding:26px 24px;">
+    <h2 style="margin:0 0 8px;font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:24px;line-height:30px;">Nos vemos en Instagram</h2>
+    <p style="margin:0 0 18px;font-size:15px;line-height:23px;color:#4A443C;">Novedades e ideas para combinar tus prendas, en {{ instagram_nombre }}.</p>
+    <!--[if mso]><v:roundrect href="{{ instagram_url }}" style="height:44px;v-text-anchor:middle;width:200px;" arcsize="50%" strokecolor="{{ color_oscuro }}" fillcolor="#F6F1EA"><center style="color:{{ color_oscuro }};font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">Ver Instagram</center></v:roundrect><![endif]-->
+    <!--[if !mso]><!--><a href="{{ instagram_url }}" style="display:inline-block;border:1px solid {{ color_oscuro }};color:{{ color_oscuro }};font-size:15px;line-height:42px;font-weight:bold;text-decoration:none;padding:0 32px;border-radius:22px;">Ver Instagram</a><!--<![endif]-->
+  </td></tr></table>
+</td></tr>
+{% endif %}
+
+<!-- 11. Recomendados -->
+{% if total_rec > 0 %}
+<tr><td class="lado" align="left" style="padding:42px 40px 0;">
+  <h2 style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:24px;line-height:30px;">{% if nombre.size > 0 %}{{ nombre | escape }}, puede que también te guste{% else %}Puede que también te guste{% endif %}</h2>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
+  {%- assign n = 0 -%}
+  {%- for fila in lista -%}
+    {%- assign d = fila | strip | split: "|" -%}
+    {%- if d.size > 4 and n < 4 -%}
+      {%- capture c_id -%}|{{ d[0] }}|{%- endcapture -%}
+      {%- capture c_ti -%}|{{ d[1] }}|{%- endcapture -%}
+      {%- unless comprados contains c_id or comprados contains c_ti -%}
+        {%- assign n = n | plus: 1 -%}
+        {%- assign par = n | modulo: 2 -%}
+        {%- assign precio = d[4] | plus: 0 -%}
+        {%- assign antes = d[5] | plus: 0 -%}
+        {% if par == 1 %}<tr>{% endif %}
+        <td width="50%" align="left" valign="top" style="width:50%;padding:0 {% if par == 1 %}8px 26px 0{% else %}0 26px 8px{% endif %};">
+          <a href="{{ d[2] }}" style="text-decoration:none;color:{{ color_oscuro }};"><img src="{{ d[3] }}" width="252" alt="{{ d[1] | escape }}" style="width:100%;max-width:252px;height:auto;border-radius:6px;background-color:#F6F1EA;">
+          <span style="display:block;padding-top:10px;font-size:14px;line-height:20px;">{{ d[1] }}</span></a>
+          <span style="display:block;padding-top:4px;font-size:14px;line-height:20px;">{% if antes > precio %}<strong style="color:{{ color_rojo }};">{{ precio | money }}</strong> <span style="text-decoration:line-through;color:#6B6258;">{{ antes | money }}</span>{% else %}<strong>{{ precio | money }}</strong>{% endif %}</span>
+        </td>
+        {% if n == total_rec and par == 1 %}<td width="50%" style="width:50%;">&nbsp;</td>{% endif %}
+        {% if par == 0 or n == total_rec %}</tr>{% endif %}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+  </table>
+</td></tr>
+{% endif %}
+
+<!-- 12. Dudas -->
+<tr><td class="lado" align="left" style="padding:14px 40px 38px;">
+  <p style="margin:0;padding-top:22px;border-top:1px solid #E9E4DD;font-size:15px;line-height:23px;">¿Tienes alguna duda? Responde a este email y te ayudamos.</p>
+</td></tr>
+
+<!-- 13. Pie -->
+<tr><td class="lado" align="left" style="padding:30px 40px 34px;background-color:{{ color_oscuro }};color:#FFFFFF;">
+  <p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:24px;letter-spacing:3px;">INES OLMEDO</p>
+  <p style="margin:0;font-size:14px;line-height:30px;">
+    <a href="{{ tienda_url }}" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Tienda</a>
+    <a href="{{ tienda_url }}/pages/seguimiento-del-pedido" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Seguir&nbsp;mi&nbsp;pedido</a>
+    <a href="{{ tienda_url }}/policies/shipping-policy" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Envíos</a>
+    <a href="{{ tienda_url }}/policies/refund-policy" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Devoluciones</a>
+    <a href="{{ tienda_url }}/policies/privacy-policy" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Privacidad</a>
+    <a href="{{ tienda_url }}/pages/contact" style="color:#FFFFFF;text-decoration:underline;margin-right:16px;">Contacto</a>
+  </p>
+</td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+</body>
+</html>
