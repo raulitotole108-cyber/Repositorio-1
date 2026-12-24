@@ -16,3 +16,4 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Violet Wallace | violetwallace.com | 24/12/2026 | Sigrid | no |
 | Ami & Emily | por confirmar (¿amy-emily.com?) | 24/12/2026 | — | no |
 | Maison Maine | por confirmar (¿maisonmayne.co?) | 24/12/2026 | — | no |
+| Lace Made | por confirmar (¿lacemade.com?) | 24/12/2026 | — | no |
