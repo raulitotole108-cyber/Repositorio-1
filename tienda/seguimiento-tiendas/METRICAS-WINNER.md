@@ -3,7 +3,7 @@
 Se miran en la Biblioteca de Anuncios de Meta. El alcance solo aparece en anuncios mostrados en la Unión Europea.
 
 ## Validación (búsqueda estándar, en países de la misma temporada)
-- 25 anuncios activos (el PDF no aclara si son de la tienda o del producto).
+- La TIENDA tiene que tener 25 anuncios activos como mínimo en total (no por producto), y mejor si son algunos más (aclarado por el usuario el 24/12).
 - Alcance según los días que lleva activo: 7 días, 50.000 o más · 14 días o más, 100.000 o más · 21 días o más, 200.000 o más.
 - Máximo 30 días activo.
 
