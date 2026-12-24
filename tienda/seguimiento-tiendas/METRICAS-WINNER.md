@@ -1,0 +1,19 @@
+# Métricas para encontrar un winner (PDF que pasó el usuario el 24/12/2026)
+
+Se miran en la Biblioteca de Anuncios de Meta. El alcance solo aparece en anuncios mostrados en la Unión Europea.
+
+## Validación (búsqueda estándar, en países de la misma temporada)
+- 25 anuncios activos (el PDF no aclara si son de la tienda o del producto).
+- Alcance según los días que lleva activo: 7 días, 50.000 o más · 14 días o más, 100.000 o más · 21 días o más, 200.000 o más.
+- Máximo 30 días activo.
+
+## Países
+Países Bajos, Italia, Suecia, Finlandia, Alemania, Austria, España, Francia (y los «Big Five»).
+
+## Palabras clave (en el idioma de cada país)
+- Dominios: `it/products/`, `it/collections/` (cambiar «it» por fr, de, nl…); ciudades: `amsterdam.nl`, `stockholm.se`, `milano.it`, también con `/products/`.
+- Oferta: liquidación, cierre, envío gratis, gratis, oferta, 50 %, «las rebajas terminan pronto», rebajas por tiempo limitado, más vendido, «vestido 50 %».
+- Fijarse en las palabras que repiten los anuncios de la competencia y probarlas.
+
+## Ojo
+Desde el entorno en la nube la Biblioteca se abre, pero sale siempre vacía (24/12: cero resultados en 6 países, incluido «vestido envío gratis» en España). Un cero ahí NO significa que no haya anuncios. Hay que mirarlo desde el navegador del usuario.
