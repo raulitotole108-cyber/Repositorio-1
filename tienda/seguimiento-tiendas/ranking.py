@@ -26,6 +26,12 @@ ult = max([int(x) for x in re.findall(r'[?&;]page=(\d+)', h)] or [1])
 orden = {1: uno}
 with ThreadPoolExecutor(3) as ex:
     for n, l in zip(range(2, ult + 1), ex.map(lambda n: pagina(n)[1], range(2, ult + 1))): orden[n] = l
+# hay tiendas que no enseñan el número de páginas: se sigue leyendo mientras salgan productos nuevos
+vistos = {x for l in orden.values() for x in l}
+while ult < 300:
+    l = pagina(ult + 1)[1]
+    if not set(l) - vistos: break
+    ult += 1; orden[ult] = l; vistos |= set(l)
 rank = list(dict.fromkeys(x for n in sorted(orden) for x in orden[n]))
 info, n = {}, 1
 while True:
