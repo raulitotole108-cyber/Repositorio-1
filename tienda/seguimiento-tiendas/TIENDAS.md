@@ -24,3 +24,4 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Halston & Grey | halston-grey.com | 25/12/2026 | Vestido de punto Amber, 4 colores (74,95 $), añadido el 25/12 como Ondina. PPSpy: Uppsala (Suecia), 2.953 productos y 652 anuncios en total | no |
 | Popilush | popilush.com | 25/12/2026 | Mono moldeador con cremallera y bolsillos (56,95 €; negro, rojo, marrón y leopardo negro; XS a 3XL). SIN añadir: la web bloquea la lectura automática, faltan fotos. PPSpy: Williamsburg (EE. UU.), 374 productos y 74.665 anuncios en total | no |
 | Commense | thecommense.com | 25/12/2026 | El usuario pide seguimiento a fondo. La web bloquea la lectura automática: hacerlo desde el navegador del usuario. PPSpy: Hong Kong, 10.772 productos y 70.177 anuncios en total | desde su Mac |
+| Dolores Navarro | por confirmar | 25/12/2026 | Anuncio en vídeo de 11 s: entrevista en la calle, «¿de dónde es ese abrigo?», abrigo marrón de pelo con capucha | no |
