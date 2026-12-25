@@ -8,7 +8,7 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Livia Miranda | liviamiranda.es | antes del 20/12/2026 | Idea del regalo en el carrito | no |
 | Modesees | modesees.com | antes del 22/12/2026 | — | Mac del usuario |
 | Mooyius | mooyius.com | antes del 22/12/2026 | — | Mac del usuario |
-| Sowhathow | sowhathow.com | antes del 22/12/2026 | — | Mac del usuario |
+| Sowhathow | sowhathow.com | antes del 22/12/2026 | 25/12: pide añadir women-s-layered-color-block-long-sleeve-top-1 (nombre reservado: Eloína). SIN añadir: la web bloquea la lectura automática, faltan los datos | Mac del usuario |
 | Aria Belle | ariabellestore.com | antes del 22/12/2026 | Judith | Mac del usuario; Judith también aquí, a diario |
 | Blessede | blessede.com | antes del 22/12/2026 | Samira (leopardo) | Mac del usuario |
 | Nara Elia | naraelia.com | 22/12/2026 | Calzado | no |
