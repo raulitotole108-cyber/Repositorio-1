@@ -18,3 +18,4 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Maison Maine | por confirmar (¿maisonmayne.co?) | 24/12/2026 | — | no |
 | Lace Made | por confirmar (¿lacemade.com?) | 24/12/2026 | — | no |
 | Camila Rosetti | por confirmar (¿camilarosetti.com?) | 24/12/2026 | — | no |
+| Renley New York | renleyco.com | 25/12/2026 | Añadidos a la tienda el 25/12: Elisenda (jersey Ailanny), Selena (conjunto Emelia, emelia2), Alaina en 6 colores (vestidos Alaina, Audrey, Phoebe, Zoe, Giselle y Vanessa) y Analía (camisero y vaquero Analie). Sin añadir: el mismo vestido en verde azulado (Cora), gris azulado (Rosalie) y rosa (Serena). PPSpy: 3.820 productos y 3.619 anuncios en total (no dice cuántos están activos) | no |
