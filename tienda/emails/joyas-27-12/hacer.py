@@ -1,0 +1,19 @@
+U="?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=joyas"
+C="https://cdn.shopify.com/s/files/1/1055/4943/1161/files/"
+S="https://inesolmedo.com/collections/"
+T=[("pendientes","Pendientes","6bbfc1aef26170e302ad3dec080663f0.jpg"),("collares","Collares","78c7cf2b33cba78cebc000bd9cf77d9d.jpg"),("anillos","Anillos","7a_5f1eb616-70c6-4768-b3f4-cf1acde57c1a.jpg"),("pulseras","Pulseras","retro-metal-petal-bracelet-sa00605292839-gold-sunfere-990515.jpg"),("bolsos","Bolsos","O1CN01uIEycm1byceMPrRS6-_4179703534-0-cib.webp"),("cinturones","Cinturones","1e08c34e12fb30fd0702d1577f4c6e8c.jpg"),("tobilleras","Tobilleras","product-image-1404200358.jpg"),("bolsos","Bolsos de fiesta","O1CN01QjGLZ01yvAred06bi__2273776640-0-cib.jpg")]
+def t(h,n,i):return f'<td style="padding:8px" valign="top" width="50%" align="center"><a href="{S}{h}{U}" style="text-decoration:none;color:#141210"><img alt="{n}" src="{C}{i}?width=528&amp;height=660&amp;crop=center" style="display:block;width:100%;height:auto;border:0;border-radius:6px" width="264"/><p style="margin:10px 0 6px;font-size:17px;font-weight:bold">{n} →</p></a></td>'
+g="\n".join("<tr>"+t(*T[k])+t(*T[k+1])+"</tr>" for k in range(0,8,2))
+def b(h,x,bg,c):return f'<a href="{S}{h}{U}" style="display:inline-block;background:{bg};color:{c};text-decoration:none;padding:16px 34px;font-size:16px;border-radius:4px;font-weight:bold">{x}</a>'
+open('correo.html','w').write(f'''<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body style="margin:0;padding:0;background:#f7f3ee;font-family:Helvetica,Arial,sans-serif;color:#141210">
+<table cellpadding="0" cellspacing="0" style="background:#f7f3ee" width="100%"><tr><td align="center" style="padding:20px 10px"><table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff" width="600">
+<tr><td align="center" style="padding:26px 20px 20px;font-size:22px;letter-spacing:6px">INES OLMEDO</td></tr>
+<tr><td align="center" style="padding:34px 26px;background:#141210;color:#ffffff"><p style="margin:0;font-size:13px;letter-spacing:3px;color:#E2C48E;text-transform:uppercase">Nueva colección</p><h1 style="margin:12px 0 10px;font-size:34px;line-height:1.2;font-weight:normal">¡Ya están aquí! ✨</h1><p style="margin:0 0 22px;font-size:18px;line-height:1.5">Joyas, bolsos y cinturones<br/>para rematar todos tus looks</p>{b("joyas","Ver las joyas","#ffffff","#141210")}</td></tr>
+<tr><td style="padding:28px 30px 10px;font-size:17px;line-height:1.6;color:#333">{{% if first_name %}}Hola, {{{{ first_name|title }}}}:{{% else %}}Hola:{{% endif %}}<br/><br/>¿El vestido lo tienes, pero le falta algo? Era esto.<br/><br/>Acaba de llegar a la tienda una gran colección de <b>pendientes, collares, anillos, pulseras y tobilleras</b>. Y también <b>bolsos y cinturones</b>, para que salgas de casa con el look completo.</td></tr>
+<tr><td style="padding:10px 12px 0"><table cellpadding="0" cellspacing="0" width="100%">
+{g}
+</table></td></tr>
+<tr><td align="center" style="padding:20px 20px 10px">{b("joyas","Ver todas las joyas","#141210","#ffffff")}<p style="margin:16px 0 0;font-size:16px"><a href="{S}bolsos{U}" style="color:#141210">Ver los bolsos</a> &nbsp;·&nbsp; <a href="{S}cinturones{U}" style="color:#141210">Ver los cinturones</a></p></td></tr>
+<tr><td align="center" style="padding:10px 30px 26px;font-size:15px;color:#555;line-height:1.7">✔ Envío gratis a toda España</td></tr>
+<tr><td align="center" style="padding:18px 30px 26px;border-top:1px solid #eee;font-size:12px;color:#777;line-height:1.6">Recibes este correo porque te suscribiste a las novedades de Ines Olmedo.<br/>¿Dudas? Escríbenos a atencionalcliente@inesolmedo.com<br/>{{% unsubscribe 'Darme de baja' %}}</td></tr>
+</table></td></tr></table></body></html>''')

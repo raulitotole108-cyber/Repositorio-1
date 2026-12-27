@@ -31,4 +31,6 @@ Al subir: No listado primero, portada del último fotograma, vídeo relacionado 
 - Pedirle al proveedor que enlace «Regalo · Pendientes esfera plateada» con los pendientes esfera plateada (Itziar) en su ERP.
 - El descuento BXGY «Regalo: pendientes gratis» está DESACTIVADO (quitaba el -15 % a una prenda); no reactivarlo.
 
-- [ ] **Tienda: sección de bolsos y joyas** (pedido el 27/12: recordárselo después de comer). Falta que pase los productos. En el menú ya hay un apartado «Accesorios».
+- [x] **Tienda: sección de bolsos y joyas** hecha el 27/12 (orden elegido en `tienda/joyas/orden-colecciones-27-12.json`; correo en `tienda/emails/joyas-27-12/`).
+- [ ] Preguntar al proveedor: milímetros reales y tipo de piedra de las 23 joyas con tamaño de piedra (los mm puestos son equivalencias aproximadas).
+- [ ] Correo de Año Nuevo del 28/12 a las 11:00: Klaviyo puede saltarse a quien recibió el de joyas la noche del 27; decidir si se pasa a la tarde.
