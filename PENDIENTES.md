@@ -29,3 +29,5 @@ Al subir: No listado primero, portada del último fotograma, vídeo relacionado 
   dos snippets y el producto estela a borrador.
 - Pedirle al proveedor que enlace «Regalo · Pendientes esfera plateada» con los pendientes esfera plateada (Itziar) en su ERP.
 - El descuento BXGY «Regalo: pendientes gratis» está DESACTIVADO (quitaba el -15 % a una prenda); no reactivarlo.
+
+- [ ] **Tienda: sección de bolsos y joyas** (pedido el 27/12: recordárselo después de comer). Falta que pase los productos. En el menú ya hay un apartado «Accesorios».
