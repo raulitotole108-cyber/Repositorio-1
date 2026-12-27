@@ -1,6 +1,7 @@
 # Pendientes del usuario (recordárselos en cuanto vuelva a escribir)
 
 ## Tienda Ines Olmedo
+- [ ] 💍👜 **Joyas, bolsos y cinturones (27/12): 547 productos subidos y publicados** (337 joyas de Boii Life; 210 de Renley, Armiea y Roschic). Secciones nuevas: Pendientes, Collares, Anillos, Pulseras, Tobilleras, Bolsos y Cinturones. **Falta que el proveedor confirme que los sirve y a qué coste.** Fuera por parecer copia de marca de lujo: varios bolsos, Leya y Thalia.
 - [ ] 🧶 **Olaia y Zaira (23/12):** jerséis de Boii Life subidos y activos a 49,99 €. Zaira no tiene medidas (la tienda de origen no las da). Falta que el proveedor confirme si los sirve, coste y tallas, y que el usuario confirme el precio.
 - [ ] 🎄 **1 de enero:** cambiar los textos de Navidad y Nochevieja (hay aviso programado).
 - [ ] 📈 **Boii Life:** ranking diario a las 11:34 (`tienda/seguimiento-tiendas/ranking.py`). El seguimiento de hosinvest y otras tiendas está en el Mac del usuario, no aquí.
