@@ -19,3 +19,9 @@
 - **Lo más deseado:** Mariane, Tatiana, Samira, Linda, Sila, Elise, Alejandra, Triana (no estaban Covadonga, Mireia, Aspen, Nai, Marinera, Perla ni Judith).
 - **Vestidos:** Ondina, Rosaura, Alaina, Macarena, Ivana, Candela, Rozalia, Judith, Mariane, Erea, Sara, Ani.
 - **Ropa:** Ondina, Covadonga, Rosaura, Carmina, Alaina, Elisenda, Selena, Analía, Aspen, Sigrid, Judith, Mariane, Nieves, Perla, Mireia, Ivana, Macarena.
+
+## Ficha de producto en móvil (27/12/2026, pedido del usuario)
+- Foto cuadrada (1:1) y menos huecos arriba, para que el precio se vea nada más entrar desde el anuncio.
+- Antes la foto era 4:5 y el precio empezaba por debajo de lo visible. Está al final de `assets/io-2027.css` del tema publicado.
+- Probado 5:4: se ve más texto, pero los vestidos largos quedan a media falda.
+- Correo «Año nuevo, armario nuevo» programado para el 28/12 a las 11:00; el del pijama de ese día, anulado.
