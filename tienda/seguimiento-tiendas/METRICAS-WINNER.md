@@ -19,3 +19,7 @@ Países Bajos, Italia, Suecia, Finlandia, Alemania, Austria, España, Francia (y
 Desde el entorno en la nube la Biblioteca se abre, pero sale siempre vacía (24/12: cero resultados en 6 países, incluido «vestido envío gratis» en España). Un cero ahí NO significa que no haya anuncios. Hay que mirarlo desde el navegador del usuario.
 
 La lista de tiendas está en `TIENDAS.md`.
+
+## Edad de las compradoras de Ines Olmedo (dato del usuario, visto en Meta, 27/12/2026)
+- Suelen comprar de **35 a 65+ años**. Falta el detalle por tramo (compras, carritos y coste por compra). Con pocos pedidos, es una pista, no una conclusión.
+- Tenerlo en cuenta en creativos: modelos de esa edad, letra grande, tallas, comodidad y devolución fácil.
