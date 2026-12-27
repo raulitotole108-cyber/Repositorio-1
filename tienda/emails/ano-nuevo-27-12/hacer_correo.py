@@ -1,0 +1,25 @@
+U='?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=anonuevo'
+B='https://inesolmedo.com/';F='https://cdn.shopify.com/s/files/1/1055/4943/1161/files/'
+P=[('Sara','Vestido de terciopelo con encaje brillante','sara','sara-marron.jpg?v=1797037564','49,99','69,99'),
+('Selena','Conjunto de jersey y pantalón ancho','selena','76BD53E8-067A-41A0-9D0D-B8F2C944F64F.webp?v=1798204390','54,99','94,99'),
+('Alaina','Vestido midi con cuerpo de encaje','alaina','4_8d4559b2-731f-4946-bfa6-7e14265630d9.jpg?v=1798204457','59,99','99,99'),
+('Elisenda','Jersey de punto con encaje floral','elisenda','original_366a65d7-504a-41aa-888d-102133cb18a3.jpg?v=1798204373','49,99','89,99'),
+('Covadonga','Blusa efecto dos prendas','covadonga','spp_shopify20261222152445_91eda689a1c12fd64ea25267cd2ca94a_86daf4c6-1636-4f3d-a03e-0f8cc309a1eb_c03ffa3f-094b-45ac-86fd-e8f150618956.jpg?v=1798210113','39,99','74,99'),
+('Mireia','Blusa de encaje con escote en V','mireia','spp_shopify20261202141624_ab1034d7931862ce0bc852f3da31015d_ea58b599-c797-49f0-b187-c29ec70242f4_709f1d93-44bc-46a8-99ec-5f6360c913bc_e8dbf09a-2bfd-4ebc-a699-02f1d3ff08b6.jpg?v=1797526561','34,99','54,99')]
+def c(n,t,h,i,p,o):return f'<td style="padding:8px" valign="top" width="50%"><a href="{B}products/{h}{U}" style="text-decoration:none;color:#141210"><img alt="{n}" src="{F}{i}&amp;width=560&amp;height=700&amp;crop=top" style="display:block;width:100%;height:auto;border:0;border-radius:6px" width="264"/><p style="margin:10px 0 2px;font-size:17px;font-weight:bold">{n}</p><p style="margin:0;font-size:14px;line-height:1.4;color:#555">{t}</p><p style="margin:4px 0 0;font-size:17px;color:#B3202A;font-weight:bold">{p} € <span style="color:#777;font-size:14px;font-weight:normal;text-decoration:line-through">{o} €</span></p></a></td>'
+rows=''.join('<tr>'+c(*P[k])+c(*P[k+1])+'</tr>' for k in (0,2,4))
+def b(t,bg,fg):return f'<a href="{B}collections/lo-mas-deseado{U}" style="display:inline-block;background:{bg};color:{fg};text-decoration:none;padding:16px 34px;font-size:16px;border-radius:4px;font-weight:bold">{t}</a>'
+H=f'''<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body style="margin:0;padding:0;background:#f7f3ee;font-family:Helvetica,Arial,sans-serif;color:#141210">
+<table cellpadding="0" cellspacing="0" style="background:#f7f3ee" width="100%"><tr><td align="center" style="padding:20px 10px"><table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff" width="600">
+<tr><td align="center" style="padding:26px 20px 20px;font-size:22px;letter-spacing:6px">INES OLMEDO</td></tr>
+<tr><td align="center" style="padding:34px 26px;background:#141210;color:#ffffff"><p style="margin:0;font-size:13px;letter-spacing:3px;color:#E2C48E;text-transform:uppercase">Ofertas de Año Nuevo</p><h1 style="margin:12px 0 10px;font-size:32px;line-height:1.2;font-weight:normal">Año nuevo,<br/>armario nuevo ✨</h1><p style="margin:0 0 22px;font-size:18px;line-height:1.5">Rebajas de hasta el <b>50 %</b><br/>y un <b>30 % más</b> si te llevas 4 prendas</p>{b('Ver las ofertas','#ffffff','#141210')}<p style="margin:16px 0 0;font-size:14px;color:#E2C48E">El descuento por llevarte varias termina el 31 de diciembre</p></td></tr>
+<tr><td style="padding:28px 30px 10px;font-size:17px;line-height:1.6;color:#333">{{% if first_name %}}Hola, {{{{ first_name|title }}}}:{{% else %}}Hola:{{% endif %}}<br/><br/>¿Tienes algo visto y no te decides? Este es el momento: te quedan pocos días para llevártelo con el descuento de Año Nuevo.<br/><br/>Estas son nuestras elegidas para empezar 2027:</td></tr>
+<tr><td style="padding:10px 12px 0"><table cellpadding="0" cellspacing="0" width="100%">{rows}</table></td></tr>
+<tr><td style="padding:24px 30px 6px"><table cellpadding="0" cellspacing="0" style="background:#f7f3ee;border-radius:6px" width="100%"><tr><td style="padding:18px 20px;font-size:16px;line-height:1.7"><b>Cuantas más prendas, menos pagas</b><br/>2 prendas: <b>−15 %</b><br/>3 prendas: <b>−20 %</b><br/>4 prendas o más: <b>−30 %</b><br/>Se descuenta solo en el carrito.<br/><br/>¿Solo quieres una? Usa el código <b>NUEVOAÑO10</b> y llévatela con un 10 % menos.</td></tr></table></td></tr>
+<tr><td align="center" style="padding:22px 20px 10px">{b('Elegir las mías','#141210','#ffffff')}</td></tr>
+<tr><td align="center" style="padding:6px 30px 26px;font-size:15px;color:#555;line-height:1.7">✔ Envío gratis a toda España (5–8 días laborables)<br/>✔ 30 días para cambios y devoluciones</td></tr>
+<tr><td align="center" style="padding:18px 30px 26px;border-top:1px solid #eee;font-size:12px;color:#777;line-height:1.6">Recibes este correo porque te suscribiste a las novedades de Ines Olmedo.<br/>¿Dudas? Escríbenos a atencionalcliente@inesolmedo.com<br/>{{% unsubscribe 'Darme de baja' %}}</td></tr>
+</table></td></tr></table></body></html>'''
+open('m.html','w').write(H)
+import re
+v=re.sub(r"\{% if.*?else %\}(.*?)\{% endif %\}",r"\1",H);v=re.sub(r"\{% unsub.*?%\}","<u>Darme de baja</u>",v);open('v.html','w').write(v)
