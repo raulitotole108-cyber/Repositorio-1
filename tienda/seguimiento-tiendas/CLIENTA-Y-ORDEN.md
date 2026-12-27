@@ -12,7 +12,7 @@
 - **Fuera de las primeras:** Noa (chándal negro), Azucena (corsé) y Beatriz. Siguen en la tienda.
 
 ## Orden puesto el 27/12 (tercer cambio)
-- **«Lo más deseado» y «Ropa»:** las 25 en ese orden. En la portada se ven las 12 primeras. Después, con el sí del usuario, Tatiana (la del vídeo) pasó al puesto 10 y Nieves al 13.
+- **«Lo más deseado» y «Ropa»:** las 25 en ese orden. En la portada se ven las 12 primeras. Después, con el sí del usuario, Tatiana (la del vídeo) pasó al puesto 10 y Nieves al 13. Último cambio: Sara la primera y Aspen fuera de la portada (puesto 13).
 - **Vestidos:** Alaina, Ondina, Rosaura, Berta, Nai, Beatrice, Sara, Ivana, Macarena, Bibiana.
 
 ## Orden de antes (por si hay que volver)
