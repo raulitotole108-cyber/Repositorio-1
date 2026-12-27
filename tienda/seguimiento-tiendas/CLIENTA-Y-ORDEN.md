@@ -21,7 +21,7 @@
 - **Ropa:** Ondina, Covadonga, Rosaura, Carmina, Alaina, Elisenda, Selena, Analía, Aspen, Sigrid, Judith, Mariane, Nieves, Perla, Mireia, Ivana, Macarena.
 
 ## Ficha de producto en móvil (27/12/2026, pedido del usuario)
-- Foto cuadrada (1:1) y menos huecos arriba, para que el precio se vea nada más entrar desde el anuncio.
+- **Regla del usuario: el producto se tiene que ver ENTERO.** Foto sin recortar, 34rem de alto (cada una con su ancho) y menos huecos arriba, para que el precio se vea nada más entrar desde el anuncio.
 - Antes la foto era 4:5 y el precio empezaba por debajo de lo visible. Está al final de `assets/io-2027.css` del tema publicado.
-- Probado 5:4: se ve más texto, pero los vestidos largos quedan a media falda.
+- Descartados 1:1 y 5:4 recortados: cortan los vestidos.
 - Correo «Año nuevo, armario nuevo» programado para el 28/12 a las 11:00; el del pijama de ese día, anulado.
