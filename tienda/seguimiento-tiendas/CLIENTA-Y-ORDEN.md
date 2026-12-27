@@ -7,11 +7,13 @@
 
 - **Estilo de la clienta (captura del usuario, 27/12):** Alaina, Elisenda, Selena y Analía. Prendas que cubren, con caída, encaje, conjuntos y color. Buscar productos nuevos en esa línea.
 
-## Orden puesto el 27/12 (segundo cambio)
-- **Lo más deseado (portada, ahora salen 12 en vez de 8):** Selena, Alaina, Elisenda, Analía, Covadonga, Ondina, Mireia, Rosaura, Aspen, Mariane, Tatiana, Samira (después Perla, Jimena, Judith).
-- **Vestidos:** Alaina, Ondina, Rosaura, Mariane, Tatiana, Judith.
-- **Ropa:** las mismas 12 que la portada.
-- Añadidas a «Lo más deseado»: Covadonga, Mireia, Aspen, Nai, Marinera, Perla, Judith, Selena, Ondina, Elisenda, Jimena, Alaina, Analía y Rosaura. No se quitó ninguna.
+## Elegidas una a una por el usuario (27/12)
+- **Entran (25):** Selena, Alaina, Elisenda, Analía, Covadonga, Ondina, Mireia, Rosaura, Aspen, Nieves, Berta, Nai, Perla, Beatrice, Sara, Marinera, Ivana, Amelia, Carmina, Macarena, Sigrid, Begoña, Bárbara, Bibiana, Josefina.
+- **Fuera de las primeras:** Noa (chándal negro), Azucena (corsé) y Beatriz. Siguen en la tienda.
+
+## Orden puesto el 27/12 (tercer cambio)
+- **«Lo más deseado» y «Ropa»:** las 25 en ese orden. En la portada se ven las 12 primeras.
+- **Vestidos:** Alaina, Ondina, Rosaura, Berta, Nai, Beatrice, Sara, Ivana, Macarena, Bibiana.
 
 ## Orden de antes (por si hay que volver)
 - **Lo más deseado:** Mariane, Tatiana, Samira, Linda, Sila, Elise, Alejandra, Triana (no estaban Covadonga, Mireia, Aspen, Nai, Marinera, Perla ni Judith).
