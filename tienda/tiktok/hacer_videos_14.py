@@ -24,11 +24,11 @@ VIDEOS = [
         (0.0, 1.75, [("¿Llegará a tiempo", 66, B, T), ("para Nochevieja?", 66, B, T, "😰")]),
         (1.75, 5.0, [("Recíbelo en 5-8 días hábiles", 52, B, T, "📦")]),
         (5.0, 8.0, [("Ivana · 62,99 €", 64, B, T), ("Envío gratis · 30 días de cambio", 38, T, B)])]),
-    ("5cc01eb7-673092667_1797456493146958.mp4", "49-ivana-tres-noches", [
+    ("5cc01eb7-673092667_1797456493146958.mp4", "49-tatiana-tres-noches", [
         (0.0, 1.0, [("1 vestido · 3 noches", 66, B, T, "✨")]),
         (1.0, 2.96, [("Boda de noche", 60, B, T)]),
         (2.96, 5.0, [("Gala", 60, B, T)]),
-        (5.0, 8.0, [("Noche de fiesta", 60, B, T, "🥂"), ("Ivana · 62,99 €", 44, T, B)])]),
+        (5.0, 8.0, [("Noche de fiesta", 60, B, T, "🥂"), ("Tatiana · 62,99 €", 44, T, B)])]),
     ("9224ac8b-726039332_1797456503163114.mp4", "50-ivana-asmr-pedreria", [
         (0.0, 2.0, [("Sube el volumen", 66, B, T, "🔊")]),
         (2.0, 6.0, [("Pedrería termofijada", 56, B, T, "✨"), ("Totalmente forrado: no pica", 40, T, B)]),
