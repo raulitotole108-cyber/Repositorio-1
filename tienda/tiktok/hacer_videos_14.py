@@ -28,7 +28,7 @@ VIDEOS = [
         (0.0, 1.0, [("1 vestido · 3 noches", 66, B, T, "✨")]),
         (1.0, 2.96, [("Boda de noche", 60, B, T)]),
         (2.96, 5.0, [("Gala", 60, B, T)]),
-        (5.0, 8.0, [("Nochevieja", 60, B, T, "🥂"), ("Ivana · 62,99 €", 44, T, B)])]),
+        (5.0, 8.0, [("Noche de fiesta", 60, B, T, "🥂"), ("Ivana · 62,99 €", 44, T, B)])]),
     ("9224ac8b-726039332_1797456503163114.mp4", "50-ivana-asmr-pedreria", [
         (0.0, 2.0, [("Sube el volumen", 66, B, T, "🔊")]),
         (2.0, 6.0, [("Pedrería termofijada", 56, B, T, "✨"), ("Totalmente forrado: no pica", 40, T, B)]),
