@@ -26,3 +26,5 @@
 - Descartados 1:1 y 5:4 recortados: cortan los vestidos.
 - Correo «Año nuevo, armario nuevo» programado para el 28/12 a las 11:00; el del pijama de ese día, anulado.
 - Se ven TODAS las fotos de todos los colores desde el principio («hide_variants» en false en `templates/product.json`); al tocar un color, su foto pasa a la primera. Afectaba a 408 productos. Sin foto propia: Jamila «Rosa»; misma foto: Henar pijama «Rosa suave» y «Gris perla».
+- **Productos con más de 20 fotos (110):** pedido del usuario, «solo unas cuantas de cada color, buena variedad y las mejores». Se enseñan 3-5 por color (4.020 fotos → 1.725), sin borrar ninguna. Primero las del color elegido. Lista en el snippet `io-fotos-elegidas` del tema y en `tienda/fotos-ficha/`. Para que un producto vuelva a enseñarlas todas, borrar su línea del snippet.
+- Ojo: el vestido con dirección «malena-vestido-largo-de-chifon-azul-marino» se llama **Zaida**.
