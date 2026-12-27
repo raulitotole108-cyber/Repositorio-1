@@ -25,3 +25,4 @@
 - Antes la foto era 4:5 y el precio empezaba por debajo de lo visible. Está al final de `assets/io-2027.css` del tema publicado.
 - Descartados 1:1 y 5:4 recortados: cortan los vestidos.
 - Correo «Año nuevo, armario nuevo» programado para el 28/12 a las 11:00; el del pijama de ese día, anulado.
+- Se ven TODAS las fotos de todos los colores desde el principio («hide_variants» en false en `templates/product.json`); al tocar un color, su foto pasa a la primera. Afectaba a 408 productos. Sin foto propia: Jamila «Rosa»; misma foto: Henar pijama «Rosa suave» y «Gris perla».
