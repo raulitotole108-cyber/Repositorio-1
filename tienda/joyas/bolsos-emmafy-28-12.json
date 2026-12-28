@@ -1,0 +1,260 @@
+[
+ {
+  "nombre": "Leonora",
+  "handle": "leonora",
+  "titulo": "Leonora · Bolso de mano y hombro con bandolera",
+  "origen": "https://emmafy.com/products/slouchy-hobo-shoulder-bag"
+ },
+ {
+  "nombre": "Telma",
+  "handle": "telma",
+  "titulo": "Telma · Bolso vintage con cierre de boquilla",
+  "origen": "https://emmafy.com/products/vinty-the-cute-vintage-purse"
+ },
+ {
+  "nombre": "Thalia",
+  "handle": "thalia",
+  "titulo": "Thalia · Bolso de pelo sintético con asas trenzadas",
+  "origen": "https://emmafy.com/products/fuzzy-the-soft-plush-purse"
+ },
+ {
+  "nombre": "Olaya",
+  "handle": "olaya",
+  "titulo": "Olaya · Bolso media luna con cadena dorada",
+  "origen": "https://emmafy.com/products/moony-the-crescent-shoulder-bag"
+ },
+ {
+  "nombre": "Helia",
+  "handle": "helia",
+  "titulo": "Helia · Bolso de hombro amplio",
+  "origen": "https://emmafy.com/products/gohobo-the-spacious-everyday-bag"
+ },
+ {
+  "nombre": "Nadira",
+  "handle": "nadira",
+  "titulo": "Nadira · Bolso de hombro con correa ajustable",
+  "origen": "https://emmafy.com/products/maple-the-cozy-fall-everyday-bag"
+ },
+ {
+  "nombre": "Noelle",
+  "handle": "noelle",
+  "titulo": "Noelle · Bandolera de cuadros en relieve",
+  "origen": "https://emmafy.com/products/checky-the-everyday-shoulder-bag"
+ },
+ {
+  "nombre": "Verena",
+  "handle": "verena",
+  "titulo": "Verena · Bolso fruncido de cuadros",
+  "origen": "https://emmafy.com/products/plaidy-the-everyday-crossbody-bag"
+ },
+ {
+  "nombre": "Alodia",
+  "handle": "alodia",
+  "titulo": "Alodia · Bandolera acolchada con correa ancha",
+  "origen": "https://emmafy.com/products/the-everyday-crossbody"
+ },
+ {
+  "nombre": "Iraia",
+  "handle": "iraia",
+  "titulo": "Iraia · Bolso cruzado al pecho con correa étnica",
+  "origen": "https://emmafy.com/products/hands-free-crossbody-bag"
+ },
+ {
+  "nombre": "Tosca",
+  "handle": "tosca",
+  "titulo": "Tosca · Bandolera de pecho mini",
+  "origen": "https://emmafy.com/products/lightbag-crossbody-bag"
+ },
+ {
+  "nombre": "Ursa",
+  "handle": "ursa",
+  "titulo": "Ursa · Mochila cruzada acolchada",
+  "origen": "https://emmafy.com/products/zipzy-the-roomiest-fanny-bag"
+ },
+ {
+  "nombre": "Palma",
+  "handle": "palma",
+  "titulo": "Palma · Bolso de mano de rizo",
+  "origen": "https://emmafy.com/products/curly-the-fluffy-clutch"
+ },
+ {
+  "nombre": "Nube",
+  "handle": "nube",
+  "titulo": "Nube · Clutch acolchado con cremallera",
+  "origen": "https://emmafy.com/products/gopuff-the-quilted-clutch-bag"
+ },
+ {
+  "nombre": "Fabia",
+  "handle": "fabia",
+  "titulo": "Fabia · Bolso bowling de hombro",
+  "origen": "https://emmafy.com/products/bowly-the-roomiest-bowler-bag"
+ },
+ {
+  "nombre": "Elida",
+  "handle": "elida",
+  "titulo": "Elida · Bolso acolchado de hombro",
+  "origen": "https://emmafy.com/products/everywear-the-roomiest-purse"
+ },
+ {
+  "nombre": "Keira",
+  "handle": "keira",
+  "titulo": "Keira · Bolso tote grande de punto con letras",
+  "origen": "https://emmafy.com/products/toty-the-big-knit-tote"
+ },
+ {
+  "nombre": "Josune",
+  "handle": "josune",
+  "titulo": "Josune · Bolso tote de rayas de punto",
+  "origen": "https://emmafy.com/products/stripy-the-striped-knit-tote-bag"
+ },
+ {
+  "nombre": "Trini",
+  "handle": "trini",
+  "titulo": "Trini · Bolso mini de rayas con bandolera",
+  "origen": "https://emmafy.com/products/knit-mini-tote"
+ },
+ {
+  "nombre": "Roser",
+  "handle": "roser",
+  "titulo": "Roser · Bolso shopper con acabado brillante",
+  "origen": "https://emmafy.com/products/glossy-the-wipe-clean-tote-bag"
+ },
+ {
+  "nombre": "Mayte",
+  "handle": "mayte",
+  "titulo": "Mayte · Bolso shopper brillante de asa larga",
+  "origen": "https://emmafy.com/products/glossy-the-hands-free-shoulder-tote"
+ },
+ {
+  "nombre": "Ileana",
+  "handle": "ileana",
+  "titulo": "Ileana · Bolso mini acolchado de flores",
+  "origen": "https://emmafy.com/products/handy-the-mini-quilted-tote"
+ },
+ {
+  "nombre": "Canela",
+  "handle": "canela",
+  "titulo": "Canela · Cestita mini acolchada de algodón",
+  "origen": "https://emmafy.com/products/mini-quilty"
+ },
+ {
+  "nombre": "Macaria",
+  "handle": "macaria",
+  "titulo": "Macaria · Bolso cesta acolchado de algodón",
+  "origen": "https://emmafy.com/products/quilty-the-roomiest-everything-basket"
+ },
+ {
+  "nombre": "Tomasa",
+  "handle": "tomasa",
+  "titulo": "Tomasa · Bolso saco mini con asas de cuerda",
+  "origen": "https://emmafy.com/products/bucky-the-pop-up-bucket-bag"
+ },
+ {
+  "nombre": "Vanina",
+  "handle": "vanina",
+  "titulo": "Vanina · Bolso tote acolchado con neceser",
+  "origen": "https://emmafy.com/products/cloudy-plus-organized-puffer-tote"
+ },
+ {
+  "nombre": "Renia",
+  "handle": "renia",
+  "titulo": "Renia · Maletín para portátil",
+  "origen": "https://emmafy.com/products/laptop-bag"
+ },
+ {
+  "nombre": "Reyes",
+  "handle": "reyes",
+  "titulo": "Reyes · Bolso de viaje plegable",
+  "origen": "https://emmafy.com/products/the-foldable"
+ },
+ {
+  "nombre": "Peregrina",
+  "handle": "peregrina",
+  "titulo": "Peregrina · Bandolera con portavasos",
+  "origen": "https://emmafy.com/products/cupholder-crossbody-bag"
+ },
+ {
+  "nombre": "Quima",
+  "handle": "quima",
+  "titulo": "Quima · Riñonera grande cruzada lisa",
+  "origen": "https://emmafy.com/products/gofree-the-roomiest-crossbody-copy-2"
+ },
+ {
+  "nombre": "Zuleica",
+  "handle": "zuleica",
+  "titulo": "Zuleica · Riñonera grande cruzada de cuadros",
+  "origen": "https://emmafy.com/products/gofree-the-roomiest-crossbody-copy-1"
+ },
+ {
+  "nombre": "Ione",
+  "handle": "ione",
+  "titulo": "Ione · Riñonera grande cruzada trenzada",
+  "origen": "https://emmafy.com/products/gofree-woven-leather-edition"
+ },
+ {
+  "nombre": "Sahara",
+  "handle": "sahara",
+  "titulo": "Sahara · Riñonera grande cruzada de leopardo",
+  "origen": "https://emmafy.com/products/gofree-leopard-print-edition"
+ },
+ {
+  "nombre": "Yurena",
+  "handle": "yurena",
+  "titulo": "Yurena · Riñonera grande cruzada de borreguito",
+  "origen": "https://emmafy.com/products/gofree-sherpa-edition"
+ },
+ {
+  "nombre": "Valeska",
+  "handle": "valeska",
+  "titulo": "Valeska · Riñonera grande cruzada con brillo",
+  "origen": "https://emmafy.com/products/gofree-glitter"
+ },
+ {
+  "nombre": "Ulrica",
+  "handle": "ulrica",
+  "titulo": "Ulrica · Riñonera cruzada acolchada con brillo",
+  "origen": "https://emmafy.com/products/gofree-puffy-edition"
+ },
+ {
+  "nombre": "Iva",
+  "handle": "iva",
+  "titulo": "Iva · Riñonera transparente cruzada",
+  "origen": "https://emmafy.com/products/gofree-stadium-approved-edition"
+ },
+ {
+  "nombre": "Minia",
+  "handle": "minia",
+  "titulo": "Minia · Riñonera cruzada mini",
+  "origen": "https://emmafy.com/products/mini-gofree"
+ },
+ {
+  "nombre": "Obdulia",
+  "handle": "obdulia",
+  "titulo": "Obdulia · Riñonera fina ajustable",
+  "origen": "https://emmafy.com/products/strappy-the-tiny-bum-bag"
+ },
+ {
+  "nombre": "Fedora",
+  "handle": "fedora",
+  "titulo": "Fedora · Bolso cruzado de pecho a cuadros",
+  "origen": "https://emmafy.com/products/on-the-go-sling-bag-copy-1"
+ },
+ {
+  "nombre": "Tadea",
+  "handle": "tadea",
+  "titulo": "Tadea · Mochila cruzada a cuadros",
+  "origen": "https://emmafy.com/products/sling-bag"
+ },
+ {
+  "nombre": "Anabela",
+  "handle": "anabela",
+  "titulo": "Anabela · Maletín organizador que se abre de pie",
+  "origen": "https://emmafy.com/products/standy-the-fold-open-bag"
+ },
+ {
+  "nombre": "Zoraida",
+  "handle": "zoraida",
+  "titulo": "Zoraida · Bolso tote acolchado para portátil",
+  "origen": "https://emmafy.com/products/cloudy-the-roomy-puffy-tote-bag"
+ }
+]
