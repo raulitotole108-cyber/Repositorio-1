@@ -33,4 +33,8 @@ Al subir: No listado primero, portada del último fotograma, vídeo relacionado 
 
 - [x] **Tienda: sección de bolsos y joyas** hecha el 27/12 (orden elegido en `tienda/joyas/orden-colecciones-27-12.json`; correo en `tienda/emails/joyas-27-12/`).
 - [ ] Preguntar al proveedor: milímetros reales y tipo de piedra de las 23 joyas con tamaño de piedra (los mm puestos son equivalencias aproximadas).
-- [ ] Correo de Año Nuevo del 28/12 a las 11:00: Klaviyo puede saltarse a quien recibió el de joyas la noche del 27; decidir si se pasa a la tarde.
+- [ ] Correo de bolsos (Klaviyo «Bolsos 28/12», en borrador): pedido para las 18:00 del 28/12, sin programar hasta que el usuario lo confirme.
+- [ ] Correo de Ofertas de Año Nuevo: el del 28/12 a las 11:00 no llegó a nadie (Klaviyo se saltó a los 13). Falta volver a mandarlo antes del 31/12.
+- [ ] Decidir si se cancelan los tres correos repetidos de pijamas (29, 30 y 31/12 a las 20:30).
+- [ ] Vestido Sila: el producto real es beige y con menos brillo que las fotos de la tienda. Pedido #1009 cambia a talla S (avisar a la clienta). Tallas XS y XXL quitadas el 28/12.
+- [ ] Pedidos #1001 y #1002 sin entregar (30 días el 1/01) y #1007 sin movimiento; faltan facturas del proveedor de #1003, #1006, #1007, #1008 y #1009.
