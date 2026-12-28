@@ -1,0 +1,4 @@
+{
+ "nota": "Sección «marca» de la portada: estaba oculta. Quitada de templates/index.json el 28/12 para hacer sitio a la rejilla de Joyas (Shopify permite 25 secciones). El archivo sections/io-marca.liquid sigue en el tema. Iba después de newsletter.",
+ "marca": {"type": "io-marca", "settings": {"ver_marca": true}, "disabled": true}
+}

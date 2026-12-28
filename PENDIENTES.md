@@ -1,6 +1,8 @@
 # Pendientes del usuario (recordárselos en cuanto vuelva a escribir)
 
 ## Tienda Ines Olmedo
+- [ ] 🔔 **Pop-up del 10 % (28/12):** sale a los 30 s de entrar (`snippets/io-popup-entrada.liquid`); quitado el de añadir al carrito, que no guardó ningún correo. Falta comprobar que el correo se guarda (clientes con etiqueta `popup-entrada`). Caduca solo el 31/12 con NUEVOAÑO10: decidir código para enero.
+- Portada: 25 secciones, el máximo de Shopify. Joyas ocupa el hueco de «marca» (copia en `tienda/seccion-marca-portada.json`).
 - [ ] 👜 **28/12: 43 bolsos de Emmafy + blusa Lucero + sudadera Rufina, subidos y publicados.** Falta que el proveedor confirme que los sirve, coste, colores y tallas (`tienda/joyas/bolsos-emmafy-28-12.json`).
 - [ ] 💍👜 **Joyas, bolsos y cinturones (27/12): 547 productos subidos y publicados** (337 joyas de Boii Life; 210 de Renley, Armiea y Roschic). Secciones nuevas: Pendientes, Collares, Anillos, Pulseras, Tobilleras, Bolsos y Cinturones. **Falta que el proveedor confirme que los sirve y a qué coste.** Fuera por parecer copia de marca de lujo: varios bolsos, Leya y Thalia.
 - [ ] 🧶 **Olaia y Zaira (23/12):** jerséis de Boii Life subidos y activos a 49,99 €. Zaira no tiene medidas (la tienda de origen no las da). Falta que el proveedor confirme si los sirve, coste y tallas, y que el usuario confirme el precio.
