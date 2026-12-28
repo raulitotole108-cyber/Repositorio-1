@@ -38,3 +38,5 @@ Al subir: No listado primero, portada del último fotograma, vídeo relacionado 
 - [ ] Decidir si se cancelan los tres correos repetidos de pijamas (29, 30 y 31/12 a las 20:30).
 - [ ] Vestido Sila: el producto real es beige y con menos brillo que las fotos de la tienda. Pedido #1009 cambia a talla S (avisar a la clienta). Tallas XS y XXL quitadas el 28/12.
 - [ ] Pedidos #1001 y #1002 sin entregar (30 días el 1/01) y #1007 sin movimiento; faltan facturas del proveedor de #1003, #1006, #1007, #1008 y #1009.
+- [ ] 28/12: enviados correos de pago sin terminar a 7 personas (Virtudes, Rosana, Estrella, Eloi, Lorena, Angélica y Nadezhda). Falta Alina: quería el vestido Isabela (ahora Sila), que no se parece a las fotos; decidir qué se le escribe.
+- [ ] Pedido #1010 (28/12): 3 blusas Covadonga 2XL (burdeos, verde y gris) + regalo, 86,39 €, sin preparar.
