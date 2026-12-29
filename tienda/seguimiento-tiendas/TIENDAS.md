@@ -35,4 +35,5 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Misshopee | misshopee.com | 29/12/2026 | Tabla del usuario: score 8.639, ~130 en Holanda de anuncios activos. Vende más: legging polar, bolso teléfono, pijama de encaje, bata de leopardo | no |
 | Shopetei | shopetei.com | 29/12/2026 | Tabla del usuario: score 6.070, ~85 en Alemania de anuncios activos. Vende más: pantalón elástico, vestido, sandalias | no |
 | Usergreat | usergreat.com | 29/12/2026 | Tabla del usuario: score 5.841, ~160 en Holanda de anuncios activos. Vende más: vaquero ancho, jersey de hombros abiertos, conjunto de volantes | no |
+| Amada Barcelona | amadabarcelona.com | 29/12/2026 | Más vendidos: tops y túnicas de terciopelo con botones asimétricos (49,95 €). Añadidos 20 productos el 29/12 (lista en `amada-barcelona-29-12.json`). PPSpy: Viladecans (España), 1.063 productos y 370 anuncios | no |
 | Dolores Navarro | por confirmar | 25/12/2026 | Anuncio en vídeo de 11 s: entrevista en la calle, «¿de dónde es ese abrigo?», abrigo marrón de pelo con capucha | no |

@@ -1,0 +1,170 @@
+{
+ "fecha": "2026-12-29",
+ "tienda": "Amada Barcelona",
+ "productos": [
+  {
+   "nombre": "casiana",
+   "web": "https://inesolmedo.com/products/casiana",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/bea-top-de-terciopelo-con-botones-asimetricos-burdeos",
+    "https://amadabarcelona.com/products/dalia-top-de-terciopelo-con-botones-asimetricos-verde",
+    "https://amadabarcelona.com/products/gaia-top-de-terciopelo-con-botones-asimetricos-negro",
+    "https://amadabarcelona.com/products/nora-top-de-terciopelo-con-botones-asimetricos-moca",
+    "https://amadabarcelona.com/products/gina-top-de-terciopelo-con-botones-asimetricos-morado"
+   ]
+  },
+  {
+   "nombre": "florentina",
+   "web": "https://inesolmedo.com/products/florentina",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/ticiana-top-de-terciopelo-floral"
+   ]
+  },
+  {
+   "nombre": "tiziana",
+   "web": "https://inesolmedo.com/products/tiziana",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/auria-top-de-terciopelo-bordado"
+   ]
+  },
+  {
+   "nombre": "sonsoles",
+   "web": "https://inesolmedo.com/products/sonsoles",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/cinta-tunica-de-terciopelo-con-botones-asimetricos"
+   ]
+  },
+  {
+   "nombre": "verona",
+   "web": "https://inesolmedo.com/products/verona",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/eunice-top-vintage-con-cuello-drapeado"
+   ]
+  },
+  {
+   "nombre": "nicoleta",
+   "web": "https://inesolmedo.com/products/nicoleta",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/lidia-tunica-de-rayas-azul-marino-con-cuello-chimenea"
+   ]
+  },
+  {
+   "nombre": "xiomara",
+   "web": "https://inesolmedo.com/products/xiomara",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/pamela-blusa-de-terciopelo-estampada"
+   ]
+  },
+  {
+   "nombre": "rosaleda",
+   "web": "https://inesolmedo.com/products/rosaleda",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/rosangela-top-de-terciopelo-burdeos"
+   ]
+  },
+  {
+   "nombre": "graciana",
+   "web": "https://inesolmedo.com/products/graciana",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/mia-top-de-terciopelo-con-escote-drapeado"
+   ]
+  },
+  {
+   "nombre": "vittoria",
+   "web": "https://inesolmedo.com/products/vittoria",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/agnes-tunica-artesanal-de-terciopelo-abstracto-con-botones"
+   ]
+  },
+  {
+   "nombre": "marcelina",
+   "web": "https://inesolmedo.com/products/marcelina",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/marita-tunica-de-terciopelo-burdeos-de-rombos-con-cuello-chimenea"
+   ]
+  },
+  {
+   "nombre": "aldonza",
+   "web": "https://inesolmedo.com/products/aldonza",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/letizia-blusa-de-terciopelo-de-leopardo"
+   ]
+  },
+  {
+   "nombre": "benedicta",
+   "web": "https://inesolmedo.com/products/benedicta",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/dana-top-moca-de-rayas-animal-print-con-cuello-chimenea"
+   ]
+  },
+  {
+   "nombre": "virtudes",
+   "web": "https://inesolmedo.com/products/virtudes",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/siena-top-de-terciopelo-de-leopardo"
+   ]
+  },
+  {
+   "nombre": "nicolasa",
+   "web": "https://inesolmedo.com/products/nicolasa",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/regina-top-de-terciopelo-con-botones-asimetricos-floral-granate"
+   ]
+  },
+  {
+   "nombre": "coloma",
+   "web": "https://inesolmedo.com/products/coloma",
+   "precio": "49.95",
+   "originales": [
+    "https://amadabarcelona.com/products/joana-elegante-chaqueta-cardigan-de-punto-efecto-piel"
+   ]
+  },
+  {
+   "nombre": "maravillas",
+   "web": "https://inesolmedo.com/products/maravillas",
+   "precio": "44.95",
+   "originales": [
+    "https://amadabarcelona.com/products/aida-abrigo-de-tweed-a-cuadros"
+   ]
+  },
+  {
+   "nombre": "anselma",
+   "web": "https://inesolmedo.com/products/anselma",
+   "precio": "54.95",
+   "originales": [
+    "https://amadabarcelona.com/products/sorne-sudadera-con-capucha-oversize-de-patchwork-en-tonos-otonales"
+   ]
+  },
+  {
+   "nombre": "emperatriz",
+   "web": "https://inesolmedo.com/products/emperatriz",
+   "precio": "54.95",
+   "originales": [
+    "https://amadabarcelona.com/products/anastasia-sudadera-con-capucha-oversize-de-patchwork-otonal"
+   ]
+  },
+  {
+   "nombre": "hermelinda",
+   "web": "https://inesolmedo.com/products/hermelinda",
+   "precio": "54.95",
+   "originales": [
+    "https://amadabarcelona.com/products/eliana-sudadera-con-capucha-oversize-de-patchwork-artistico"
+   ]
+  }
+ ]
+}
