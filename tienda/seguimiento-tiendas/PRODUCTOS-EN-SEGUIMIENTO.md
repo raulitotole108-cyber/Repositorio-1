@@ -7,3 +7,4 @@
 | Judith (seguimiento) | ariabellestore.com/products/seen-at-midnight-lace-mini | 26/12/2026 11:34 | 4 | Sin dato (pedir el 29/12) | Puesto 143 de 270: sube 27 puestos en un día y 91 desde el 24/12 |
 | Judith (seguimiento) | ariabellestore.com/products/seen-at-midnight-lace-mini | 27/12/2026 11:34 | 5 | Sin dato (pedir el 29/12) | Puesto 113 de 270: sube 30 puestos en un día y 121 desde el 24/12 |
 | Judith (seguimiento) | ariabellestore.com/products/seen-at-midnight-lace-mini | 28/12/2026 11:34 | 6 | Sin dato (pedir el 29/12) | Puesto 101 de 270: sube 12 puestos en un día y 133 desde el 24/12 |
+| Judith (seguimiento) | ariabellestore.com/products/seen-at-midnight-lace-mini | 29/12/2026 11:34 | 7 | Sin dato (pedido al usuario hoy) | Puesto 76 de 273: sube 25 puestos en un día y 158 desde el 24/12 |
