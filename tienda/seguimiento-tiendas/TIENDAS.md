@@ -1,4 +1,4 @@
-# Tiendas que ha pasado el usuario
+# Tiendas madre (todas las que ha pasado el usuario)
 
 Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 
@@ -27,5 +27,12 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Oceaniaify | oceaniaify.com | 28/12/2026 | Sudadera oversize de punto gofrado con efecto camiseta debajo (39,99 $; se ven 8 colores; S a 3XL). El usuario pide añadirla a la tienda. AÑADIDA el 28/12 como «Rufina» (/products/rufina, 39,99 €). PPSpy: Reino Unido, 2.839 productos | no |
 | Sowhatbuy | sowhatbuy.com | 28/12/2026 | Blusa brillante con manga abierta: AÑADIDA el 28/12 como «Lucero» (/products/lucero, 34,99 €). También vende la sudadera de Oceaniaify. PPSpy: Irvine (EE. UU.), 3.449 productos y unos 10.433 anuncios | no |
 | Emmafy | emmafy.com | 28/12/2026 | Bolsos. El usuario pide todos: 43 modelos AÑADIDOS el 28/12 (`tienda/joyas/bolsos-emmafy-28-12.json`). PPSpy: Newark (EE. UU.), 235 productos | no |
-| Teepor | teepor.cool | 29/12/2026 | Top de terciopelo con cuello alto y manga farol transparente (25,95 €, tachado 51,95 €; 5 colores; S a 3XL). AÑADIDO el 29/12 como «Beltrana» (/products/beltrana, 49,99 €). En su web es pedido anticipado: envío en 10 días. PPSpy: Londres, 2.615 productos y 73.109 anuncios | no |
+| Teepor | teepor.cool | 29/12/2026 | Top de terciopelo con cuello alto y manga farol transparente (25,95 €, tachado 51,95 €; 5 colores; S a 3XL). AÑADIDO el 29/12 como «Beltrana» (/products/beltrana, 49,99 €). En su web es pedido anticipado: envío en 10 días. PPSpy: Londres, 2.615 productos y 73.109 anuncios. Tabla del usuario (29/12): score 72.925, ~1.100 anuncios activos en Alemania; vende más peto vaquero, gorro de pelo, sujetador y camisa satinada | no |
+| Cutesion | cutesion.com | 29/12/2026 | Tabla del usuario: score 18.168, ~390 en Holanda de anuncios activos. Vende más: legging polar, braga moldeadora, conjunto plisado | no |
+| Whatchic | whatchic.com | 29/12/2026 | Tabla del usuario: score 17.060, ~630 en Francia de anuncios activos. Vende más: mezcla: mujer, hombre y hogar | no |
+| Stardusst | stardusst.com | 29/12/2026 | Tabla del usuario: score 14.566, ~920 en Reino Unido de anuncios activos. Vende más: pantalón multibolsillos, legging moldeadora, sujetadores | no |
+| Beiiry | beiiry.com | 29/12/2026 | Tabla del usuario: score 12.522, ~210 en Alemania de anuncios activos. Vende más: abrigo-sudadera, conjunto de punto, botines (y algo de hombre) | no |
+| Misshopee | misshopee.com | 29/12/2026 | Tabla del usuario: score 8.639, ~130 en Holanda de anuncios activos. Vende más: legging polar, bolso teléfono, pijama de encaje, bata de leopardo | no |
+| Shopetei | shopetei.com | 29/12/2026 | Tabla del usuario: score 6.070, ~85 en Alemania de anuncios activos. Vende más: pantalón elástico, vestido, sandalias | no |
+| Usergreat | usergreat.com | 29/12/2026 | Tabla del usuario: score 5.841, ~160 en Holanda de anuncios activos. Vende más: vaquero ancho, jersey de hombros abiertos, conjunto de volantes | no |
 | Dolores Navarro | por confirmar | 25/12/2026 | Anuncio en vídeo de 11 s: entrevista en la calle, «¿de dónde es ese abrigo?», abrigo marrón de pelo con capucha | no |
