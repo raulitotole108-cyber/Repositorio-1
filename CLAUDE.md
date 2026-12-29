@@ -117,8 +117,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   La mejor para el usuario es **Teepor (teepor.cool)** (29/12/2026): mirarla la primera al buscar productos nuevos.
 - **Móvil primero (regla del usuario, 29/12/2026):** el 98 % de las visitas entra desde el móvil. Diseñar, comprobar y enseñar
   siempre primero la versión de móvil.
-- **Plazo de envío (regla del usuario, 29/12/2026):** 7-15 días hábiles en total (1-3 de preparación + 6-12 de entrega). Es el
-  único plazo que se escribe en la tienda, los correos y los mensajes. Plazos del proveedor: 1-3 días + 6-10 días.
+- **Plazo de envío (regla del usuario, 29/12/2026):** 7-13 días hábiles en total (1-3 de preparación + 6-10 de entrega, lo que da el proveedor). Es el
+  único plazo que se escribe en la tienda, los correos y los mensajes.
 - **Apps del tema (regla del usuario, 09/12/2026):** nunca desactivar las apps. Al crear, copiar o publicar un tema,
   comprobar antes en `config/settings_data.json` (bloque `current.blocks`) que siguen activas: Klaviyo, AfterSell (UTM y
   Rokt), Parcel Panel, Booster Page Speed y Shopify Inbox. No escribir nunca `config/settings_data.json` desde el
