@@ -117,6 +117,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   La mejor para el usuario es **Teepor (teepor.cool)** (29/12/2026): mirarla la primera al buscar productos nuevos.
 - **Móvil primero (regla del usuario, 29/12/2026):** el 98 % de las visitas entra desde el móvil. Diseñar, comprobar y enseñar
   siempre primero la versión de móvil.
+- **Sin pendientes de regalo (regla del usuario, 29/12/2026):** ya no se regalan pendientes con las compras. No ofrecerlos en
+  la tienda, los correos ni los creativos. Los pendientes Itziar se siguen vendiendo.
 - **Plazo de envío (regla del usuario, 29/12/2026):** 7-13 días hábiles en total (1-3 de preparación + 6-10 de entrega, lo que da el proveedor). Es el
   único plazo que se escribe en la tienda, los correos y los mensajes.
 - **Apps del tema (regla del usuario, 09/12/2026):** nunca desactivar las apps. Al crear, copiar o publicar un tema,
@@ -133,4 +135,9 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
     al grupo de amigas.
   - Estructura: gancho con el dolor o la emoción → la prenda como solución (con su beneficio real, sacado de la ficha)
     → prueba o garantía (envío gratis, 30 días) → oferta y urgencia reales → llamada a la acción.
+  - **Formatos de vídeo (lista que pasó el usuario, 29/12/2026):** variar entre ellos y no repetir siempre el mismo estilo:
+    1. UGC (persona real enseñando la prenda). 2. Vídeos del dueño o la dueña. 3. Vídeos grabados con iPhone, sin producción.
+    4. Green screen (persona delante de una captura, la ficha o fotos). 5. Modelando con música. 6. B-rolls con música
+    (tela, caída, detalles). 7. UGC largos de 1 a 3 minutos. 8. Nativo con prelander (anuncio que parece contenido y lleva
+    a una página intermedia antes de la ficha). El UGC tiene que ser de personas de verdad: no se inventan clientas ni opiniones.
   - Nunca inventar reseñas, escasez, plazos ni beneficios que no estén en la ficha.
