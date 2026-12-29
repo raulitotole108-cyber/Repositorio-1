@@ -107,7 +107,7 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   olivia, aitana, ivana, ainhoa, bruna, greta, sara, amelia, ani, marian, cintia, noa, mireia, perla, estela, nieves, marinera, belen, amaya, mariane, samira, olaia, zaira, judith, sigrid, aspen, rozalia, elisenda, selena, alaina, analia, carmina, rosaura, ondina, ines (tarjeta regalo) (no repetir).
   Los nombres del calzado están en `tienda/calzado/orden_final.json` (tampoco se repiten).
   Los de joyas, bolsos y cinturones (27/12) están en `tienda/joyas/boii-life.json` y `tienda/joyas/bolsos-joyas-cinturones-27-12.json`,
-  más azura, coralina, covadonga, lucero y rufina (tampoco se repiten).
+  más azura, beltrana, coralina, covadonga, lucero y rufina (tampoco se repiten).
   Los de los bolsos de Emmafy (28/12) están en `tienda/joyas/bolsos-emmafy-28-12.json` (tampoco se repiten).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
