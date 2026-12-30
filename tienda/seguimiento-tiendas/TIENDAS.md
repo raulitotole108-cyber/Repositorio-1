@@ -2,6 +2,8 @@
 
 Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 
+**Lista completa de la búsqueda del 30/12/2026 (más de 150 tiendas, con enlaces y métricas): `TIENDAS-BUSQUEDA-30-12.md`.** Las mejores: Lokmeye, Puthands y Houstape.
+
 | Tienda | Web | Primera vez | Qué salió de ella | Seguimiento |
 |---|---|---|---|---|
 | Hosinvest | hosinvest.com | antes del 20/12/2026 | Nieves, Marinera, Mariane y otros | Mac del usuario |
