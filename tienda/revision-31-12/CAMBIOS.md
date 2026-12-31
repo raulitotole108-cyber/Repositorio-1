@@ -21,3 +21,7 @@ Lista de mejoras que pasó el usuario (31/12), publicada: franja con el fin real
 el móvil, preguntas frecuentes en portada y ficha, «Otras también compraron» justo tras la descripción, sin zoom, garantías
 con iconos y colores del precio en el carrito, portada más oscura bajo el texto. No se puso «Envío 24/48 h» (el plazo es 7-13 días).
 También: precio en el carrito de ordenador, tablas de la guía de tallas en el móvil y menú/buscador listos desde el principio.
+
+Después: franja y barra con la fecha real de fin (31/12 a las 23:59); desde el 1/1 la barra solo dice envío gratis y 30 días.
+Pop-up del 10 %: a los 30 s o al ir a salir (mínimo 8 s en la web). Sin contador de 5-15 min: el código BIENVENIDA10 no caduca.
+Blair: título y puntos nuevos, tejido y peso orientativo sacados de la ficha del proveedor. Faltan composición y datos de la modelo.
