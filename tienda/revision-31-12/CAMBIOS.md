@@ -29,3 +29,7 @@ Blair: título y puntos nuevos, tejido y peso orientativo sacados de la ficha de
 Segunda revisión de la app (02:59, nivel 7): carrito con «Completa el look con…» (pendientes, bolsos y collares que no estén ya en
 la cesta) y «Envío gratis incluido»; quitado del código el aviso de recogida en tienda (no se ofrece) y los restos del zoom.
 Pendiente de respuesta: cambiar «Tu carrito está reservado por 10:00» (Shopify no reserva las prendas). Blair tiene 4 fotos: pedir más.
+
+Tercera revisión (03:19, nivel 8): reloj del carrito a 15:00 (lo pidió el usuario), «Entrega en 7-13 días hábiles» bajo el botón, foto de la
+ficha más arriba en el móvil. El 31/12 a las 23:59 se apagan solas la barra 15/20/30 % del carrito y la banda de las colecciones:
+si en enero siguen los descuentos por cantidad, hay que cambiar la fecha (1798758000) en cart-drawer.liquid e io-black-friday.liquid.
