@@ -109,7 +109,7 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   Los de joyas, bolsos y cinturones (27/12) están en `tienda/joyas/boii-life.json` y `tienda/joyas/bolsos-joyas-cinturones-27-12.json`,
   más azura, beltrana, coralina, covadonga, lucero y rufina (tampoco se repiten).
   Los de Amada Barcelona (29/12) están en `tienda/seguimiento-tiendas/amada-barcelona-29-12.json` (tampoco se repiten).
-  De Lavechic (30/12): blair (tampoco se repite).
+  De Lavechic (30 y 31/12): blair, kenza (tampoco se repiten).
   Los de los bolsos de Emmafy (28/12) están en `tienda/joyas/bolsos-emmafy-28-12.json` (tampoco se repiten).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.
