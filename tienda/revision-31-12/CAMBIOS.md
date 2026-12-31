@@ -16,3 +16,8 @@ Pendiente del usuario: formato de moneda en Shopify para el pago y los correos.
 Después (31/12), publicados: fuera el código de la ficha y la barra de arriba (solo en el pop-up), menos hueco entre la
 historia e Instagram, precio tachado en cada prenda del carrito.
 Publicado también: «Casi agotado» bajo el precio y las ventajas bajo las tallas, con menos espacio.
+
+Lista de mejoras que pasó el usuario (31/12), publicada: franja con el fin real de las ofertas (se apaga sola), miniaturas en
+el móvil, preguntas frecuentes en portada y ficha, «Otras también compraron» justo tras la descripción, sin zoom, garantías
+con iconos y colores del precio en el carrito, portada más oscura bajo el texto. No se puso «Envío 24/48 h» (el plazo es 7-13 días).
+También: precio en el carrito de ordenador, tablas de la guía de tallas en el móvil y menú/buscador listos desde el principio.
