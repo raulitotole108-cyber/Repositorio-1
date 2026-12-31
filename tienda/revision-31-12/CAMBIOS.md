@@ -38,3 +38,6 @@ REBAJAS DE ENERO (pedidas el 31/12, «ampliamos 24 horas cada día»): descuento
 2469542723961 (−30 %), del 1/1 a las 00:00 al 7/1 a las 23:59. La portada, la barra, las colecciones y el carrito cambian solos en esas fechas
 (1799362800), sin cuenta atrás. Para parar antes o ampliar: cambiar el fin de los tres descuentos y esa fecha en io-hero, io-barra-roja,
 io-black-friday y cart-drawer.
+
+Cuarta revisión (03:34, nivel 9): menú nuevo «menu-corto» (8 apartados con Inicio en vez de 11). El anterior, «menu-fotos», sigue guardado y lo usan
+los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan animación de entrada.
