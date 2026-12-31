@@ -1,0 +1,14 @@
+# Cambios de la revisión en vídeo (31/12/2026)
+
+Hechos en la copia «Ines Olmedo · cambios 31-12» (tema 205641679225), sin publicar.
+
+- Ficha: € a la derecha, «Ahorras» en verde, sin contador de personas, «Casi agotado» bajo la talla, sin packs ni frase,
+  pagos en una línea, envío/30 días/pago seguro bajo el precio con iconos, «Otras también compraron», opiniones más cortas,
+  un solo carrusel de joyas al final, sin chat, barra de abajo solo con el botón.
+- Carrito: «Ahorras» por prenda y un solo precio, sin frases ni regalo, botón con la misma forma, reloj negro desde el 7/1/2027.
+- Portada: menos texto, cuenta atrás real hasta el 31/12 a las 23:59, «Para ella» en carrusel, opiniones arriba, historia corta.
+- Pago: sin emojis en la frase de clientes y texto «Envío gratis a toda España · 7-13 días hábiles» (sin comprobar en vivo).
+- Incluye el pop-up sin fecha (BIENVENIDA10) y la retirada del regalo.
+
+Al publicar: pasar el producto `estela` a borrador y comprobar que siguen activas las apps.
+Pendiente del usuario: formato de moneda en Shopify para el pago y los correos.
