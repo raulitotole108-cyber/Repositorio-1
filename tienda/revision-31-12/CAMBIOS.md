@@ -1,6 +1,6 @@
 # Cambios de la revisión en vídeo (31/12/2026)
 
-Hechos en la copia «Ines Olmedo · cambios 31-12» (tema 205641679225), sin publicar.
+Publicados el 31/12/2026: el tema publicado es «Ines Olmedo · cambios 31-12» (205641679225). El anterior, «copia 25-12» (205298041209), queda guardado sin publicar.
 
 - Ficha: € a la derecha, «Ahorras» en verde, sin contador de personas, «Casi agotado» bajo la talla, sin packs ni frase,
   pagos en una línea, envío/30 días/pago seguro bajo el precio con iconos, «Otras también compraron», opiniones más cortas,
@@ -10,5 +10,5 @@ Hechos en la copia «Ines Olmedo · cambios 31-12» (tema 205641679225), sin pub
 - Pago: sin emojis en la frase de clientes y texto «Envío gratis a toda España · 7-13 días hábiles» (sin comprobar en vivo).
 - Incluye el pop-up sin fecha (BIENVENIDA10) y la retirada del regalo.
 
-Al publicar: pasar el producto `estela` a borrador y comprobar que siguen activas las apps.
+Hecho: producto `estela` en borrador y apps activas (mismo settings_data que el tema anterior).
 Pendiente del usuario: formato de moneda en Shopify para el pago y los correos.
