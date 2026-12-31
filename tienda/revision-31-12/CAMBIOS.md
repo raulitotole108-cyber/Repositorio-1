@@ -12,3 +12,7 @@ Publicados el 31/12/2026: el tema publicado es «Ines Olmedo · cambios 31-12» 
 
 Hecho: producto `estela` en borrador y apps activas (mismo settings_data que el tema anterior).
 Pendiente del usuario: formato de moneda en Shopify para el pago y los correos.
+
+Después (31/12), publicados: fuera el código de la ficha y la barra de arriba (solo en el pop-up), menos hueco entre la
+historia e Instagram, precio tachado en cada prenda del carrito.
+Guardado sin publicar: «Casi agotado» bajo el precio y las ventajas bajo las tallas, con menos espacio.
