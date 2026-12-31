@@ -46,3 +46,8 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Botón flotante de chat oculto con CSS (`shopify-chat` en `io-2027.css`); la app Shopify Inbox sigue activa.
 - Pie del carrito: misma estructura de siempre, solo con menos espacio entre filas (de unos 290 a 210 px). El usuario NO quiere que se quiten filas.
 - Kenza la primera en Novedades, Ropa, Ideas de regalo y Lo más deseado (portada).
+
+## Madrugada del 1/1
+- «Rebajas de enero» activas (15/20/30 %) hasta el 7/1 a las 23:59; importes comprobados.
+- Cabecera como antes por petición del usuario: «Rebajas finales», franja con contador hasta el 7/1 23:59 (`io-hero.liquid`) y barra negra «Terminan el 7 de enero» (`io-barra-roja.liquid`). Si se cambia la fecha: 1799362800 en io-hero, io-barra-roja, io-black-friday y cart-drawer, y los textos.
+- Colección «Ofertas de fin de año» → «Rebajas» (misma URL).
