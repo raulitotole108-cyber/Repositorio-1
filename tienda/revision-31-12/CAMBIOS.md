@@ -25,3 +25,7 @@ También: precio en el carrito de ordenador, tablas de la guía de tallas en el 
 Después: franja y barra con la fecha real de fin (31/12 a las 23:59); desde el 1/1 la barra solo dice envío gratis y 30 días.
 Pop-up del 10 %: a los 30 s o al ir a salir (mínimo 8 s en la web). Sin contador de 5-15 min: el código BIENVENIDA10 no caduca.
 Blair: título y puntos nuevos, tejido y peso orientativo sacados de la ficha del proveedor. Faltan composición y datos de la modelo.
+
+Segunda revisión de la app (02:59, nivel 7): carrito con «Completa el look con…» (pendientes, bolsos y collares que no estén ya en
+la cesta) y «Envío gratis incluido»; quitado del código el aviso de recogida en tienda (no se ofrece) y los restos del zoom.
+Pendiente de respuesta: cambiar «Tu carrito está reservado por 10:00» (Shopify no reserva las prendas). Blair tiene 4 fotos: pedir más.
