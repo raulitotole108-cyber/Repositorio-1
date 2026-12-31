@@ -41,3 +41,8 @@ io-black-friday y cart-drawer.
 
 Cuarta revisión (03:34, nivel 9): menú nuevo «menu-corto» (8 apartados con Inicio en vez de 11). El anterior, «menu-fotos», sigue guardado y lo usan
 los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan animación de entrada.
+
+## Tarde del 31/12
+- Botón flotante de chat oculto con CSS (`shopify-chat` en `io-2027.css`); la app Shopify Inbox sigue activa.
+- Pie del carrito compacto (de unos 290 a 145 px): total y ahorro en una línea, garantías en una fila, sin repetir «Descuentos» ni «Envío gratis».
+- Kenza la primera en Novedades, Ropa, Ideas de regalo y Lo más deseado (portada).
