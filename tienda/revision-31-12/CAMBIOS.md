@@ -74,3 +74,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Repaso del vídeo del 31/12 con su texto: en la ficha las reseñas van antes de las preguntas (nueva sección `io-faq-ficha`); en el carrito vuelve «Ahorras X €» junto a cada prenda, en verde (regla del semáforo). Pendiente: frase «+500.000 clientes» del pago.
 
 - 1/1 · Ficha: recuadro rojo «ACTUALIZACIÓN: Quedan muy pocas unidades…» bajo los iconos de pago (`snippets/io-aviso-pocas.liquid`). Sale en Blair y en los productos con la etiqueta `pocas-unidades`.
+- 1/1 · Portada: quitada la franja roja «Rebajas de enero» con contador (`sections/io-hero.liquid`). Sigue en las páginas de categoría.
