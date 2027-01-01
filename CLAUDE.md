@@ -128,6 +128,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   entorno de trabajo del tema (puede tener una copia vieja sin esas apps); los cambios de ajustes se hacen en el editor.
 - **Publicar siempre (regla del usuario, 31/12/2026):** los retoques de la tienda que pida se publican directamente, sin volver a
   preguntar: guardar, publicar, comprobar en el móvil y contarle qué ha cambiado.
+- **Regla del semáforo en los precios (regla del usuario, 01/01/2027):** en la ficha y en el carrito, precio rebajado en ROJO, «Casi agotado» en
+  NARANJA y lo que se ahorra en VERDE. El precio tachado, en gris.
 - **Creativos para Facebook, Instagram y TikTok (regla del usuario, 29/11/2026):** la gente compra por impulso. Cada
   creativo tiene que atacar un DOLOR concreto o despertar una EMOCIÓN que empuje a comprar ya, desde el primer segundo.
   - Dolores de la clienta de Ines Olmedo: «no tengo nada que ponerme», repetir vestido en las fotos, no sentirse guapa
