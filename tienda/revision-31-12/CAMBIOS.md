@@ -71,3 +71,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Carrito: la barra de descuentos pasa a escalones en una línea (`snippets/io-cesta-escalones.liquid`). Banner: estrellas arregladas.
 - Ficha: fuera la frase de envío de debajo del botón; pagos pegados al botón.
 - Carrito: el «+» abre un panel para elegir color y talla (`snippets/io-cesta-elegir.liquid`, llamado en `layout/theme.liquid:412`). Probado: otra talla/color, la misma, restar y cerrar.
+- Repaso del vídeo del 31/12 con su texto: en la ficha las reseñas van antes de las preguntas (nueva sección `io-faq-ficha`); en el carrito vuelve «Ahorras X €» junto a cada prenda, en negro. Pendiente: frase «+500.000 clientes» del pago.
