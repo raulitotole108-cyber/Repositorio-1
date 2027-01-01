@@ -57,3 +57,6 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Paso 1 (hecho): en el cajón, fuera la barra de −15/−20/−30 % y su mensaje; queda «Envío gratis» fija. Archivos: `snippets/io-cesta-envio.liquid` (nuevo) y `snippets/cart-drawer.liquid` línea 81. Los descuentos siguen aplicándose. Para volver: en la línea 81, `io-cesta-envio` → `io-cesta-barra`.
 - Paso 2 (no antes del 2-3/1, cuando lo pida): quitar «Completa el look». Paso 3: logos de pago.
 - Ficha: «Casi agotado» con el punto en la línea de la izquierda (petición del usuario, aunque Odisea diga lo contrario).
+- Paso 2 (hecho el mismo 1/1, porque el usuario pidió mejorar ya el carrito): fuera «Completa el look» (`snippets/cart-drawer.liquid`, línea 490; para volver, `render "io-cesta-completa"`). Con una sola prenda, foto grande y precio en su línea.
+- La barra de envío gratis pasa a aviso fijo con camión: «Tu envío es gratis · Te llega a casa en 7-13 días hábiles» (`snippets/io-cesta-envio.liquid`).
+- Franja roja de las rebajas: contador en casillas blancas (`snippets/io-franja-rebajas.liquid`). «Casi agotado» en naranja.
