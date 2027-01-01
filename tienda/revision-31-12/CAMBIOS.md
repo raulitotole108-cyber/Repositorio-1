@@ -84,3 +84,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 (19:15) · Odisea nivel 9: el reloj de la franja de la portada se escribe seguido (mismo aspecto) y ya lo detecta. Contador del carrito separado del texto
   y marcado como temporizador. El carrito vacío no lleva contador a propósito.
 - 1/1 (19:45) · Odisea nivel 11. Tarjetas: fuera el enlace repetido e invisible (`snippets/card-product.liquid`) para que lea las dos columnas. Falta decidir si Novedades baja a 16 prendas.
+- 1/1 (20:00) · Colección «Novedades»: de 1.384 a 16 prendas (11 recientes + 5 más vendidas). Antes era automática (precio mayor que 0); ahora la lista es
+  manual, así que **cada prenda nueva hay que añadirla a mano y sacar otra**. Lista anterior en `novedades-antes-01-01.json`.
