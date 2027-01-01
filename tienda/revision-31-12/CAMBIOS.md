@@ -88,3 +88,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
   manual, así que **cada prenda nueva hay que añadirla a mano y sacar otra**. Lista anterior en `novedades-antes-01-01.json`.
 - 1/1 (20:15) · «Lo más deseado» vuelve al carrusel en el móvil (regla: siempre carrusel en la portada).
 - 1/1 (20:25) · Tachado, precio y porcentaje en una sola línea en todas las tarjetas; «A partir de» pasa a «Desde» para que quepa (`io-2027.css`, `locales/es.json`).
+- 1/1 (20:40) · Recuadro rojo «ACTUALIZACIÓN» en todos los productos disponibles (no en la tarjeta regalo): el usuario confirma que el proveedor le ha dicho que queda poco de todo y que ya se agotaron antes. Quitar cuando reponga.
