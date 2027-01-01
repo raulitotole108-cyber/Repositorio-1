@@ -130,6 +130,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   preguntar: guardar, publicar, comprobar en el móvil y contarle qué ha cambiado.
 - **Regla del semáforo en los precios (regla del usuario, 01/01/2027):** en la ficha y en el carrito, precio rebajado en ROJO, «Casi agotado» en
   NARANJA y lo que se ahorra en VERDE. El precio tachado, en gris.
+- **Orden de los precios (regla del usuario, 01/01/2027):** siempre tachado → precio real → porcentaje o ahorro en verde, con el símbolo € a la
+  derecha. En las tarjetas, recuadro verde claro «Ahorras X €» pequeño en la esquina superior derecha de la foto (estilo Amada Barcelona).
 - **Creativos para Facebook, Instagram y TikTok (regla del usuario, 29/11/2026):** la gente compra por impulso. Cada
   creativo tiene que atacar un DOLOR concreto o despertar una EMOCIÓN que empuje a comprar ya, desde el primer segundo.
   - Dolores de la clienta de Ines Olmedo: «no tengo nada que ponerme», repetir vestido en las fotos, no sentirse guapa

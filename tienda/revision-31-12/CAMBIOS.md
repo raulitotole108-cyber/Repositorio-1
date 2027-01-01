@@ -75,3 +75,7 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 
 - 1/1 · Ficha: recuadro rojo «ACTUALIZACIÓN: Quedan muy pocas unidades…» bajo los iconos de pago (`snippets/io-aviso-pocas.liquid`). Sale en Blair y en los productos con la etiqueta `pocas-unidades`.
 - 1/1 · Portada: quitada la franja roja «Rebajas de enero» con contador (`sections/io-hero.liquid`). Sigue en las páginas de categoría.
+- 1/1 (tarde) · Ficha estilo Amada: ventajas en lista bajo el precio y «Casi agotado» encima del botón.
+- 1/1 · Barra fija del móvil (`snippets/io-fija-movil.liquid`): al bajar sale con foto, nombre, precio, color y talla.
+- 1/1 · Carrito: contador en una línea fina con la hora en dorado, papelera arriba a la derecha, descuento conseguido en verde.
+- 1/1 · Tarjetas: recuadro verde «Ahorras X €» (`snippets/io-sale-badge.liquid`) y tachado → precio → porcentaje.
