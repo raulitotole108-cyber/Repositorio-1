@@ -72,3 +72,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Ficha: fuera la frase de envío de debajo del botón; pagos pegados al botón.
 - Carrito: el «+» abre un panel para elegir color y talla (`snippets/io-cesta-elegir.liquid`, llamado en `layout/theme.liquid:412`). Probado: otra talla/color, la misma, restar y cerrar.
 - Repaso del vídeo del 31/12 con su texto: en la ficha las reseñas van antes de las preguntas (nueva sección `io-faq-ficha`); en el carrito vuelve «Ahorras X €» junto a cada prenda, en verde (regla del semáforo). Pendiente: frase «+500.000 clientes» del pago.
+
+- 1/1 · Ficha: recuadro rojo «ACTUALIZACIÓN: Quedan muy pocas unidades…» bajo los iconos de pago (`snippets/io-aviso-pocas.liquid`). Sale en Blair y en los productos con la etiqueta `pocas-unidades`.
