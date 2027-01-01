@@ -68,3 +68,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Ficha: «Casi agotado» se queda SIEMPRE, en naranja (el usuario no quiere que se quite). La frase de 2 prendas −15 % no sale en la ficha (`io-oferta-2` sin usar). Botón fijo con precio. Debajo del botón, camión y «Envío gratis a toda España».
 - Banner de rebajas (portada y colecciones): granate y dorado con la fecha real. Pendiente: las estrellitas se cortan en móviles pequeños y en ordenador.
 - Datos España 19/12-1/1: 411 visitas, 39 carritos, 21 al pago, unas 7 compras. Covadonga 75 visitas, 13 carritos, 3 compras. Kenza 25 visitas, 3 carritos, 0 compras.
+- Carrito: la barra de descuentos pasa a escalones en una línea (`snippets/io-cesta-escalones.liquid`). Banner: estrellas arregladas.
