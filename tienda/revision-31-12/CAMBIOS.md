@@ -90,3 +90,6 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 (20:25) · Tachado, precio y porcentaje en una sola línea en todas las tarjetas; «A partir de» pasa a «Desde» para que quepa (`io-2027.css`, `locales/es.json`).
 - 1/1 (20:40) · Recuadro rojo «ACTUALIZACIÓN» en todos los productos disponibles (no en la tarjeta regalo): el usuario confirma que el proveedor le ha dicho que queda poco de todo y que ya se agotaron antes. Quitar cuando reponga.
 - 1/1 (20:55) · Carrito vacío: «Seguir comprando» lleva a Novedades (antes a todo el catálogo) y sus 10 prendas solo se pintan con el carrito abierto, para que Odisea lea bien la colección.
+- 1/1 (21:50) · Odisea lee `/collections/all` (lo dice su «Copiar prompt»). Hecho: la foto de cada tarjeta es un enlace (`card-product.liquid`); colección nueva «Lo nuevo y lo más
+  vendido» con handle `all` (720009494905), las mismas 16 prendas que Novedades; colección «Toda la tienda» (`toda-la-tienda`, 720009462137, automática) para `io-cesta-js.liquid`.
+  **Al cambiar Novedades, cambiar también `all`.** Para deshacer: borrar la colección `all` y Shopify vuelve a enseñar el catálogo entero en esa dirección.
