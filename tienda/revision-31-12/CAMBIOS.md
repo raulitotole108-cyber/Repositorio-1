@@ -93,3 +93,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 (21:50) · Odisea lee `/collections/all` (lo dice su «Copiar prompt»). Hecho: la foto de cada tarjeta es un enlace (`card-product.liquid`); colección nueva «Lo nuevo y lo más
   vendido» con handle `all` (720009494905), las mismas 16 prendas que Novedades; colección «Toda la tienda» (`toda-la-tienda`, 720009462137, automática) para `io-cesta-js.liquid`.
   **Al cambiar Novedades, cambiar también `all`.** Para deshacer: borrar la colección `all` y Shopify vuelve a enseñar el catálogo entero en esa dirección.
+- 1/1 (22:00) · Odisea 9,1 → 9,2 (Velocidad y UX 10). La colección `all` pasa a llamarse «Selección de la temporada»: 16 prendas con foto 3:4 y precio de 44,95 a 59,95 €
+  (fuera Covadonga, Beltrana, Mireia, Ivana, Macarena y Eider; dentro Lucero, Selena, Aspen, Rufina, Elisenda y Berta). Ya no es copia de Novedades: **no hace falta cambiarlas a la vez**.
