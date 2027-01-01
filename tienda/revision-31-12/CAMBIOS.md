@@ -79,3 +79,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 · Barra fija del móvil (`snippets/io-fija-movil.liquid`): al bajar sale con foto, nombre, precio, color y talla.
 - 1/1 · Carrito: contador en una línea fina con la hora en dorado, papelera arriba a la derecha, descuento conseguido en verde.
 - 1/1 · Tarjetas: recuadro verde «Ahorras X €» (`snippets/io-sale-badge.liquid`) y tachado → precio → porcentaje.
+- 1/1 (18:30) · Puntos de Odisea: tallas en su propio desplegable, portada a dos columnas en móvil (6 prendas), «Casi agotado» alineado, contador
+  rojo en el carrito y en /cart, hora inicial real en la franja de la portada. Barra negra: «Pago seguro» con candado en vez de «Terminan el 7 de enero».
