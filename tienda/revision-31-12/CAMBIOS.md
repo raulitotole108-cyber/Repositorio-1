@@ -81,3 +81,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 · Tarjetas: recuadro verde «Ahorras X €» (`snippets/io-sale-badge.liquid`) y tachado → precio → porcentaje.
 - 1/1 (18:30) · Puntos de Odisea: tallas en su propio desplegable, portada a dos columnas en móvil (6 prendas), «Casi agotado» alineado, contador
   rojo en el carrito y en /cart, hora inicial real en la franja de la portada. Barra negra: «Pago seguro» con candado en vez de «Terminan el 7 de enero».
+- 1/1 (19:15) · Odisea nivel 9: el reloj de la franja de la portada se escribe seguido (mismo aspecto) y ya lo detecta. Contador del carrito separado del texto
+  y marcado como temporizador. El carrito vacío no lleva contador a propósito.
