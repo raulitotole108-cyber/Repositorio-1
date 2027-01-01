@@ -87,3 +87,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 (20:00) · Colección «Novedades»: de 1.384 a 16 prendas (11 recientes + 5 más vendidas). Antes era automática (precio mayor que 0); ahora la lista es
   manual, así que **cada prenda nueva hay que añadirla a mano y sacar otra**. Lista anterior en `novedades-antes-01-01.json`.
 - 1/1 (20:15) · «Lo más deseado» vuelve al carrusel en el móvil (regla: siempre carrusel en la portada).
+- 1/1 (20:25) · Tachado, precio y porcentaje en una sola línea en todas las tarjetas; «A partir de» pasa a «Desde» para que quepa (`io-2027.css`, `locales/es.json`).
