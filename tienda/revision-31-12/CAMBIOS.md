@@ -61,3 +61,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - La barra de envío gratis pasa a aviso fijo con camión: «Tu envío es gratis · Te llega a casa en 7-13 días hábiles» (`snippets/io-cesta-envio.liquid`).
 - Franja roja de las rebajas: contador en casillas blancas (`snippets/io-franja-rebajas.liquid`). «Casi agotado» en naranja.
 - Carrito: los tres puntos de abajo, centrados con el botón («Pago seguro · Devolución 30 días · Envío gratis»).
+- Carrito: el contador de 15 min manda (grande) y el envío gratis va debajo en una línea pequeña: «Envío gratis · Te llega en 7-13 días hábiles» (petición del usuario).
