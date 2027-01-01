@@ -132,6 +132,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   NARANJA y lo que se ahorra en VERDE. El precio tachado, en gris.
 - **Orden de los precios (regla del usuario, 01/01/2027):** siempre tachado → precio real → porcentaje o ahorro en verde, con el símbolo € a la
   derecha. En las tarjetas, recuadro verde claro «Ahorras X €» pequeño en la esquina superior derecha de la foto (estilo Amada Barcelona).
+- **Carrusel siempre (regla del usuario, 01/01/2027):** los productos de la portada («Lo más deseado» y similares) van siempre en carrusel que se
+  desliza de lado, también en el móvil. Nunca en rejilla de dos columnas, aunque lo pida Odisea. La rejilla es solo para las páginas de colección.
 - **Creativos para Facebook, Instagram y TikTok (regla del usuario, 29/11/2026):** la gente compra por impulso. Cada
   creativo tiene que atacar un DOLOR concreto o despertar una EMOCIÓN que empuje a comprar ya, desde el primer segundo.
   - Dolores de la clienta de Ines Olmedo: «no tengo nada que ponerme», repetir vestido en las fotos, no sentirse guapa

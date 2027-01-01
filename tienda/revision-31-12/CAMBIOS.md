@@ -86,3 +86,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 1/1 (19:45) · Odisea nivel 11. Tarjetas: fuera el enlace repetido e invisible (`snippets/card-product.liquid`) para que lea las dos columnas. Falta decidir si Novedades baja a 16 prendas.
 - 1/1 (20:00) · Colección «Novedades»: de 1.384 a 16 prendas (11 recientes + 5 más vendidas). Antes era automática (precio mayor que 0); ahora la lista es
   manual, así que **cada prenda nueva hay que añadirla a mano y sacar otra**. Lista anterior en `novedades-antes-01-01.json`.
+- 1/1 (20:15) · «Lo más deseado» vuelve al carrusel en el móvil (regla: siempre carrusel en la portada).
