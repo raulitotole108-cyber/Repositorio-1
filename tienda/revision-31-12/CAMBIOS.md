@@ -51,3 +51,9 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - «Rebajas de enero» activas (15/20/30 %) hasta el 7/1 a las 23:59; importes comprobados.
 - Cabecera como antes por petición del usuario: «Rebajas finales», franja con contador hasta el 7/1 23:59 (`io-hero.liquid`) y barra negra «Terminan el 7 de enero» (`io-barra-roja.liquid`). Si se cambia la fecha: 1799362800 en io-hero, io-barra-roja, io-black-friday y cart-drawer, y los textos.
 - Colección «Ofertas de fin de año» → «Rebajas» (misma URL).
+
+## Test del carrito (empieza el 1/1/2027, a mediodía)
+- Copia previa: «Ines Olmedo · copia 01-01 (antes del test)».
+- Paso 1 (hecho): en el cajón, fuera la barra de −15/−20/−30 % y su mensaje; queda «Envío gratis» fija. Archivos: `snippets/io-cesta-envio.liquid` (nuevo) y `snippets/cart-drawer.liquid` línea 81. Los descuentos siguen aplicándose. Para volver: en la línea 81, `io-cesta-envio` → `io-cesta-barra`.
+- Paso 2 (no antes del 2-3/1, cuando lo pida): quitar «Completa el look». Paso 3: logos de pago.
+- Ficha: «Casi agotado» con el punto en la línea de la izquierda (petición del usuario, aunque Odisea diga lo contrario).
