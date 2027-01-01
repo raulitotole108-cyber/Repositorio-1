@@ -69,3 +69,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Banner de rebajas (portada y colecciones): granate y dorado con la fecha real. Pendiente: las estrellitas se cortan en móviles pequeños y en ordenador.
 - Datos España 19/12-1/1: 411 visitas, 39 carritos, 21 al pago, unas 7 compras. Covadonga 75 visitas, 13 carritos, 3 compras. Kenza 25 visitas, 3 carritos, 0 compras.
 - Carrito: la barra de descuentos pasa a escalones en una línea (`snippets/io-cesta-escalones.liquid`). Banner: estrellas arregladas.
+- Ficha: fuera la frase de envío de debajo del botón; pagos pegados al botón.
+- Carrito: el «+» abre un panel para elegir color y talla (`snippets/io-cesta-elegir.liquid`, llamado en `layout/theme.liquid:412`). Probado: otra talla/color, la misma, restar y cerrar.
