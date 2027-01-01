@@ -62,3 +62,9 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Franja roja de las rebajas: contador en casillas blancas (`snippets/io-franja-rebajas.liquid`). «Casi agotado» en naranja.
 - Carrito: los tres puntos de abajo, centrados con el botón («Pago seguro · Devolución 30 días · Envío gratis»).
 - Carrito: el contador de 15 min manda (grande) y el envío gratis va debajo en una línea pequeña: «Envío gratis · Te llega en 7-13 días hábiles» (petición del usuario).
+
+### Estado final del 1/1 (tarde), pedido por el usuario
+- Carrito limpio: contador de 15 min + barra de descuentos −15/−20/−30 % debajo (ha vuelto `io-cesta-barra`), camión y «Envío gratis incluido en tu pedido» abajo, «Total», una sola frase verde («Estás ahorrando»), «Pago seguro · Devolución 30 días». Fuera: ahorro por prenda, línea «Descuentos», aviso de envío de arriba, duda de la talla.
+- Ficha: «Casi agotado» se queda SIEMPRE, en naranja (el usuario no quiere que se quite). La frase de 2 prendas −15 % no sale en la ficha (`io-oferta-2` sin usar). Botón fijo con precio. Debajo del botón, camión y «Envío gratis a toda España».
+- Banner de rebajas (portada y colecciones): granate y dorado con la fecha real. Pendiente: las estrellitas se cortan en móviles pequeños y en ordenador.
+- Datos España 19/12-1/1: 411 visitas, 39 carritos, 21 al pago, unas 7 compras. Covadonga 75 visitas, 13 carritos, 3 compras. Kenza 25 visitas, 3 carritos, 0 compras.
