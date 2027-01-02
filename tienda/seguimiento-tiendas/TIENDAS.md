@@ -6,7 +6,7 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 
 | Tienda | Web | Primera vez | Qué salió de ella | Seguimiento |
 |---|---|---|---|---|
-| Hosinvest | hosinvest.com | antes del 20/12/2026 | Nieves, Marinera, Mariane y otros | Mac del usuario |
+| Hosinvest | hosinvest.com | antes del 20/12/2026 | Nieves, Marinera, Mariane, Odalis (2/1/2027) y otros | Mac del usuario |
 | Livia Miranda | liviamiranda.es | antes del 20/12/2026 | Idea del regalo en el carrito | no |
 | Modesees | modesees.com | antes del 22/12/2026 | — | Mac del usuario |
 | Mooyius | mooyius.com | antes del 22/12/2026 | — | Mac del usuario |

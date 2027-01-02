@@ -103,3 +103,9 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 2/1 · Quitada la franja naranja «Rebajas de enero» de las categorías (`layout/theme.liquid:345`, snippet `io-franja-rebajas` conservado). El usuario está poniendo ahí la roja.
 - 2/1 · El usuario ha puesto la franja roja en la cabecera (sale en todas las páginas). En la ficha va en una tira fina de una línea (37 px) y la foto cede 4rem para que se vea el precio; en la portada se oculta la segunda copia (`assets/io-2027.css`).
 - 2/1 · Franja roja un poco más estrecha en portada y colecciones (antes 118 px en móvil).
+
+## 02/01 (tarde)
+- Ficha en móvil: la barra fija de abajo es siempre solo el botón «Añadir al carrito» (`snippets/io-fija-movil.liquid`).
+- Producto nuevo: **Odalis** (16117894513017, `/products/odalis`), 7 colores, S a 2XL, 34,95 €. Origen:
+  hosinvest.com/products/womens-lace-patchwork-v-neck-long-sleeve-top-1225 (14,99 £; ref. LF10547105; «Khaki» = Marrón, «Apricot» = Beige).
+  Primera en Novedades (sale Hermelinda), Ropa, Tops y Lo más deseado.
