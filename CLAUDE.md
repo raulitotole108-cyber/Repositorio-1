@@ -111,6 +111,7 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   Los de Amada Barcelona (29/12) están en `tienda/seguimiento-tiendas/amada-barcelona-29-12.json` (tampoco se repiten).
   De Lavechic (30/12 a 1/1): blair, kenza, tyra (tampoco se repiten).
   De Hosinvest (2/1): odalis (tampoco se repite).
+  De Beiiry (2/1): dayana (tampoco se repite).
   Los de los bolsos de Emmafy (28/12) están en `tienda/joyas/bolsos-emmafy-28-12.json` (tampoco se repiten).
 - Tienda: `bqb3fd-sb.myshopify.com` (inesolmedo.com). Tema publicado: «Ines Olmedo (Dawn)». Correo de contacto:
   atencionalcliente@inesolmedo.com.

@@ -33,7 +33,7 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Cutesion | cutesion.com | 29/12/2026 | Tabla del usuario: score 18.168, ~390 en Holanda de anuncios activos. Vende más: legging polar, braga moldeadora, conjunto plisado | no |
 | Whatchic | whatchic.com | 29/12/2026 | Tabla del usuario: score 17.060, ~630 en Francia de anuncios activos. Vende más: mezcla: mujer, hombre y hogar | no |
 | Stardusst | stardusst.com | 29/12/2026 | Tabla del usuario: score 14.566, ~920 en Reino Unido de anuncios activos. Vende más: pantalón multibolsillos, legging moldeadora, sujetadores | no |
-| Beiiry | beiiry.com | 29/12/2026 | Tabla del usuario: score 12.522, ~210 en Alemania de anuncios activos. Vende más: abrigo-sudadera, conjunto de punto, botines (y algo de hombre) | no |
+| Beiiry | beiiry.com | 29/12/2026 | Tabla del usuario: score 12.522, ~210 en Alemania de anuncios activos. Vende más: abrigo-sudadera, conjunto de punto, botines (y algo de hombre) 2/1/2027: conjunto de top y pantalón bombacho (49,99 €, 2 colores, S a 5XL, ref. LF10562090): AÑADIDO como «Dayana». Hong Kong, 4.597 productos (PPSpy) | aquí, cuando lo pida |
 | Misshopee | misshopee.com | 29/12/2026 | Tabla del usuario: score 8.639, ~130 en Holanda de anuncios activos. Vende más: legging polar, bolso teléfono, pijama de encaje, bata de leopardo | no |
 | Shopetei | shopetei.com | 29/12/2026 | Tabla del usuario: score 6.070, ~85 en Alemania de anuncios activos. Vende más: pantalón elástico, vestido, sandalias | no |
 | Usergreat | usergreat.com | 29/12/2026 | Tabla del usuario: score 5.841, ~160 en Holanda de anuncios activos. Vende más: vaquero ancho, jersey de hombros abiertos, conjunto de volantes | no |

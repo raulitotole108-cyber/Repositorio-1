@@ -109,3 +109,7 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - Producto nuevo: **Odalis** (16117894513017, `/products/odalis`), 7 colores, S a 2XL, 59,95 € (precio del usuario). Origen:
   hosinvest.com/products/womens-lace-patchwork-v-neck-long-sleeve-top-1225 (14,99 £; ref. LF10547105; «Khaki» = Marrón, «Apricot» = Beige).
   Primera en Novedades (sale Hermelinda), Ropa, Tops y Lo más deseado.
+
+## 02/01 (noche)
+- Carrito: la barra de descuentos (−15/−20/−30 %) pasa a verde #43a02f, igual que la del envío (`assets/io-2027.css`, líneas 550-554). Comprobada con 1, 2 y 4 prendas.
+- Nuevo «Dayana» (16118153871737, /products/dayana), conjunto de Beiiry en gris oscuro y azul marino, S a 5XL. Creado a 49,99 € sin tachar; a las 19:09 UTC aparece a 59,95 € / 119,90 €, cambio que no hice yo (se respeta). Ocupa el sitio de Anselma en Novedades.
