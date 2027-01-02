@@ -106,6 +106,6 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 
 ## 02/01 (tarde)
 - Ficha en móvil: la barra fija de abajo es siempre solo el botón «Añadir al carrito» (`snippets/io-fija-movil.liquid`).
-- Producto nuevo: **Odalis** (16117894513017, `/products/odalis`), 7 colores, S a 2XL, 34,95 €. Origen:
+- Producto nuevo: **Odalis** (16117894513017, `/products/odalis`), 7 colores, S a 2XL, 59,95 € (precio del usuario). Origen:
   hosinvest.com/products/womens-lace-patchwork-v-neck-long-sleeve-top-1225 (14,99 £; ref. LF10547105; «Khaki» = Marrón, «Apricot» = Beige).
   Primera en Novedades (sale Hermelinda), Ropa, Tops y Lo más deseado.
