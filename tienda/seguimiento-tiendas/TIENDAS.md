@@ -17,9 +17,9 @@ Regla (24/12/2026): cada tienda nueva que mencione se apunta aquí al momento.
 | Boii Life | boiilife.com | 23/12/2026 | Olaia, Zaira y diseño de referencia. 27/12: el usuario pide todas sus joyas (337): subidas y publicadas | aquí, a diario |
 | Violet Wallace | violetwallace.com | 24/12/2026 | Sigrid | no |
 | Amy & Emily | amy-emily.com | 24/12/2026 | En análisis: vestido Rosemarie (puesto 18 de 612) | no |
-| Maison Maine | por confirmar (¿maisonmayne.co?) | 24/12/2026 | — | no |
-| Lace Made | por confirmar (¿lacemade.com?) | 24/12/2026 | — | no |
-| Camila Rosetti | por confirmar (¿camilarosetti.com?) | 24/12/2026 | — | no |
+| Maison Maine (probable: Maison Mayne) | maisonmayne.com (probable, falta el sí del usuario) | 24/12/2026 | — | no |
+| Lace Made | lacemade.com (probable, falta el sí del usuario) | 24/12/2026 | — | no |
+| Camila Rosetti | sin encontrar (buscada el 2/1/2027) | 24/12/2026 | — | no |
 | Renley New York | renleyco.com | 25/12/2026 | Añadidos a la tienda el 25/12: Elisenda (jersey Ailanny), Selena (conjunto Emelia, emelia2), Alaina en 6 colores (vestidos Alaina, Audrey, Phoebe, Zoe, Giselle y Vanessa) y Analía (camisero y vaquero Analie). Sin añadir: el mismo vestido en verde azulado (Cora), gris azulado (Rosalie) y rosa (Serena). PPSpy: 3.820 productos y 3.619 anuncios en total (no dice cuántos están activos). 27/12: el usuario pide todos sus bolsos (33, 4 repetidos entre ellos): subidos el 27/12 (sin repetidos, Navidad ni copias de lujo) | no |
 | Armiea | armiea.com | 25/12/2026 | Falda midi roja con bajo de pelo (fluffy-fur-trim-hem-back-zipper-midi-skirt, 69 $), añadida el 25/12 como Carmina. PPSpy: 3.247 productos y 13.621 anuncios en total (no dice cuántos están activos). 27/12: el usuario pide sus bolsos (48), collares (23), pendientes (68) y pulseras (7): subidos el 27/12 (sin repetidos, Navidad ni copias de lujo) | no |
 | Roschic | roschic.com | 25/12/2026 | Vestido largo Joan de satén con bordado, 5 colores (82,99 $), añadido el 25/12 como Rosaura con sus fotos sin marca de agua. PPSpy: Shanghái, 1.711 productos y 16.895 anuncios en total (no dice cuántos están activos). 27/12: el usuario pide sus collares (32), pendientes (39) y cinturones (5): subidos el 27/12 (sin repetidos, Navidad ni copias de lujo) | no |
