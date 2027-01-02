@@ -95,3 +95,5 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
   **Al cambiar Novedades, cambiar también `all`.** Para deshacer: borrar la colección `all` y Shopify vuelve a enseñar el catálogo entero en esa dirección.
 - 1/1 (22:00) · Odisea 9,1 → 9,2 (Velocidad y UX 10). La colección `all` pasa a llamarse «Selección de la temporada»: 16 prendas con foto 3:4 y precio de 44,95 a 59,95 €
   (fuera Covadonga, Beltrana, Mireia, Ivana, Macarena y Eider; dentro Lucero, Selena, Aspen, Rufina, Elisenda y Berta). Ya no es copia de Novedades: **no hace falta cambiarlas a la vez**.
+- 2/1 · Ficha: nombre y precio pasan justo debajo de las fotos (antes de las estrellas) y se ven sin bajar en el móvil; la foto se ajusta al alto de la pantalla (`--io-foto`), miniaturas más
+  pequeñas y precio en rojo a 2,6rem. Títulos de producto en negro en fichas, tarjetas y carrito. Archivos: `assets/io-2027.css`, `templates/product.json`.
