@@ -100,3 +100,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 2/1 · Carrito: «Envío gratis incluido en tu pedido» pasa a ser una barra verde llena con el camión al final y «¡Envío gratis conseguido!» (`snippets/io-cesta-pie.liquid`).
 - 2/1 · Recuadro «ACTUALIZACIÓN» de la ficha: de rojo a naranja (#bf4f06).
 - 2/1 · La urgencia, siempre en naranja: reloj del carrito y franja con cuenta atrás de las categorías (`assets/io-2027.css`). Regla en CLAUDE.md.
+- 2/1 · Quitada la franja naranja «Rebajas de enero» de las categorías (`layout/theme.liquid:345`, snippet `io-franja-rebajas` conservado). El usuario está poniendo ahí la roja.
