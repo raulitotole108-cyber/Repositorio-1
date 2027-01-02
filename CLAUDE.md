@@ -130,6 +130,8 @@ lenta. Reglas: velocidad de +26 % a +34 %, silencios internos recortados a ≤ 0
   preguntar: guardar, publicar, comprobar en el móvil y contarle qué ha cambiado.
 - **Regla del semáforo en los precios (regla del usuario, 01/01/2027):** en la ficha y en el carrito, precio rebajado en ROJO, «Casi agotado» en
   NARANJA y lo que se ahorra en VERDE. El precio tachado, en gris.
+- **La urgencia, siempre en NARANJA (regla del usuario, 02/01/2027):** recuadro «ACTUALIZACIÓN», «Casi agotado», relojes y avisos de pocas unidades o de fin de oferta. El rojo queda
+  solo para el precio rebajado.
 - **Orden de los precios (regla del usuario, 01/01/2027):** siempre tachado → precio real → porcentaje o ahorro en verde, con el símbolo € a la
   derecha. En las tarjetas, recuadro verde claro «Ahorras X €» pequeño en la esquina superior derecha de la foto (estilo Amada Barcelona).
 - **Carrusel siempre (regla del usuario, 01/01/2027):** los productos de la portada («Lo más deseado» y similares) van siempre en carrusel que se
