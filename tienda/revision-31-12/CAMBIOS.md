@@ -102,3 +102,4 @@ los atajos de colección y las migas: no borrarlo. Las colecciones ya no llevan 
 - 2/1 · La urgencia, siempre en naranja: reloj del carrito y franja con cuenta atrás de las categorías (`assets/io-2027.css`). Regla en CLAUDE.md.
 - 2/1 · Quitada la franja naranja «Rebajas de enero» de las categorías (`layout/theme.liquid:345`, snippet `io-franja-rebajas` conservado). El usuario está poniendo ahí la roja.
 - 2/1 · El usuario ha puesto la franja roja en la cabecera (sale en todas las páginas). En la ficha va en una tira fina de una línea (37 px) y la foto cede 4rem para que se vea el precio; en la portada se oculta la segunda copia (`assets/io-2027.css`).
+- 2/1 · Franja roja un poco más estrecha en portada y colecciones (antes 118 px en móvil).
